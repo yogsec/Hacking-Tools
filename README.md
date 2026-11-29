@@ -236,6 +236,8 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 📚 **[awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence)** - Curated list of threat intelligence resources, feeds, frameworks, and tools maintained by the community.
 - 🗂️ **[threat-intel (GitHub)](https://github.com/phutran1210dev/threat-intel)** - Real-time threat intelligence aggregation and visualization platform with IOC tracking, threat actor profiling, Elasticsearch/Kibana dashboards, and automated alert generation from MISP, OTX, VirusTotal, and Shodan.
 - 🌐 **[ICHI – Internet Cyber Health Index](https://ichi.global/)** - Free, source-transparent daily barometer of internet-wide cyber health. Aggregates 28+ live threat intel feeds (CISA KEV, EPSS, ransomware trackers, C2 infrastructure, DShield) into a composite hourly score for situational awareness. No signup required.
+- 🔎 **[Have I Been Ransomed?](https://haveibeenransom.com)** - Search emails, phone numbers or company names in data leaked by ransomware gangs, stealers and data breaches.
+- 🏠 **[Breach House](https://breach.house)** - Search ransomware and breach posts from leak sites, with the source and discovery date of each post.
 
 ---
 
