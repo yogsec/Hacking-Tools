@@ -372,6 +372,8 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🛡️ **[VulnWatch](https://vulnwatch.tech/)** - A cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing valuable insights to help security researchers and organizations stay ahead of potential risks.
 - 🧪 **[OpenVAS](https://github.com/greenbone/openvas-scanner)** - Open-source vulnerability scanner.
 - 🛡️ **[Nessus](https://www.tenable.com/products/nessus)** - Commercial vulnerability assessment tool.
+- 🧑‍💻 **[Scan WP](https://scanwp.net/)** - A WordPress detection and analysis tool that identifies the technologies, themes, plugins, and other details used by WordPress websites, helping security researchers and developers analyze website configurations.
+- 🧪 **[CMS Detect](https://cmsdetect.com/)** - A free website technology detection tool that identifies over 400 CMS platforms, frameworks, and e-commerce systems, including WordPress, Shopify, Joomla, Drupal, and Laravel. It provides instant technology analysis by simply entering a website URL, with no registration required. Also available as a free Chrome extension, it features a dedicated Shopify theme detector and has analyzed over 5 million websites.
 - 🕵️‍♂️ **[Nikto](https://cirt.net/Nikto2)** - Web server scanner for detecting vulnerabilities.
 - 🐺 **[Wapiti](https://github.com/wapiti-scanner/wapiti)** - Web application security scanner.
 - 🧑‍💻 **[Vega](https://github.com/subgraph/Vega)** - GUI-based web vulnerability scanner.
