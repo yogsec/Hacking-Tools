@@ -18,8 +18,6 @@
 [![SmartScanner](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/smartscanner(1).png?raw=true)](https://www.thesmartscanner.com/)
 [![Osintly](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/osintly.png?raw=true)](https://osint.ly/?utm_source=github&utm_medium=referral&utm_campaign=hacking_tools)
 [![HostMeNow](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/hostmenow.png?raw=true)](https://hostmenow.org/backstage/aff.php?aff=168)
-[![Spiderfoot.tools](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/spiderfoot.png?raw=true)](https://spiderfoot.tools/)
-
 
 
 
@@ -156,7 +154,6 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🕵️ **[Maltego](https://www.maltego.com/)** - OSINT and data mining tool for information analysis.
 - 📨 **[theHarvester](https://github.com/laramies/theHarvester)** - Tool to gather emails, subdomains, hosts, and more.
 - 🔗 **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - Full-featured web reconnaissance framework.
-- 🕵️‍♂️ **[SpiderFoot](https://spiderfoot.tools/)** - Online OSINT service for gathering and analyzing publicly available information to discover domains, IP addresses, emails, and other digital footprints.
 - 🔍 **[Amass](https://github.com/OWASP/Amass)** - Network mapping and external asset discovery tool.
 - 🗂️ **[Sublist3r](https://github.com/aboul3la/Sublist3r)** - Subdomain enumeration using search engines.
 - 🧑‍💻 **[Assetfinder](https://github.com/tomnomnom/assetfinder)** - Subdomain discovery using various sources.
@@ -372,8 +369,6 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🛡️ **[VulnWatch](https://vulnwatch.tech/)** - A cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing valuable insights to help security researchers and organizations stay ahead of potential risks.
 - 🧪 **[OpenVAS](https://github.com/greenbone/openvas-scanner)** - Open-source vulnerability scanner.
 - 🛡️ **[Nessus](https://www.tenable.com/products/nessus)** - Commercial vulnerability assessment tool.
-- 🧑‍💻 **[Scan WP](https://scanwp.net/)** - A WordPress detection and analysis tool that identifies the technologies, themes, plugins, and other details used by WordPress websites, helping security researchers and developers analyze website configurations.
-- 🧪 **[CMS Detect](https://cmsdetect.com/)** - An instant CMS analysis engine that identifies over 400 content management systems, frameworks, and ecommerce platforms on any website. Paste in a URL and it detects popular platforms like WordPress, Shopify, Joomla, Drupal, Wix, and Squarespace, ecommerce systems like BigCommerce and PrestaShop, frameworks like Laravel and CodeIgniter, and site builders like Weebly and Jimdo. It's completely free with no signup, works both as a web tool and a free Chrome extension for checks on the go, and includes a dedicated Shopify theme detector. It has analyzed over 5 million websites to date. CMS Detect is a fast, free alternative to tools like BuiltWith, Wappalyzer, and WhatCMS, built for developers researching competitors, business owners comparing platforms, marketers mapping a site's tech stack, and SEO professionals.
 - 🕵️‍♂️ **[Nikto](https://cirt.net/Nikto2)** - Web server scanner for detecting vulnerabilities.
 - 🐺 **[Wapiti](https://github.com/wapiti-scanner/wapiti)** - Web application security scanner.
 - 🧑‍💻 **[Vega](https://github.com/subgraph/Vega)** - GUI-based web vulnerability scanner.
