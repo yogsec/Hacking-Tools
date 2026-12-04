@@ -379,7 +379,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧑‍💻 **[Vega](https://github.com/subgraph/Vega)** - GUI-based web vulnerability scanner.
 - 🕷️ **[Arachni](https://github.com/Arachni/arachni)** - Feature-rich web application security scanner.
 - 🐍 **[SQLmap](https://github.com/sqlmapproject/sqlmap)** - Automated SQL injection detection and exploitation tool.
-- 🕸️ **[OWASP ZAP](https://www.zaproxy.org/)** - Open-source web application security scanner.
+- 🕸️ **[OWASP ZAP](https://www.za.org/)** - Open-source web application security scanner.
 - 🛜 **[Nmap Vulners](https://github.com/vulnersCom/nmap-vulners)** - Nmap NSE script for CVE detection.
 - 🔎 **[Retire.js](https://github.com/RetireJS/retire.js)** - JavaScript library vulnerability scanner.
 - 🚀 **[BugBoard](https://github.com/yogsec/BugBoard)** - Bug hunter dashboard for vulnerability scanning, automation, and managing bug bounty workflows.
@@ -1398,6 +1398,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 - 🖥️ [**HostMeNow**](https://hostmenow.org/backstage/aff.php?aff=168) - Anonymous offshore hosting: cPanel, VPS, dedicated servers, LTE proxies, and more. Pay with 100+ cryptocurrencies. Use code SAFE for one month of free cPanel hosting.
 - 🧑‍💻 **[Geonix](https://geonix.com/?partner_link=Zktai4qaSI)** - IPv4/IPv6/ISP, and Mobile LTE proxies for security testing. If you want to save money feel free to use this promo code at checkout: HTGR1.
+- 🖥️ [**Enigma Shop**](https://enigma-shop.shop?utm_source=chatgpt.com) - Online marketplace offering digital accounts, VPN and proxy services, dedicated servers, email accounts, antivirus software, social media accounts, and other digital products.
 - 🌐 **[PROXY-SOLUTIONS.net](https://proxy-solutions.net)** - A proxy server provider providing IP addresses for proxy servers, internet service providers, and mobile devices in over 200 locations. Promo code for a 5% discount: Y1xpdOA8Xr.
 - 🖥️ **[OnionLand Hosting](https://onionlandhosting.com)** - OnionLand Hosting is a cryptocurrency-available Tor hidden-service hosting provider.
 - 🌐 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for running security tools, labs, and privacy-oriented infrastructure.
