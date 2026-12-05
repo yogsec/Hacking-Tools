@@ -19,6 +19,7 @@
 [![Osintly](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/osintly.png?raw=true)](https://osint.ly/?utm_source=github&utm_medium=referral&utm_campaign=hacking_tools)
 [![HostMeNow](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/hostmenow.png?raw=true)](https://hostmenow.org/backstage/aff.php?aff=168)
 [![IP Trackers](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/ip-trackers.png?raw=true)](https://www.ip-trackers.com/)
+[![Spiderfoot.tools](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/spiderfoot.png?raw=true)](https://spiderfoot.tools/)
 
 
 
@@ -158,6 +159,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 **[urlcap](https://urlcap.com/?utm_source=chatgpt.com)** - HTTP capture and analysis API for inspecting requests and responses, extracting structured web data, and detecting bots and crawlers.
 - 🕵️ **[Maltego](https://www.maltego.com/)** - OSINT and data mining tool for information analysis.
 - 📨 **[theHarvester](https://github.com/laramies/theHarvester)** - Tool to gather emails, subdomains, hosts, and more.
+- 🕵️‍♂️ **[SpiderFoot](https://spiderfoot.tools/)** - Online OSINT service for gathering and analyzing publicly available information to discover domains, IP addresses, emails, and other digital footprints.
 - 🔗 **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - Full-featured web reconnaissance framework.
 - 🔍 **[Amass](https://github.com/OWASP/Amass)** - Network mapping and external asset discovery tool.
 - 🗂️ **[Sublist3r](https://github.com/aboul3la/Sublist3r)** - Subdomain enumeration using search engines.
