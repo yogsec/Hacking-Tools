@@ -512,6 +512,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧮 **[Trivy](https://github.com/aquasecurity/trivy)** - Comprehensive vulnerability scanner for containers, filesystems, Git repositories, and dependencies, with SBOM generation and scanning capabilities for supply chain visibility.
 - 🔬 **[Grype](https://github.com/anchore/grype)** - An SBOM-first vulnerability scanner for container images and filesystems from Anchore, featuring threat prioritization with EPSS scores and CISA KEV indicators for supply chain risk assessment.
 - 📦 **[Syft](https://github.com/anchore/syft)** - A CLI tool and library for generating Software Bills of Materials (SBOMs) from container images and filesystems, supporting CycloneDX and SPDX formats.
+- 🔎 **[npmscan](https://npmscan.com/)** - Free web tool for checking npm packages before you install them: shows maintainers and recent maintainer changes, publish provenance, install scripts, and known vulnerabilities from OSV and GitHub Advisories. Paste a package.json at [npmscan.com/analyze](https://npmscan.com/analyze) to scan all dependencies at once, no login required.
 
 ---
 
