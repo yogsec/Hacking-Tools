@@ -160,8 +160,8 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🕵️ **[Maltego](https://www.maltego.com/)** - OSINT and data mining tool for information analysis.
 - 📨 **[theHarvester](https://github.com/laramies/theHarvester)** - Tool to gather emails, subdomains, hosts, and more.
 - 🕵️‍♂️ **[SpiderFoot](https://spiderfoot.tools/)** - Online OSINT service for gathering and analyzing publicly available information to discover domains, IP addresses, emails, and other digital footprints.
-- 🛡️ **[Ubikron**](https://www.ubikron.com)** - Ubikron is an OSINT platform that helps security researchers and investigators collect, analyze, and connect publicly available information for digital investigations.
-- 🔍 **[Vortimo**](https://www.vortimo.com)** - Vortimo is an OSINT investigation platform that helps researchers collect, organize, and analyze online information to support digital investigations and threat intelligence.
+- 🛡️ **[Ubikron](https://www.ubikron.com)** - Ubikron is an OSINT platform that helps security researchers and investigators collect, analyze, and connect publicly available information for digital investigations.
+- 🔍 **[Vortimo](https://www.vortimo.com)** - Vortimo is an OSINT investigation platform that helps researchers collect, organize, and analyze online information to support digital investigations and threat intelligence.
 - 🔗 **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - Full-featured web reconnaissance framework.
 - 🔍 **[Amass](https://github.com/OWASP/Amass)** - Network mapping and external asset discovery tool.
 - 🗂️ **[Sublist3r](https://github.com/aboul3la/Sublist3r)** - Subdomain enumeration using search engines.
