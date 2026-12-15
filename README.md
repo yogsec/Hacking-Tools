@@ -140,7 +140,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌍 **[APIFreaks](https://apifreaks.com/)** - A robust, high-performance API hub delivering 100+ real-time APIs across 20+ categories-including IP intelligence, domain lookups, email validation, timezone data, live weather, commodity pricing, PDF generation, web screenshots, and exchange rates. Built for enterprise scalability and developer speed, ApiFreaks powers modern financial platforms, multi-currency e-commerce applications, cybersecurity solutions, and automated business workflows.
 - 🔎 [**UserSearch**](https://usersearch.com/) - OSINT tool for searching usernames across multiple online platforms to identify public profiles, discover digital footprints, and uncover potential connections. Useful for online investigations, identity research, threat intelligence, and SOCMINT.
 - 🌐 **[IP-Lookup.org](https://www.ip-lookup.org/)** - IP lookup and intelligence tool for checking IP geolocation, ISP, organization, ASN, hostname, IP reputation, VPN/proxy detection, Whois information, and network details.
-- 🔎 **[Osintly](https://osint.ly/?utm_source=github&utm_medium=referral&utm_campaign=hacking_tools)** - All-in-one OSINT platform combining hundreds of search modules, investigation tools, public data sources, intelligence APIs, and collaborative workspaces in a single place.
+- 🔎 **[Osintly](https://osint.ly/_source=github&utm_medium=referral&utm_campaign=hacking_tools)** - All-in-one OSINT platform combining hundreds of search modules, investigation tools, public data sources, intelligence APIs, and collaborative workspaces in a single place.
 - 🌐 **[OnionLand Search](https://onionland.live)** Onionland Search is a deep-web search engine that indexes Tor onion services.
 - 🕵️ **[OSINT Search](https://osintsearch.org/)** - OSINTsearch is a live OSINT search engine. Find matching profiles, former usernames and traces of deleted accounts where sources return them.
 - 🔎 **[DAEMON Intelligence](https://daemon-intelligence.com/en/)** - OSINT and private intelligence services for investigations, background checks, digital footprint analysis, and risk assessment.
@@ -748,29 +748,29 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## ICS/SCADA Security
 
-- 🏭 [**IndustrialXPL-Forge (IXF)**](https://github.com/mrhenrike/IndustrialXPL-Forge?utm_source=chatgpt.com) - Python-based OT/ICS security framework with 976+ modules covering 50+ vendors and 50 protocols.
-- 🗺️ [**GRASSMARLIN**](https://github.com/nsacyber/GRASSMARLIN?utm_source=chatgpt.com) - NSA tool for passive ICS network discovery, asset inventory, and topology mapping.
-- 🧪 [**PyPLCploit**](https://dlnext.acm.org/doi/10.1145/3775042.3807881?utm_source=chatgpt.com) - Vendor-agnostic framework for PLC security research and vulnerability discovery.
-- 🔍 [**plcscan**](https://github.com/meeas/plcscan?utm_source=chatgpt.com) - Discovers and enumerates Siemens S7 PLC devices.
-- 📡 [**OT/ICS Security Auditor**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool?utm_source=chatgpt.com) - Industrial protocol scanner with risk scoring and security assessments.
-- 🧰 [**S7scan / s7-info**](https://github.com/meeas/plcscan?utm_source=chatgpt.com) - Extracts Siemens S7 PLC models, modules, and firmware details.
-- 🎮 [**ModbusPal**](https://esf.eurotech.com/v5.2.0/docs/modbus-application-in-kura-wires?utm_source=chatgpt.com) - Modbus slave simulator for protocol testing and lab environments.
-- 🛡️ [**S.I.D.E.**](https://github.com/UmbertoDellaMonica/S.I.D.E.?utm_source=chatgpt.com) - ICS/SCADA intrusion detection system with anomaly detection and real-time alerts.
-- 🔬 [**Protofire**](https://github.com/ridpath/protofire?utm_source=chatgpt.com) - Modular OT/ICS protocol fuzzer with PCAP replay and anomaly detection.
-- 📊 [**Zeek S7comm Plugin**](https://repos.ecosyste.ms/topics/ics-security?utm_source=chatgpt.com) - Analyzes and logs Siemens S7 network traffic.
-- 📋 [**ICS-Pentesting-Tools**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Curated collection of ICS security and penetration testing tools.
-- 🔑 [**ics-default-passwords**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Collection of default credentials for ICS/SCADA equipment.
-- 📚 [**awesome-ics-writeups**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - ICS security research, penetration testing reports, and case studies.
-- 🧪 [**ICS-TestBed-Framework**](https://repos.ecosyste.ms/topics/ics?utm_source=chatgpt.com) - Framework for building ICS security labs and simulations.
-- 🔧 [**sixnet-tools**](https://repos.ecosyste.ms/topics/ics-security?utm_source=chatgpt.com) - Security assessment tools for Sixnet RTUs.
-- 📡 [**s7comm_security_framework**](https://github.com/ridpath/SCADA-OT-CheatSheet-Advanced-ICS-Hacking-Playbook/blob/main/tools/s7comm_security_framework/s7comm_exploit.py?utm_source=chatgpt.com) - Siemens S7comm security assessment and fingerprinting framework.
-- 🔍 [**Shodan / Censys**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - Search engines for identifying publicly exposed ICS devices.
-- 📦 [**Wireshark ICS Dissectors**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - Analyzes industrial protocols such as Modbus, DNP3, and OPC UA.
-- ⚙️ [**Metasploit ICS Modules**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content?utm_source=chatgpt.com) - ICS-specific modules for controlled security testing.
-- 🧪 [**OpenPLC**](https://github.com/thiagoralves/OpenPLC_v3?utm_source=chatgpt.com) - Open-source PLC runtime and simulator for building OT security labs.
-- 🧪 [**PyModbus**](https://github.com/pymodbus/pymodbus?utm_source=chatgpt.com) - Python library for Modbus communication, simulation, and protocol testing.
-- 🏗️ [**GRFICSv3**](https://github.com/Fortiphyd/GRFICSv3?utm_source=chatgpt.com) - Realistic OT security training lab with PLCs, HMIs, network simulation, and defensive tools.
-- 🔬 [**IoT Security Audit Tool**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool?utm_source=chatgpt.com) - Security auditing toolkit for industrial and IoT protocols with risk scoring.
+- 🏭 [**IndustrialXPL-Forge (IXF)**](https://github.com/mrhenrike/IndustrialXPL-Forge) - Python-based OT/ICS security framework with 976+ modules covering 50+ vendors and 50 protocols.
+- 🗺️ [**GRASSMARLIN**](https://github.com/nsacyber/GRASSMARLIN) - NSA tool for passive ICS network discovery, asset inventory, and topology mapping.
+- 🧪 [**PyPLCploit**](https://dlnext.acm.org/doi/10.1145/3775042.3807881) - Vendor-agnostic framework for PLC security research and vulnerability discovery.
+- 🔍 [**plcscan**](https://github.com/meeas/plcscan) - Discovers and enumerates Siemens S7 PLC devices.
+- 📡 [**OT/ICS Security Auditor**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool) - Industrial protocol scanner with risk scoring and security assessments.
+- 🧰 [**S7scan / s7-info**](https://github.com/meeas/plcscan) - Extracts Siemens S7 PLC models, modules, and firmware details.
+- 🎮 [**ModbusPal**](https://esf.eurotech.com/v5.2.0/docs/modbus-application-in-kura-wires) - Modbus slave simulator for protocol testing and lab environments.
+- 🛡️ [**S.I.D.E.**](https://github.com/UmbertoDellaMonica/S.I.D.E.) - ICS/SCADA intrusion detection system with anomaly detection and real-time alerts.
+- 🔬 [**Protofire**](https://github.com/ridpath/protofire) - Modular OT/ICS protocol fuzzer with PCAP replay and anomaly detection.
+- 📊 [**Zeek S7comm Plugin**](https://repos.ecosyste.ms/topics/ics-security) - Analyzes and logs Siemens S7 network traffic.
+- 📋 [**ICS-Pentesting-Tools**](https://repos.ecosyste.ms/topics/ics) - Curated collection of ICS security and penetration testing tools.
+- 🔑 [**ics-default-passwords**](https://repos.ecosyste.ms/topics/ics) - Collection of default credentials for ICS/SCADA equipment.
+- 📚 [**awesome-ics-writeups**](https://repos.ecosyste.ms/topics/ics) - ICS security research, penetration testing reports, and case studies.
+- 🧪 [**ICS-TestBed-Framework**](https://repos.ecosyste.ms/topics/ics) - Framework for building ICS security labs and simulations.
+- 🔧 [**sixnet-tools**](https://repos.ecosyste.ms/topics/ics-security) - Security assessment tools for Sixnet RTUs.
+- 📡 [**s7comm_security_framework**](https://github.com/ridpath/SCADA-OT-CheatSheet-Advanced-ICS-Hacking-Playbook/blob/main/tools/s7comm_security_framework/s7comm_exploit.py) - Siemens S7comm security assessment and fingerprinting framework.
+- 🔍 [**Shodan / Censys**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content) - Search engines for identifying publicly exposed ICS devices.
+- 📦 [**Wireshark ICS Dissectors**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content) - Analyzes industrial protocols such as Modbus, DNP3, and OPC UA.
+- ⚙️ [**Metasploit ICS Modules**](https://pyxida.aueb.gr/server/api/core/bitstreams/e1c13860-502a-4ef6-b5a3-ded20368be05/content) - ICS-specific modules for controlled security testing.
+- 🧪 [**OpenPLC**](https://github.com/thiagoralves/OpenPLC_v3) - Open-source PLC runtime and simulator for building OT security labs.
+- 🧪 [**PyModbus**](https://github.com/pymodbus/pymodbus) - Python library for Modbus communication, simulation, and protocol testing.
+- 🏗️ [**GRFICSv3**](https://github.com/Fortiphyd/GRFICSv3) - Realistic OT security training lab with PLCs, HMIs, network simulation, and defensive tools.
+- 🔬 [**IoT Security Audit Tool**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool) - Security auditing toolkit for industrial and IoT protocols with risk scoring.
 
 ---
 
@@ -793,150 +793,150 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Malware Development
 
-- 🔴 [**Coldfire**](https://github.com/redcode-labs/Coldfire?utm_source=chatgpt.com) - Go library for security research and malware development.
-- 🐍 [**Rust for Malware Development**](https://github.com/Whitecat18/Rust-for-Malware-Development?utm_source=chatgpt.com) - Rust-based offensive security research and development.
-- 📚 [**Awesome Malware Development**](https://github.com/rootkit-io/awesome-malware-development?utm_source=chatgpt.com) - Curated malware development and security research resources.
-- 🧰 [**Donut**](https://github.com/TheWover/donut?utm_source=chatgpt.com) - Generates position-independent shellcode for security testing.
-- 🦅 [**Sliver**](https://github.com/BishopFox/sliver?utm_source=chatgpt.com) - Cross-platform adversary emulation framework.
-- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc?utm_source=chatgpt.com) - Open-source C2 framework for red team operations.
-- 🎯 [**ScareCrow**](https://github.com/optiv/ScareCrow?utm_source=chatgpt.com) - Payload generation framework for defensive security testing.
-- 🦠 [**BYOB**](https://github.com/malwaredllc/byob?utm_source=chatgpt.com) - Open-source post-exploitation research framework.
-- 🔧 [**OffensiveNim**](https://github.com/byt3bl33d3r/OffensiveNim?utm_source=chatgpt.com) - Nim-based offensive security research toolkit.
-- 🧬 [**SharpSploit**](https://github.com/cobbr/SharpSploit?utm_source=chatgpt.com) - C# library for .NET security research.
-- 🎭 [**ScareCrow (Tylous)**](https://github.com/Tylous/ScareCrow?utm_source=chatgpt.com) - Payload development framework for security testing.
-- 🧪 [**Phantom-Evasion**](https://github.com/oddcod3/Phantom-Evasion?utm_source=chatgpt.com) - Framework for studying payload obfuscation techniques.
-- 🐍 [**Veil-Evasion**](https://github.com/Veil-Framework/Veil-Evasion?utm_source=chatgpt.com) - Framework for testing antivirus detection capabilities.
-- 🧰 [**PEzor**](https://github.com/phra/PEzor?utm_source=chatgpt.com) - Executable packing and obfuscation framework.
-- 🦀 [**RustRedOps**](https://github.com/Whitecat18/Rust-for-Malware-Development?utm_source=chatgpt.com) - Rust-based red team development resources.
-- 🏗️ [**Tradecraft Garden**](https://github.com/rasta-mouse/Tradecraft-Garden?utm_source=chatgpt.com) - Development environment for shellcode and PIC research.
-- 🐍 [**DarkArmour**](https://github.com/bats3c/darkarmour?utm_source=chatgpt.com) - Windows binary protection and memory execution research tool.
-- 🧬 [**Shhhloader**](https://github.com/icyguider/Shhhloader?utm_source=chatgpt.com) - Shellcode loader research project.
-- 🎯 [**Inceptor**](https://github.com/klezvirus/inceptor?utm_source=chatgpt.com) - Template-driven payload development framework.
-- 🐺 [**Charlotte**](https://github.com/9emin1/charlotte?utm_source=chatgpt.com) - C++ shellcode launcher research project.
-- 🧪 [**GadgetToJScript**](https://github.com/med0x2e/GadgetToJScript?utm_source=chatgpt.com) - Research tool for .NET serialization and script execution.
-- 🔬 [**Pafish**](https://github.com/a0rtega/pafish?utm_source=chatgpt.com) - Tests sandbox and virtual machine detection capabilities.
-- 🦀 [**SysWhispers**](https://github.com/jthuraisamy/SysWhispers?utm_source=chatgpt.com) - Windows syscall research and generation tool.
-- 🐍 [**Obfusk8**](https://github.com/x86byte/Obfusk8?utm_source=chatgpt.com) - C++ library for binary obfuscation research.
-- 🧰 [**ProtectMyTooling**](https://github.com/mgeeky/ProtectMyTooling?utm_source=chatgpt.com) - Framework for analyzing executable packing and protection.
-- 🐺 [**Killer**](https://github.com/0xHossam/Killer?utm_source=chatgpt.com) - Windows security tool for AV/EDR testing.
-- 🧪 [**BYOVD Research**](https://github.com/BlackSnufkin/BYOVD?utm_source=chatgpt.com) - Research on vulnerable drivers and Windows kernel security.
-- 📚 [**Malware Development for Ethical Hackers**](https://github.com/PacktPublishing/Malware-Development-for-Ethical-Hackers?utm_source=chatgpt.com) - Educational resources for malware analysis and development.
-- 🧪 [**Maldev for Dummies**](https://github.com/chvancooten/maldev-for-dummies?utm_source=chatgpt.com) - Beginner-friendly workshop on malware development concepts.
-- 🔬 [**DarkWidow**](https://github.com/reveng007/DarkWidow?utm_source=chatgpt.com) - Windows security research project focused on process injection techniques.
+- 🔴 [**Coldfire**](https://github.com/redcode-labs/Coldfire) - Go library for security research and malware development.
+- 🐍 [**Rust for Malware Development**](https://github.com/Whitecat18/Rust-for-Malware-Development) - Rust-based offensive security research and development.
+- 📚 [**Awesome Malware Development**](https://github.com/rootkit-io/awesome-malware-development) - Curated malware development and security research resources.
+- 🧰 [**Donut**](https://github.com/TheWover/donut) - Generates position-independent shellcode for security testing.
+- 🦅 [**Sliver**](https://github.com/BishopFox/sliver) - Cross-platform adversary emulation framework.
+- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc) - Open-source C2 framework for red team operations.
+- 🎯 [**ScareCrow**](https://github.com/optiv/ScareCrow) - Payload generation framework for defensive security testing.
+- 🦠 [**BYOB**](https://github.com/malwaredllc/byob) - Open-source post-exploitation research framework.
+- 🔧 [**OffensiveNim**](https://github.com/byt3bl33d3r/OffensiveNim) - Nim-based offensive security research toolkit.
+- 🧬 [**SharpSploit**](https://github.com/cobbr/SharpSploit) - C# library for .NET security research.
+- 🎭 [**ScareCrow (Tylous)**](https://github.com/Tylous/ScareCrow) - Payload development framework for security testing.
+- 🧪 [**Phantom-Evasion**](https://github.com/oddcod3/Phantom-Evasion) - Framework for studying payload obfuscation techniques.
+- 🐍 [**Veil-Evasion**](https://github.com/Veil-Framework/Veil-Evasion) - Framework for testing antivirus detection capabilities.
+- 🧰 [**PEzor**](https://github.com/phra/PEzor) - Executable packing and obfuscation framework.
+- 🦀 [**RustRedOps**](https://github.com/Whitecat18/Rust-for-Malware-Development) - Rust-based red team development resources.
+- 🏗️ [**Tradecraft Garden**](https://github.com/rasta-mouse/Tradecraft-Garden) - Development environment for shellcode and PIC research.
+- 🐍 [**DarkArmour**](https://github.com/bats3c/darkarmour) - Windows binary protection and memory execution research tool.
+- 🧬 [**Shhhloader**](https://github.com/icyguider/Shhhloader) - Shellcode loader research project.
+- 🎯 [**Inceptor**](https://github.com/klezvirus/inceptor) - Template-driven payload development framework.
+- 🐺 [**Charlotte**](https://github.com/9emin1/charlotte) - C++ shellcode launcher research project.
+- 🧪 [**GadgetToJScript**](https://github.com/med0x2e/GadgetToJScript) - Research tool for .NET serialization and script execution.
+- 🔬 [**Pafish**](https://github.com/a0rtega/pafish) - Tests sandbox and virtual machine detection capabilities.
+- 🦀 [**SysWhispers**](https://github.com/jthuraisamy/SysWhispers) - Windows syscall research and generation tool.
+- 🐍 [**Obfusk8**](https://github.com/x86byte/Obfusk8) - C++ library for binary obfuscation research.
+- 🧰 [**ProtectMyTooling**](https://github.com/mgeeky/ProtectMyTooling) - Framework for analyzing executable packing and protection.
+- 🐺 [**Killer**](https://github.com/0xHossam/Killer) - Windows security tool for AV/EDR testing.
+- 🧪 [**BYOVD Research**](https://github.com/BlackSnufkin/BYOVD) - Research on vulnerable drivers and Windows kernel security.
+- 📚 [**Malware Development for Ethical Hackers**](https://github.com/PacktPublishing/Malware-Development-for-Ethical-Hackers) - Educational resources for malware analysis and development.
+- 🧪 [**Maldev for Dummies**](https://github.com/chvancooten/maldev-for-dummies) - Beginner-friendly workshop on malware development concepts.
+- 🔬 [**DarkWidow**](https://github.com/reveng007/DarkWidow) - Windows security research project focused on process injection techniques.
 
 ---
 
 
 ## Malware Analysis
 
-- 🔬 [**CAPA**](https://github.com/mandiant/capa?utm_source=chatgpt.com) - Identifies malware capabilities through static analysis.
-- 🧪 [**Cuckoo Sandbox**](https://github.com/cuckoosandbox/cuckoo?utm_source=chatgpt.com) - Automated malware analysis in isolated environments.
-- 🏗️ [**FLARE VM**](https://github.com/mandiant/flare-vm?utm_source=chatgpt.com) - Windows toolkit for malware analysis and reverse engineering.
-- 🐧 [**REMnux**](https://remnux.org/?utm_source=chatgpt.com) - Linux toolkit for malware analysis and incident response.
-- 🧅 [**FlareVM MCP Server**](https://github.com/zixuantemp/flarevm-mcp?utm_source=chatgpt.com) - Enables AI agents to interact with isolated malware analysis environments.
-- 📦 [**Detect It Easy (DIE)**](https://github.com/horsicq/Detect-It-Easy?utm_source=chatgpt.com) - Identifies executable file formats, packers, and compilers.
-- 🖥️ [**Process Monitor**](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon?utm_source=chatgpt.com) - Monitors real-time Windows process, registry, and file activity.
-- 🕵️ [**Process Hacker**](https://processhacker.sourceforge.io/?utm_source=chatgpt.com) - Inspects Windows processes, memory, and system activity.
-- 🧰 [**Volatility**](https://www.volatilityfoundation.org/?utm_source=chatgpt.com) - Memory forensics framework for analyzing RAM dumps.
-- 🔍 [**PEStudio**](https://www.winitor.com/?utm_source=chatgpt.com) - Performs static analysis of Windows executable files.
-- 🎯 [**Ghidra**](https://ghidra-sre.org/?utm_source=chatgpt.com) - Reverse engineering suite for binary analysis and decompilation.
-- 🐛 [**x64dbg**](https://x64dbg.com/?utm_source=chatgpt.com) - Windows debugger for dynamic malware analysis.
-- 🧪 [**YARA**](https://virustotal.github.io/yara/?utm_source=chatgpt.com) - Detects and classifies malware using pattern-matching rules.
-- 🌐 [**Wireshark**](https://www.wireshark.org/?utm_source=chatgpt.com) - Analyzes network traffic and suspicious communications.
-- 🧫 [**FakeNet-NG**](https://github.com/mandiant/flare-fakenet-ng?utm_source=chatgpt.com) - Simulates network services to analyze malware communications.
-- 📊 [**ANY.RUN**](https://any.run/?utm_source=chatgpt.com) - Interactive online sandbox for malware analysis.
-- 🦅 [**Hybrid Analysis**](https://www.hybrid-analysis.com/?utm_source=chatgpt.com) - Cloud-based sandbox for automated malware analysis.
-- 🐍 [**FLOSS**](https://github.com/mandiant/flare-floss?utm_source=chatgpt.com) - Extracts and deobfuscates strings from malware binaries.
-- 📚 [**Awesome Malware Analysis**](https://github.com/brandonhimpfen/awesome-malware-analysis?utm_source=chatgpt.com) - Curated collection of malware analysis tools and resources.
-- 🧪 [**oletools**](https://github.com/decalage2/oletools?utm_source=chatgpt.com) - Analyzes malicious Office documents, macros, and embedded objects.
+- 🔬 [**CAPA**](https://github.com/mandiant/capa) - Identifies malware capabilities through static analysis.
+- 🧪 [**Cuckoo Sandbox**](https://github.com/cuckoosandbox/cuckoo) - Automated malware analysis in isolated environments.
+- 🏗️ [**FLARE VM**](https://github.com/mandiant/flare-vm) - Windows toolkit for malware analysis and reverse engineering.
+- 🐧 [**REMnux**](https://remnux.org/) - Linux toolkit for malware analysis and incident response.
+- 🧅 [**FlareVM MCP Server**](https://github.com/zixuantemp/flarevm-mcp) - Enables AI agents to interact with isolated malware analysis environments.
+- 📦 [**Detect It Easy (DIE)**](https://github.com/horsicq/Detect-It-Easy) - Identifies executable file formats, packers, and compilers.
+- 🖥️ [**Process Monitor**](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) - Monitors real-time Windows process, registry, and file activity.
+- 🕵️ [**Process Hacker**](https://processhacker.sourceforge.io/) - Inspects Windows processes, memory, and system activity.
+- 🧰 [**Volatility**](https://www.volatilityfoundation.org/) - Memory forensics framework for analyzing RAM dumps.
+- 🔍 [**PEStudio**](https://www.winitor.com/) - Performs static analysis of Windows executable files.
+- 🎯 [**Ghidra**](https://ghidra-sre.org/) - Reverse engineering suite for binary analysis and decompilation.
+- 🐛 [**x64dbg**](https://x64dbg.com/) - Windows debugger for dynamic malware analysis.
+- 🧪 [**YARA**](https://virustotal.github.io/yara/) - Detects and classifies malware using pattern-matching rules.
+- 🌐 [**Wireshark**](https://www.wireshark.org/) - Analyzes network traffic and suspicious communications.
+- 🧫 [**FakeNet-NG**](https://github.com/mandiant/flare-fakenet-ng) - Simulates network services to analyze malware communications.
+- 📊 [**ANY.RUN**](https://any.run/) - Interactive online sandbox for malware analysis.
+- 🦅 [**Hybrid Analysis**](https://www.hybrid-analysis.com/) - Cloud-based sandbox for automated malware analysis.
+- 🐍 [**FLOSS**](https://github.com/mandiant/flare-floss) - Extracts and deobfuscates strings from malware binaries.
+- 📚 [**Awesome Malware Analysis**](https://github.com/brandonhimpfen/awesome-malware-analysis) - Curated collection of malware analysis tools and resources.
+- 🧪 [**oletools**](https://github.com/decalage2/oletools) - Analyzes malicious Office documents, macros, and embedded objects.
 
 ---
 
 
 ## AI & Machine Learning Security
 
-- 🧪 [**PyRIT**](https://github.com/Azure/PyRIT?utm_source=chatgpt.com) - Microsoft's framework for generative AI security testing and red teaming.
-- 🎯 [**promptfoo**](https://github.com/promptfoo/promptfoo?utm_source=chatgpt.com) - LLM evaluation and automated vulnerability testing.
-- 🛡️ [**Garak**](https://github.com/NVIDIA/garak?utm_source=chatgpt.com) - Scans LLMs for prompt injection, jailbreaks, and data leakage.
-- 🧬 [**Giskard**](https://github.com/Giskard-AI/giskard?utm_source=chatgpt.com) - Tests LLM applications, agents, and RAG security.
-- 🧱 [**Guardrails AI**](https://github.com/guardrails-ai/guardrails?utm_source=chatgpt.com) - Adds validation and security controls to LLM applications.
-- 🚦 [**NeMo Guardrails**](https://github.com/NVIDIA/NeMo-Guardrails?utm_source=chatgpt.com) - Implements safety and policy controls for AI applications.
-- 🔍 [**Meta Llama Prompt Guard 2**](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M?utm_source=chatgpt.com) - Detects malicious prompts and prompt injection attempts.
-- 🧪 [**PurpleLlama**](https://github.com/meta-llama/PurpleLlama?utm_source=chatgpt.com) - Meta's toolkit for AI security assessment and benchmarking.
-- 🎯 [**HarmBench**](https://github.com/centerforaisafety/HarmBench?utm_source=chatgpt.com) - Framework for evaluating LLM safety and jailbreak resistance.
-- 🔬 [**Counterfit**](https://github.com/Azure/counterfit?utm_source=chatgpt.com) - Automates adversarial security testing of machine learning models.
-- 🧅 [**LLM Guard**](https://github.com/protectai/llm-guard?utm_source=chatgpt.com) - Input/output security scanners for LLM applications.
-- 🛠️ [**EasyJailbreak**](https://github.com/EasyJailbreak/EasyJailbreak?utm_source=chatgpt.com) - Framework for testing LLM jailbreak vulnerabilities.
-- 📦 [**ModelScan**](https://github.com/protectai/modelscan?utm_source=chatgpt.com) - Detects malicious code in serialized machine learning models.
-- 🏗️ [**CycloneDX ML-BOM**](https://cyclonedx.org/?utm_source=chatgpt.com) - Standard for tracking ML model components and dependencies.
-- 🔐 [**OpenSSF Model Signing**](https://github.com/ossf/model-signing?utm_source=chatgpt.com) - Protects ML model integrity and verifies provenance.
-- 🧪 [**Fickling**](https://github.com/trailofbits/fickling?utm_source=chatgpt.com) - Analyzes Python Pickle files for malicious payloads.
-- 🕵️ [**AI-UTM**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - AI security platform for protecting LLMs and agent applications.
-- 🛡️ [**AI Defense (Cisco)**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - AI security platform for guardrails and agent protection.
-- 🔍 [**weaponized-ai-scan**](https://github.com/scadastrangelove/awesome-ai-security-tools?utm_source=chatgpt.com) - AI security scanning tools for identifying LLM vulnerabilities.
-- 🎭 [**Rebuff**](https://github.com/protectai/rebuff?utm_source=chatgpt.com) - Archived framework for detecting prompt injection attacks.
-- 🧪 [**LLAMATOR**](https://github.com/LLAMATOR-Core/llamator?utm_source=chatgpt.com) - Automated red-teaming framework for conversational AI.
-- 📊 [**LangKit**](https://github.com/whylabs/langkit?utm_source=chatgpt.com) - Monitors LLM security, toxicity, PII, and prompt injection.
-- 🐍 [**PIMap**](https://github.com/cyberark/PIMap?utm_source=chatgpt.com) - Automated black-box prompt injection testing tool.
-- 🧬 [**Vulcan**](https://genai.owasp.org/ai-security-solutions-landscape/?utm_source=chatgpt.com) - Automated red-teaming and vulnerability assessment for LLMs.
+- 🧪 [**PyRIT**](https://github.com/Azure/PyRIT) - Microsoft's framework for generative AI security testing and red teaming.
+- 🎯 [**promptfoo**](https://github.com/promptfoo/promptfoo) - LLM evaluation and automated vulnerability testing.
+- 🛡️ [**Garak**](https://github.com/NVIDIA/garak) - Scans LLMs for prompt injection, jailbreaks, and data leakage.
+- 🧬 [**Giskard**](https://github.com/Giskard-AI/giskard) - Tests LLM applications, agents, and RAG security.
+- 🧱 [**Guardrails AI**](https://github.com/guardrails-ai/guardrails) - Adds validation and security controls to LLM applications.
+- 🚦 [**NeMo Guardrails**](https://github.com/NVIDIA/NeMo-Guardrails) - Implements safety and policy controls for AI applications.
+- 🔍 [**Meta Llama Prompt Guard 2**](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M) - Detects malicious prompts and prompt injection attempts.
+- 🧪 [**PurpleLlama**](https://github.com/meta-llama/PurpleLlama) - Meta's toolkit for AI security assessment and benchmarking.
+- 🎯 [**HarmBench**](https://github.com/centerforaisafety/HarmBench) - Framework for evaluating LLM safety and jailbreak resistance.
+- 🔬 [**Counterfit**](https://github.com/Azure/counterfit) - Automates adversarial security testing of machine learning models.
+- 🧅 [**LLM Guard**](https://github.com/protectai/llm-guard) - Input/output security scanners for LLM applications.
+- 🛠️ [**EasyJailbreak**](https://github.com/EasyJailbreak/EasyJailbreak) - Framework for testing LLM jailbreak vulnerabilities.
+- 📦 [**ModelScan**](https://github.com/protectai/modelscan) - Detects malicious code in serialized machine learning models.
+- 🏗️ [**CycloneDX ML-BOM**](https://cyclonedx.org/) - Standard for tracking ML model components and dependencies.
+- 🔐 [**OpenSSF Model Signing**](https://github.com/ossf/model-signing) - Protects ML model integrity and verifies provenance.
+- 🧪 [**Fickling**](https://github.com/trailofbits/fickling) - Analyzes Python Pickle files for malicious payloads.
+- 🕵️ [**AI-UTM**](https://genai.owasp.org/ai-security-solutions-landscape/) - AI security platform for protecting LLMs and agent applications.
+- 🛡️ [**AI Defense (Cisco)**](https://genai.owasp.org/ai-security-solutions-landscape/) - AI security platform for guardrails and agent protection.
+- 🔍 [**weaponized-ai-scan**](https://github.com/scadastrangelove/awesome-ai-security-tools) - AI security scanning tools for identifying LLM vulnerabilities.
+- 🎭 [**Rebuff**](https://github.com/protectai/rebuff) - Archived framework for detecting prompt injection attacks.
+- 🧪 [**LLAMATOR**](https://github.com/LLAMATOR-Core/llamator) - Automated red-teaming framework for conversational AI.
+- 📊 [**LangKit**](https://github.com/whylabs/langkit) - Monitors LLM security, toxicity, PII, and prompt injection.
+- 🐍 [**PIMap**](https://github.com/cyberark/PIMap) - Automated black-box prompt injection testing tool.
+- 🧬 [**Vulcan**](https://genai.owasp.org/ai-security-solutions-landscape/) - Automated red-teaming and vulnerability assessment for LLMs.
 
 ---
 
 
 ## Red Team / Adversary Simulation
 
-- 🎯 [**Cobalt Strike**](https://www.cobaltstrike.com/?utm_source=chatgpt.com) - Commercial framework for adversary simulation and red team operations.
-- 🦅 [**Sliver**](https://github.com/BishopFox/sliver?utm_source=chatgpt.com) - Open-source cross-platform command-and-control (C2) framework.
-- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc?utm_source=chatgpt.com) - Open-source post-exploitation and C2 framework.
-- 🧩 [**Mythic**](https://github.com/its-a-feature/Mythic?utm_source=chatgpt.com) - Collaborative, modular C2 framework for red team operations.
-- 🎯 [**Brute Ratel C4**](https://bruteratel.com/?utm_source=chatgpt.com) - Commercial adversary simulation and security testing framework.
-- 🦅 [**Nighthawk**](https://www.nighthawkc2.io/?utm_source=chatgpt.com) - Commercial C2 framework for advanced adversary emulation.
-- ⚡ [**Empire**](https://github.com/EmpireProject/Empire?utm_source=chatgpt.com) - PowerShell and Python framework for post-exploitation testing.
-- 🐍 [**Covenant**](https://github.com/cobbr/Covenant?utm_source=chatgpt.com) - Collaborative .NET-based C2 framework.
-- 🧪 [**Foojank**](https://github.com/foohq/foojank?utm_source=chatgpt.com) - Open-source C2 framework built on NATS.
-- 🎭 [**Metasploit Framework**](https://www.metasploit.com/?utm_source=chatgpt.com) - Penetration testing framework for exploit development and vulnerability validation.
-- 🔧 [**Impacket**](https://github.com/fortra/impacket?utm_source=chatgpt.com) - Python library for network protocol testing and security assessments.
-- 🦊 [**Rubeus**](https://github.com/GhostPack/Rubeus?utm_source=chatgpt.com) - C# toolkit for Kerberos security testing.
-- 🔑 [**Mimikatz**](https://github.com/gentilkiwi/mimikatz?utm_source=chatgpt.com) - Windows credential analysis and security testing tool.
+- 🎯 [**Cobalt Strike**](https://www.cobaltstrike.com/) - Commercial framework for adversary simulation and red team operations.
+- 🦅 [**Sliver**](https://github.com/BishopFox/sliver) - Open-source cross-platform command-and-control (C2) framework.
+- 🐺 [**Havoc**](https://github.com/HavocFramework/Havoc) - Open-source post-exploitation and C2 framework.
+- 🧩 [**Mythic**](https://github.com/its-a-feature/Mythic) - Collaborative, modular C2 framework for red team operations.
+- 🎯 [**Brute Ratel C4**](https://bruteratel.com/) - Commercial adversary simulation and security testing framework.
+- 🦅 [**Nighthawk**](https://www.nighthawkc2.io/) - Commercial C2 framework for advanced adversary emulation.
+- ⚡ [**Empire**](https://github.com/EmpireProject/Empire) - PowerShell and Python framework for post-exploitation testing.
+- 🐍 [**Covenant**](https://github.com/cobbr/Covenant) - Collaborative .NET-based C2 framework.
+- 🧪 [**Foojank**](https://github.com/foohq/foojank) - Open-source C2 framework built on NATS.
+- 🎭 [**Metasploit Framework**](https://www.metasploit.com/) - Penetration testing framework for exploit development and vulnerability validation.
+- 🔧 [**Impacket**](https://github.com/fortra/impacket) - Python library for network protocol testing and security assessments.
+- 🦊 [**Rubeus**](https://github.com/GhostPack/Rubeus) - C# toolkit for Kerberos security testing.
+- 🔑 [**Mimikatz**](https://github.com/gentilkiwi/mimikatz) - Windows credential analysis and security testing tool.
 
 ---
 
 
 ## Purple Team
 
-- 🎯 [**Atomic Red Team**](https://github.com/redcanaryco/atomic-red-team?utm_source=chatgpt.com) - ATT&CK-mapped tests for validating security detections.
-- 🏗️ [**MITRE Caldera**](https://github.com/mitre/caldera?utm_source=chatgpt.com) - Automated adversary emulation and attack simulation platform.
-- 📊 [**VECTR**](https://vectr.io/?utm_source=chatgpt.com) - Tracks purple team exercises and measures detection coverage.
-- ☁️ [**Stratus Red Team**](https://stratus-red-team.cloud/?utm_source=chatgpt.com) - Simulates cloud attacks to validate security controls.
-- 🧪 [**SimRun**](https://github.com/IBM/simrun?utm_source=chatgpt.com) - Automates attack simulations and validates SIEM detection rules.
-- 🛠️ [**TTPForge**](https://github.com/facebookincubator/TTPForge?utm_source=chatgpt.com) - YAML-based framework for automated adversary TTP simulations.
-- ✅ [**Validato**](https://validato.io/?utm_source=chatgpt.com) - Continuously validates security controls and detection capabilities.
-- 🔧 [**SentinelX**](https://pypi.org/project/sentinelx/?utm_source=chatgpt.com) - Framework for security testing and MITRE ATT&CK-based purple team simulations.
-- ⚙️ [**purpleteam (Go package)**](https://pkg.go.dev/github.com/KKloudTarus/synapse-ce@v0.2.1/internal/usecase/purpleteam?utm_source=chatgpt.com) - Measures adversary simulation and detection coverage.
-- 🎯 [**Invoke-AtomicRedTeam**](https://github.com/redcanaryco/invoke-atomicredteam?utm_source=chatgpt.com) - PowerShell module for executing Atomic Red Team tests.
-- 📚 [**Practical Purple Teaming**](https://ebooks.mpdl.mpg.de/ebooks/Record/EB002363926/Description?utm_source=chatgpt.com) - Book covering adversary emulation, detection engineering, and purple team operations.
-- 🐉 [**Kali Autopilot**](https://www.kali.org/tools/kali-autopilot/?utm_source=chatgpt.com) - Automates attack scenarios for red and purple team training.
+- 🎯 [**Atomic Red Team**](https://github.com/redcanaryco/atomic-red-team) - ATT&CK-mapped tests for validating security detections.
+- 🏗️ [**MITRE Caldera**](https://github.com/mitre/caldera) - Automated adversary emulation and attack simulation platform.
+- 📊 [**VECTR**](https://vectr.io/) - Tracks purple team exercises and measures detection coverage.
+- ☁️ [**Stratus Red Team**](https://stratus-red-team.cloud/) - Simulates cloud attacks to validate security controls.
+- 🧪 [**SimRun**](https://github.com/IBM/simrun) - Automates attack simulations and validates SIEM detection rules.
+- 🛠️ [**TTPForge**](https://github.com/facebookincubator/TTPForge) - YAML-based framework for automated adversary TTP simulations.
+- ✅ [**Validato**](https://validato.io/) - Continuously validates security controls and detection capabilities.
+- 🔧 [**SentinelX**](https://pypi.org/project/sentinelx/) - Framework for security testing and MITRE ATT&CK-based purple team simulations.
+- ⚙️ [**purpleteam (Go package)**](https://pkg.go.dev/github.com/KKloudTarus/synapse-ce@v0.2.1/internal/usecase/purpleteam) - Measures adversary simulation and detection coverage.
+- 🎯 [**Invoke-AtomicRedTeam**](https://github.com/redcanaryco/invoke-atomicredteam) - PowerShell module for executing Atomic Red Team tests.
+- 📚 [**Practical Purple Teaming**](https://ebooks.mpdl.mpg.de/ebooks/Record/EB002363926/Description) - Book covering adversary emulation, detection engineering, and purple team operations.
+- 🐉 [**Kali Autopilot**](https://www.kali.org/tools/kali-autopilot/) - Automates attack scenarios for red and purple team training.
 
 ---
 
 
 ## Blue Team / Defense
 
-- 🧠 [**Wazuh**](https://wazuh.com/?utm_source=chatgpt.com) - Open-source SIEM and XDR platform for threat detection and incident response.
-- 📡 [**Security Onion**](https://securityonion.net/?utm_source=chatgpt.com) - Platform for network security monitoring, threat hunting, and log analysis.
-- 🔍 [**Zeek**](https://zeek.org/?utm_source=chatgpt.com) - Network analysis framework for security monitoring and threat detection.
-- 🛡️ [**Suricata**](https://suricata.io/?utm_source=chatgpt.com) - Network IDS/IPS engine for real-time threat detection.
-- 🎯 [**YARA**](https://virustotal.github.io/yara/?utm_source=chatgpt.com) - Pattern-matching tool for malware identification and classification.
-- 📊 [**Splunk**](https://www.splunk.com/?utm_source=chatgpt.com) - SIEM platform for centralized log analysis and security monitoring.
-- 🏗️ [**DoD Blue Team Network Lab**](https://github.com/arisharazakhan-cpu/dod-blue-team-network-lab?utm_source=chatgpt.com) - Virtual lab for enterprise defense, SIEM, IDS/IPS, and network security.
-- 🔬 [**RedSentinel**](https://pypi.org/project/redsentinel/?utm_source=chatgpt.com) - AI-assisted defensive security assessment and reporting framework.
-- ⚙️ [**SentinelOps**](https://github.com/USH3R/BLUETEAM.-SentinelOps.-Defense-Detection-System-Dashboard?utm_source=chatgpt.com) - Defensive platform for log monitoring, anomaly detection, and incident reporting.
-- 📚 [**Blue Team Tools (Pluralsight)**](https://www.pluralsight.com/paths/blue-team-tools?utm_source=chatgpt.com) - Learning path covering blue team tools and security operations.
-- 🧪 [**Blue Team Tools: Defense against Adversary Activity**](https://www.pluralsight.com/courses/blue-team-tools-defense-adversary-activity-mitre?utm_source=chatgpt.com) - Course on MITRE ATT&CK and defensive security strategies.
-- 🔧 [**SharpHound / BloodHound**](https://github.com/BloodHoundAD/BloodHound?utm_source=chatgpt.com) - Active Directory attack path analysis for identifying security weaknesses.
-- 🕵️ [**Mimikatz**](https://github.com/gentilkiwi/mimikatz?utm_source=chatgpt.com) - Credential analysis tool for validating Windows credential protections.
-- 🔐 [**Credential Guard**](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/?utm_source=chatgpt.com) - Windows feature that protects credentials using virtualization-based security.
-- 📋 [**LAPS**](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview?utm_source=chatgpt.com) - Manages unique local administrator passwords to reduce lateral movement risks.
+- 🧠 [**Wazuh**](https://wazuh.com/) - Open-source SIEM and XDR platform for threat detection and incident response.
+- 📡 [**Security Onion**](https://securityonion.net/) - Platform for network security monitoring, threat hunting, and log analysis.
+- 🔍 [**Zeek**](https://zeek.org/) - Network analysis framework for security monitoring and threat detection.
+- 🛡️ [**Suricata**](https://suricata.io/) - Network IDS/IPS engine for real-time threat detection.
+- 🎯 [**YARA**](https://virustotal.github.io/yara/) - Pattern-matching tool for malware identification and classification.
+- 📊 [**Splunk**](https://www.splunk.com/) - SIEM platform for centralized log analysis and security monitoring.
+- 🏗️ [**DoD Blue Team Network Lab**](https://github.com/arisharazakhan-cpu/dod-blue-team-network-lab) - Virtual lab for enterprise defense, SIEM, IDS/IPS, and network security.
+- 🔬 [**RedSentinel**](https://pypi.org/project/redsentinel/) - AI-assisted defensive security assessment and reporting framework.
+- ⚙️ [**SentinelOps**](https://github.com/USH3R/BLUETEAM.-SentinelOps.-Defense-Detection-System-Dashboard) - Defensive platform for log monitoring, anomaly detection, and incident reporting.
+- 📚 [**Blue Team Tools (Pluralsight)**](https://www.pluralsight.com/paths/blue-team-tools) - Learning path covering blue team tools and security operations.
+- 🧪 [**Blue Team Tools: Defense against Adversary Activity**](https://www.pluralsight.com/courses/blue-team-tools-defense-adversary-activity-mitre) - Course on MITRE ATT&CK and defensive security strategies.
+- 🔧 [**SharpHound / BloodHound**](https://github.com/BloodHoundAD/BloodHound) - Active Directory attack path analysis for identifying security weaknesses.
+- 🕵️ [**Mimikatz**](https://github.com/gentilkiwi/mimikatz) - Credential analysis tool for validating Windows credential protections.
+- 🔐 [**Credential Guard**](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/) - Windows feature that protects credentials using virtualization-based security.
+- 📋 [**LAPS**](https://learn.microsoft.com/en-us/windows-server/identity/laps/laps-overview) - Manages unique local administrator passwords to reduce lateral movement risks.
 
 ---
 
