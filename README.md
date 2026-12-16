@@ -154,6 +154,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 **[ipapi.is](https://ipapi.is/)** - IP intelligence and geolocation service for identifying IP addresses, locations, ISPs, hosting providers, and VPN or proxy connections.
 - 🔎 **[ProxyDetect.live](https://proxydetect.live/)** - Proxy detection service for checking IP addresses and identifying potential proxies, VPNs, and other anonymization services.
 - 🕵️ **[OSINTNova](https://osintnova.com/)** - OSINTNova finds public information linked to usernames, emails, phone numbers, and more. It combines automated searches and AI-assisted reporting in one platform.
+- 🔎 **[Criminal IP Search Engine](https://search.criminalip.io/?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Internet-wide search engine for discovering and analyzing IP addresses, domains, open ports, running services, SSL certificates, geolocation, and exposed network infrastructure. Ideal for reconnaissance, asset discovery, and cybersecurity investigations.
 - 🌐 **[Check-Host](https://check-host.net/)** - Network monitoring and diagnostic tool for checking host availability, connectivity, ping, HTTP, TCP, and DNS from multiple locations.
 - 📊 **[Dato Capital](https://datocapital.com/)** - Business intelligence platform providing company information, corporate data, and business insights.
 - 📶 **[Kismet](https://www.kismetwireless.net/)** - Wireless network detector, sniffer, and intrusion detection.
@@ -188,6 +189,8 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Dark Web & OSINT
 
 - 🧅 **[Ahmia](https://ahmia.fi/)** - Tor-recommended dark web search engine that filters illegal content and is accessible via both clearnet and Tor.
+- 🌐 **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered Threat Exposure Management platform for discovering external attack surfaces, exposed assets, leaked credentials, sensitive information, and dark web exposures. Combines OSINT, threat intelligence, AI-driven analysis, and risk prioritization for security investigations.
+- 🕸️ **[Criminal IP ASM](https://www.criminalip.io/products/asm?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Threat intelligence-driven Attack Surface Management solution for discovering internet-facing assets, exposed services, leaked credentials, and sensitive information across OSINT and dark web sources. Useful for external asset discovery and organizational exposure monitoring.
 - 🔦 **[Torch](http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion)** - One of the oldest Tor search engines, indexing millions of .onion pages with no content filtering.
 - 🕸️ **[Excavator](http://excavatorhmccf33hkrallqhaixykvepc7zthh4bfrx46pqtfesd7nyd.onion)** - Unfiltered search engine indexing Tor and I2P with a free public API.
 - 🔍 **[Not Evil](http://notevilugs2d6juvkm4nkfd635tynfmh2vshxzbpr5y4emczdufcubqd.onion)** - Well-known unfiltered .onion search engine, often listed alongside Ahmia and Torch.
@@ -217,10 +220,11 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Threat Intelligence
 
-- 🧠 **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform.
+- 🧠 **[Criminal IP TI](https://www.criminalip.io/products/ti?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Cyber threat intelligence platform providing IP and domain reputation, malicious infrastructure detection, C2 server identification, vulnerability intelligence, phishing detection, and continuously updated threat feeds. Supports API integrations with SIEM, SOAR, and other security solutions.
 - 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based cyber threat intelligence platform.
 - 🎯 **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** - Automated IOC enrichment and analysis platform.
 - 🐉 **[Yeti](https://github.com/yeti-platform/yeti)** - CTI and DFIR investigation platform.
+- 🧠 **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform.
 - 📡 **[ThreatBus](https://github.com/tenzir/threatbus)** - Threat intelligence sharing and integration layer.
 - 🔄 **[IntelMQ](https://github.com/certtools/intelmq)** - Automated threat intelligence collection and processing framework.
 - 📊 **[ThreatDeck](https://github.com/ThreatDeck/ThreatDeck)** - Monitors threat intelligence feeds and updates.
@@ -322,6 +326,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Network Security
 
+- 🌐 **[Criminal IP ASM](https://www.criminalip.io/products/asm?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Attack Surface Management platform for monitoring internet-facing infrastructure, identifying exposed network services, detecting vulnerabilities, and assessing malicious activity associated with organizational assets. Supports continuous asset discovery and threat-based risk prioritization.
 - 🦈 **[Wireshark](https://www.wireshark.org/)** - The world's foremost network protocol analyzer, providing deep inspection of hundreds of protocols with live capture and offline analysis capabilities.
 - 📊 **[Zeek](https://zeek.org/)** - Powerful network analysis framework that produces high-fidelity transaction logs and supports deep protocol analysis for security monitoring.
 - 🛡️ **[Suricata](https://suricata.io/)** - High-performance Network IDS, IPS, and NSM engine using multi-threading for real-time threat detection and deep packet inspection.
@@ -377,6 +382,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧑‍💻 **[SmartScanner](https://www.thesmartscanner.com/)** - An AI-driven web vulnerability assessment tool designed to automate security scanning for websites, APIs, and web applications.
 - 🛡️ **[VulnWatch](https://vulnwatch.tech/)** - A cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing valuable insights to help security researchers and organizations stay ahead of potential risks.
 - 🧪 **[OpenVAS](https://github.com/greenbone/openvas-scanner)** - Open-source vulnerability scanner.
+- 🛡️ **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered threat exposure management platform for discovering exposed assets, identifying vulnerabilities, correlating CVEs with internet-facing infrastructure, and prioritizing security risks. Includes AI-assisted vulnerability analysis and non-intrusive web security testing.
 - 🛡️ **[Nessus](https://www.tenable.com/products/nessus)** - Commercial vulnerability assessment tool.
 - 🕵️‍♂️ **[Nikto](https://cirt.net/Nikto2)** - Web server scanner for detecting vulnerabilities.
 - 🐺 **[Wapiti](https://github.com/wapiti-scanner/wapiti)** - Web application security scanner.
@@ -750,6 +756,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 - 🏭 [**IndustrialXPL-Forge (IXF)**](https://github.com/mrhenrike/IndustrialXPL-Forge) - Python-based OT/ICS security framework with 976+ modules covering 50+ vendors and 50 protocols.
 - 🗺️ [**GRASSMARLIN**](https://github.com/nsacyber/GRASSMARLIN) - NSA tool for passive ICS network discovery, asset inventory, and topology mapping.
+- 🏭 **[Criminal IP Search Engine](https://search.criminalip.io/?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Internet-wide asset search engine that can help security researchers identify publicly exposed industrial network devices and services, investigate open ports, and analyze network infrastructure. Useful for authorized external asset discovery and exposure research involving internet-connected ICS/SCADA environments.
 - 🧪 [**PyPLCploit**](https://dlnext.acm.org/doi/10.1145/3775042.3807881) - Vendor-agnostic framework for PLC security research and vulnerability discovery.
 - 🔍 [**plcscan**](https://github.com/meeas/plcscan) - Discovers and enumerates Siemens S7 PLC devices.
 - 📡 [**OT/ICS Security Auditor**](https://github.com/GarethMSheldon/IoT-Security-Audit-Tool) - Industrial protocol scanner with risk scoring and security assessments.
@@ -923,6 +930,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Blue Team / Defense
 
 - 🧠 [**Wazuh**](https://wazuh.com/) - Open-source SIEM and XDR platform for threat detection and incident response.
+- 🔰 **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered Threat Exposure Management platform that helps defensive security teams discover external exposures, analyze vulnerabilities, identify leaked information, and prioritize security risks using contextual threat intelligence.
 - 📡 [**Security Onion**](https://securityonion.net/) - Platform for network security monitoring, threat hunting, and log analysis.
 - 🔍 [**Zeek**](https://zeek.org/) - Network analysis framework for security monitoring and threat detection.
 - 🛡️ [**Suricata**](https://suricata.io/) - Network IDS/IPS engine for real-time threat detection.
@@ -943,6 +951,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Threat Hunting
 
+- 🎯 **[Criminal IP TI](https://www.criminalip.io/products/ti?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Threat hunting and intelligence platform for investigating malicious IP addresses, domains, C2 infrastructure, threat actors, IOCs, and suspicious network activity. Advanced search filters, threat intelligence feeds, and API integrations support proactive threat investigations.
 - 🦖 **[Velociraptor](https://github.com/Velocidex/velociraptor)** - Digital forensics and incident response platform that doubles as a powerful endpoint threat-hunting tool, with a specialized query language for interrogating host state, remote forensic collection across fleets, and a notebook environment for collaborative investigation workflows.
 - 📊 **[HELK (Hunting ELK)](https://github.com/Cyb3rWard0g/HELK)** - All-in-one free threat hunting stack built on Elasticsearch, Logstash, Kafka, and Kibana with Jupyter Notebook integrations, designed by Roberto Rodriguez (Cyb3rWard0g) as a security data science suite for practicing hunting with pre-loaded attack datasets.
 - 📖 **[ThreatHunter-Playbook](https://github.com/OTRF/ThreatHunter-Playbook)** - Collection of hunting playbooks organized by MITRE ATT&CK technique, each including hypothesis, required data sources, analytical queries (Spark, Elastic), and sample datasets to validate detection logic before deploying to production.
@@ -1233,6 +1242,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Security Research & Blogs
 
 - 📰 **[Krebs on Security](https://krebsonsecurity.com/)** - Brian Krebs’ investigative blog that both reports and breaks major cybersecurity news, known for deep dives into cybercrime networks, botnets, and data breaches. His investigative style combines traditional journalism with technical analysis, often producing stories that law enforcement and security researchers cite as primary sources.
+- 📚 **[Criminal IP Knowledge Hub](https://www.criminalip.io/knowledge-hub/search?filter=blog&mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Cybersecurity knowledge hub featuring technical research, threat intelligence reports, vulnerability analysis, OSINT techniques, security insights, and educational articles. A useful resource for penetration testers, security researchers, threat analysts, and cybersecurity professionals.
 - 🧠 **[Schneier on Security](https://www.schneier.com/)** - Bruce Schneier’s blog offering invaluable insights on security affairs, cryptography, and government surveillance. As the author of *Applied Cryptography* (considered the field’s bible), Schneier publishes daily commentary on current events and provides expert analysis on encryption policy and privacy issues.
 - 🗞️ **[The Hacker News](https://thehackernews.com/)** - One of the most popular resources for breaking cybersecurity and hacking news, offering insights and analysis for information security professionals.
 - 💻 **[Bleeping Computer](https://www.bleepingcomputer.com/)** - Large information security and technology news publication covering the latest security threats, technical news, online safety, and privacy with millions of readers.
