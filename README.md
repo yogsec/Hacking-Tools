@@ -96,7 +96,7 @@
 - 🛡️ **[Securewp Online Scanner](https://securewp.net/security-checker)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
 - 📧 **[Tuta Mail](https://tuta.com/)** - Privacy-focused, end-to-end encrypted email service for secure communication.
 - 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - Ransomware exposure monitoring platform that helps users check whether their organization or data has been exposed in ransomware incidents.
-- 🌐 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for security-conscious users and cybersecurity infrastructure.
+- 🐳 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for security-conscious users and cybersecurity infrastructure.
 - 🩸 **[BloodHound](https://github.com/SpecterOps/BloodHound)** - Active Directory attack path and privilege relationship analysis tool.
 - 🌐 [**Breach House**](https://breach.house) - Data breach intelligence platform for discovering, monitoring, and investigating exposed data and security breaches.
 
