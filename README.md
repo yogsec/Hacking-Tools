@@ -86,7 +86,7 @@
 
 ---
 
-## Top 10 Tools of 2026
+## Top 10 Tools of 2027
 
 - 🛡️ **[Burp Suite](https://portswigger.net/burp)** - Web application and API security testing platform.
 - 🛜 **[Nmap](https://nmap.org/)** - Network scanning, discovery, and security auditing tool.
@@ -95,12 +95,13 @@
 - ⚙️ **[Quttera Website Security API](https://quttera.com/quttera-anti-malware-api-help)** - API for malware detection, reputation checks, and website security analysis.
 - 🛡️ **[Securewp Online Scanner](https://securewp.net/security-checker)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
 - 📧 **[Tuta Mail](https://tuta.com/)** - Privacy-focused, end-to-end encrypted email service for secure communication.
-- 🔎 **[Nessus](https://www.tenable.com/products/nessus)** - Vulnerability assessment and security scanning platform.
+- 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - Ransomware exposure monitoring platform that helps users check whether their organization or data has been exposed in ransomware incidents.
 - 🌐 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for security-conscious users and cybersecurity infrastructure.
 - 🩸 **[BloodHound](https://github.com/SpecterOps/BloodHound)** - Active Directory attack path and privilege relationship analysis tool.
-- ⚙️ **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Reverse engineering and binary analysis framework.
+- 🌐 [**Breach House**](https://breach.house) - Data breach intelligence platform for discovering, monitoring, and investigating exposed data and security breaches.
 
 ---
+
 
 ## Cybersecurity Professional Development Resources
 
@@ -189,6 +190,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Dark Web & OSINT
 
+- 🌐 [**Breach House**](https://breach.house) - A data breach intelligence platform providing resources for discovering and investigating data exposure incidents and compromised information.
 - 🧅 **[Ahmia](https://ahmia.fi/)** - Tor-recommended dark web search engine that filters illegal content and is accessible via both clearnet and Tor.
 - 🌐 **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered Threat Exposure Management platform for discovering external attack surfaces, exposed assets, leaked credentials, sensitive information, and dark web exposures. Combines OSINT, threat intelligence, AI-driven analysis, and risk prioritization for security investigations.
 - 🕸️ **[Criminal IP ASM](https://www.criminalip.io/products/asm?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Threat intelligence-driven Attack Surface Management solution for discovering internet-facing assets, exposed services, leaked credentials, and sensitive information across OSINT and dark web sources. Useful for external asset discovery and organizational exposure monitoring.
@@ -222,6 +224,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Threat Intelligence
 
 - 🧠 **[Criminal IP TI](https://www.criminalip.io/products/ti?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Cyber threat intelligence platform providing IP and domain reputation, malicious infrastructure detection, C2 server identification, vulnerability intelligence, phishing detection, and continuously updated threat feeds. Supports API integrations with SIEM, SOAR, and other security solutions.
+- 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - A ransomware intelligence platform that helps organizations identify ransomware-related data exposure and gain insights into reported incidents.
 - 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based cyber threat intelligence platform.
 - 🎯 **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** - Automated IOC enrichment and analysis platform.
 - 🐉 **[Yeti](https://github.com/yeti-platform/yeti)** - CTI and DFIR investigation platform.
