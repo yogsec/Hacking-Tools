@@ -251,6 +251,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 📚 **[awesome-threat-intelligence](https://github.com/hslatman/awesome-threat-intelligence)** - Curated threat intelligence tools, feeds, and resources.
 - 🗂️ **[threat-intel (GitHub)](https://github.com/phutran1210dev/threat-intel)** - Threat intelligence aggregation, visualization, and alerting platform.
 - 🌐 **[ICHI – Internet Cyber Health Index](https://ichi.global/)** - Daily internet security index aggregating live threat intelligence feeds.
+- 🔗 **[Scanify](https://scanify.to/)** - Link, file and IP checker with an allow, review or block verdict and reasons (redirects, domain age, TLS, brand look-alikes).
 
 ---
 
