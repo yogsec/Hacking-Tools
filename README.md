@@ -93,7 +93,7 @@
 - 💳 **[VCCGenerator](https://www.vccgenerator.org/)** - A developer-focused toolkit for generating and validating test card data, and checking card number formats.
 - 🌐 **[IP-Lookup.org](https://www.ip-lookup.org/)** - IP lookup tool for finding geolocation, ISP, ASN, hostname, and other IP details.
 - ⚙️ **[Quttera Website Security API](https://quttera.com/quttera-anti-malware-api-help)** - API for malware detection, reputation checks, and website security analysis.
-- 🛡️ **[Securewp Online Scanner](https://securewp.net/security-checker)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
+- 🛡️ **[SiteFort](https://sitefort.com/security-checker/)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
 - 📧 **[Tuta Mail](https://tuta.com/)** - Privacy-focused, end-to-end encrypted email service for secure communication.
 - 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - Ransomware exposure monitoring platform that helps users check whether their organization or data has been exposed in ransomware incidents.
 - 🐳 **[Impreza Host](https://impreza.host/)** - Privacy-focused hosting provider offering anonymous VPS and dedicated servers for security-conscious users and cybersecurity infrastructure.
@@ -415,7 +415,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Web Application Analysis
 
 - 🌐 [**WebSentry**](https://websentry.dev/) - Website security scanner for detecting misconfigurations, analyzing SSL/TLS, security headers, CSP, CORS, DNS, and vulnerable JavaScript libraries, with actionable security insights.
-- 🛡️ **[Securewp Online Scanner](https://securewp.net/security-checker)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
+- 🛡️ **[SiteFort](https://sitefort.com/security-checker/)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
 - 🧑‍💻 [**Burp Suite**](https://portswigger.net/burp) - Web security testing toolkit.
 - 🛡️ **[Barrion](https://barrion.io/)** - AI-powered automated penetration testing platform for web applications and APIs, helping security teams discover vulnerabilities, validate security weaknesses, and identify risks such as SQL injection, XSS, broken access control, and other web security issues.
 - 🕵️ [**OWASP ZAP**](https://www.zaproxy.org/) - Open-source web application scanner.
