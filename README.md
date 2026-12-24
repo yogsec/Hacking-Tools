@@ -433,6 +433,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧑‍💻 [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) - Identify web technologies.
 - 🛠️ [**Nuclei**](https://github.com/projectdiscovery/nuclei) - Vulnerability scanning and templating.
 - 🧑‍💻 [**XSStrike**](https://github.com/s0md3v/XSStrike) - XSS detection and exploitation.
+- 🧑‍💻 [**es-chromium web scan**](https://eyalsec.com/tools/es-chromium) - Free online DOM XSS scanner that shows where URL data reaches HTML or script.
 - 🐞 [**Commix**](https://github.com/commixproject/commix) - Automated command injection.
 - 🔥 [**WPScan**](https://github.com/wpscanteam/wpscan) - WordPress security scanner.
 - 🛡️ [**Cmsmap**](https://github.com/Dionach/CMSmap) - CMS detection and exploitation.
