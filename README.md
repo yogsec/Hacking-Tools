@@ -858,6 +858,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧫 [**FakeNet-NG**](https://github.com/mandiant/flare-fakenet-ng) - Simulates network services to analyze malware communications.
 - 📊 [**ANY.RUN**](https://any.run/) - Interactive online sandbox for malware analysis.
 - 🦅 [**Hybrid Analysis**](https://www.hybrid-analysis.com/) - Cloud-based sandbox for automated malware analysis.
+- 🔎 [**ScanMalware**](https://scanmalware.com/) - Scans URLs in isolated environments, with AI scam classification and searchable past scans.
 - 🐍 [**FLOSS**](https://github.com/mandiant/flare-floss) - Extracts and deobfuscates strings from malware binaries.
 - 📚 [**Awesome Malware Analysis**](https://github.com/brandonhimpfen/awesome-malware-analysis) - Curated collection of malware analysis tools and resources.
 - 🧪 [**oletools**](https://github.com/decalage2/oletools) - Analyzes malicious Office documents, macros, and embedded objects.
