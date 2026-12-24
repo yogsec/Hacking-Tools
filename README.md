@@ -185,6 +185,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🛡️ **[Netcraft](https://www.netcraft.com/)** - Website profiling and phishing detection.
 - 🌍 **[BuiltWith](https://builtwith.com/)** - Website technology lookup and analysis.
 - 🏛️ **[StackScan](https://www.stackscan.com/?via=yogsec)** - Website technology lookup and asset footprint search.
+- 🧬 **[Website Stack Detector](https://vuetelemetry.com/articles/what-is-a-website-built-with)** - Free online lookup of a site's frameworks, CMS, CDN, hosting and analytics from its HTML and response headers, no signup.
 
 ---
 
