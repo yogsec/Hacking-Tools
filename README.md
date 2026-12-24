@@ -1022,6 +1022,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## Firewall & Perimeter Security
 
+- 📧 **[DMARCTrust](https://www.dmarctrust.com/?utm_source=hacking-tools&utm_medium=listing)** - DMARC monitoring and report analysis for all domains sending emails. Turns aggregate (RUA) reports into a dashboard of the sources sending email as your domain, and shows where SPF, DKIM or DMARC fails.
 - 🛡️ **[OPNsense](https://opnsense.org/)** - Open-source firewall and routing platform offering intrusion prevention, DNS filtering, VLAN segmentation, and VPN support.
 - 🔥 **[pfSense](https://www.pfsense.org/)** - FreeBSD-based firewall providing network protection, traffic management, VPN connectivity, and advanced routing.
 - 🌐 **[IPFire](https://www.ipfire.org/)** - Linux-based firewall featuring network segmentation, intrusion prevention, VPN, and domain filtering.
