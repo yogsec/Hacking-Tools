@@ -891,6 +891,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 📊 [**LangKit**](https://github.com/whylabs/langkit) - Monitors LLM security, toxicity, PII, and prompt injection.
 - 🐍 [**PIMap**](https://github.com/cyberark/PIMap) - Automated black-box prompt injection testing tool.
 - 🧬 [**Vulcan**](https://genai.owasp.org/ai-security-solutions-landscape/) - Automated red-teaming and vulnerability assessment for LLMs.
+- 🛡️ [**AgentVault**](https://github.com/ofraMesseJ/AgentVault) - Local-first MIT Python AI agent containment runtime with approval tickets, SANDBOX_MODE argv-only execution, AST Python sandbox, SSRF guard, and kill switch.
 
 ---
 
