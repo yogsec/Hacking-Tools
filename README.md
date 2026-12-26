@@ -417,7 +417,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 [**WebSentry**](https://websentry.dev/) - Website security scanner for detecting misconfigurations, analyzing SSL/TLS, security headers, CSP, CORS, DNS, and vulnerable JavaScript libraries, with actionable security insights.
 - 🛡️ **[SiteFort](https://sitefort.com/security-checker/)** - Online WordPress security scanner for vulnerability discovery, website profiling, malware and compromise detection, including exposed files, outdated software, and security misconfigurations without requiring installation.
 - 🧑‍💻 [**Burp Suite**](https://portswigger.net/burp) - Web security testing toolkit.
-- 🛡️ **[Barrion](https://barrion.io/)** - AI-powered automated penetration testing platform for web applications and APIs, helping security teams discover vulnerabilities, validate security weaknesses, and identify risks such as SQL injection, XSS, broken access control, and other web security issues.
+- 🛡️ **[Barrion](https://barrion.io/)** - Agentic pentesting platform for web applications and APIs, run on demand or continuously on a schedule. AI agents look for issues such as SQL injection, XSS and broken access control, and findings are checked against the live app before they're reported.
 - 🕵️ [**OWASP ZAP**](https://www.zaproxy.org/) - Open-source web application scanner.
 - 🐍 [**SQLmap**](https://github.com/sqlmapproject/sqlmap) - Automated SQL injection tool.
 - ⚙️ [**Quttera Website Security API**](https://quttera.com/quttera-anti-malware-api-help) - REST API for website malware detection, blacklist and reputation checks, SSL and port analysis, website integrity monitoring, and security assessment with compliance mapping.
