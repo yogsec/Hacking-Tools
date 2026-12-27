@@ -387,9 +387,10 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧑‍💻 **[SmartScanner](https://www.thesmartscanner.com/)** - An AI-driven web vulnerability assessment tool designed to automate security scanning for websites, APIs, and web applications.
 - 🛡️ **[VulnWatch](https://vulnwatch.tech/)** - A cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing valuable insights to help security researchers and organizations stay ahead of potential risks.
 - 🧪 **[OpenVAS](https://github.com/greenbone/openvas-scanner)** - Open-source vulnerability scanner.
-- 🛡️ **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered threat exposure management platform for discovering exposed assets, identifying vulnerabilities, correlating CVEs with internet-facing infrastructure, and prioritizing security risks. Includes AI-assisted vulnerability analysis and non-intrusive web security testing.
+- 🛡️ [**ShieldWave**](https://shieldwave.io) - An automated website security scanner that identifies vulnerabilities, exposed files, outdated WordPress plugins, malware, SQL injection, XSS, and security misconfigurations. It also provides easy-to-understand security reports and developer-focused remediation guidance.
 - 🛡️ **[Nessus](https://www.tenable.com/products/nessus)** - Commercial vulnerability assessment tool.
 - 🕵️‍♂️ **[Nikto](https://cirt.net/Nikto2)** - Web server scanner for detecting vulnerabilities.
+- 🛡️ **[Criminal IP AITEM](https://www.criminalip.io/products/aitem?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - AI-powered threat exposure management platform for discovering exposed assets, identifying vulnerabilities, correlating CVEs with internet-facing infrastructure, and prioritizing security risks. Includes AI-assisted vulnerability analysis and non-intrusive web security testing.
 - 🐺 **[Wapiti](https://github.com/wapiti-scanner/wapiti)** - Web application security scanner.
 - 🧑‍💻 **[Vega](https://github.com/subgraph/Vega)** - GUI-based web vulnerability scanner.
 - 🕷️ **[Arachni](https://github.com/Arachni/arachni)** - Feature-rich web application security scanner.
