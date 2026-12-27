@@ -227,6 +227,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🧠 **[Criminal IP TI](https://www.criminalip.io/products/ti?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Cyber threat intelligence platform providing IP and domain reputation, malicious infrastructure detection, C2 server identification, vulnerability intelligence, phishing detection, and continuously updated threat feeds. Supports API integrations with SIEM, SOAR, and other security solutions.
 - 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - A ransomware intelligence platform that helps organizations identify ransomware-related data exposure and gain insights into reported incidents.
 - 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based cyber threat intelligence platform.
+- 🌐 [**WARNPOINT**](https://warnpoint.com) - Real-time OSINT and global threat intelligence platform for monitoring worldwide conflicts, military aircraft and maritime vessel movements, geopolitical instability, country risk scores, satellite imagery, breaking news, and AI-powered threat analysis.
 - 🎯 **[IntelOwl](https://github.com/intelowlproject/IntelOwl)** - Automated IOC enrichment and analysis platform.
 - 🐉 **[Yeti](https://github.com/yeti-platform/yeti)** - CTI and DFIR investigation platform.
 - 🧠 **[MISP](https://www.misp-project.org/)** - Open-source threat intelligence sharing platform.
