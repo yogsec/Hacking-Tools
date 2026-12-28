@@ -31,7 +31,8 @@
 ## Table of Contents
 
 - [🔍 Information Gathering](#-information-gathering)
-- [🕸️ Dark Web & OSINT](#️-dark-web--osint)
+- [🕵️ OSINT](#-osint)
+- [🕸️ Dark Web](#️-dark-web)
 - [🎯 Threat Intelligence](#-threat-intelligence)
 - [📡 Wireless Attacks](#-wireless-attacks)
 - [📶 Telecom & 5G Security](#-telecom--5g-security)
@@ -139,6 +140,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌐 **[IP Geolocation](https://ipgeolocation.io/)** - IP geolocation and threat intelligence API for identifying accurate IP locations, Company, ASN, VPN/proxy/Tor usage, and potential IP security signals. Ideal for OSINT, network reconnaissance, and cybersecurity investigations.
 - 🔎 **[WhoisFreaks](https://whoisfreaks.com/)** -  Comprehensive domain WHOIS, historical WHOIS, and DNS intelligence API for tracking domain ownership records, registration timelines, nameservers, and registrar details. Ideal for brand protection, threat intelligence, domain research, and cybercrime investigations.
 - 🌍 **[APIFreaks](https://apifreaks.com/)** - A robust, high-performance API hub delivering 100+ real-time APIs across 20+ categories-including IP intelligence, domain lookups, email validation, timezone data, live weather, commodity pricing, PDF generation, web screenshots, and exchange rates. Built for enterprise scalability and developer speed, ApiFreaks powers modern financial platforms, multi-currency e-commerce applications, cybersecurity solutions, and automated business workflows.
+- 🔬 [**SubAnalyzer**](http://subanalyzer.com/?utm_source=chatgpt.com) - A subdomain analysis tool designed to help security researchers discover, analyze, and investigate subdomains associated with a target domain for reconnaissance and attack surface mapping.
 - 🌐 [**PendingDelete.net**](https://pendingdelete.net/?utm_source=chatgpt.com) - Domain intelligence and monitoring platform for discovering expiring, pending-delete, and recently released domain names. Provides registry-verified domain status, exact drop times, WHOIS/RDAP lookups, advanced domain search, backlink data, and bulk domain checks. Ideal for OSINT, domain reconnaissance, cybersecurity research, and identifying potentially valuable expired domains.
 - 🔎 [**UserSearch**](https://usersearch.com/) - OSINT tool for searching usernames across multiple online platforms to identify public profiles, discover digital footprints, and uncover potential connections. Useful for online investigations, identity research, threat intelligence, and SOCMINT.
 - 🌐 **[IP-Lookup.org](https://www.ip-lookup.org/)** - IP lookup and intelligence tool for checking IP geolocation, ISP, organization, ASN, hostname, IP reputation, VPN/proxy detection, Whois information, and network details.
@@ -186,10 +188,27 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🌍 **[BuiltWith](https://builtwith.com/)** - Website technology lookup and analysis.
 - 🏛️ **[StackScan](https://www.stackscan.com/?via=yogsec)** - Website technology lookup and asset footprint search.
 
+[![SubAnalyzer](https://github.com/yogsec/Hacking-Tools/blob/main/Supporters/subanalyzer.jpeg?raw=true)](https://subanalyzer.com/)
 ---
 
 
-## Dark Web & OSINT
+## OSINT
+
+- 🌐 [**OSINT.SX**](https://osint.sx/?utm_source=ht) - OSINT search tool that checks 500+ public sources by email, phone number, username or name. Useful for investigations, identity research and SOCMINT.
+- 🔍 [**Maltego**](https://www.maltego.com/) - An OSINT and link analysis platform for discovering relationships between people, organizations, domains, email addresses, and digital infrastructure.
+- 🖥️ [**Shodan**](https://www.shodan.io/) - A search engine for discovering internet-connected devices, servers, IoT systems, exposed services, and network infrastructure.
+- 🌍 [**Censys**](https://search.censys.io/) - An internet intelligence platform for discovering and analyzing exposed hosts, services, SSL certificates, and network infrastructure.
+- 🕷️ [**SpiderFoot**](https://www.spiderfoot.net/) - An automated OSINT reconnaissance platform that collects and correlates information about domains, IP addresses, email addresses, and organizations.
+- 🗂️ [**Intelligence X**](https://intelx.io/) - An intelligence search engine for exploring public records, leaked data, domains, email addresses, and historical internet content.
+- 🛡️ [**Have I Been Pwned**](https://haveibeenpwned.com/) - A data breach lookup service that helps users check whether their email addresses or phone numbers have appeared in known data breaches.
+- 🧰 [**OSINT Framework**](https://osintframework.com/) - A comprehensive directory of OSINT tools and resources organized by investigation categories, including usernames, emails, domains, social media, and public records.
+- 📡 [**SecurityTrails**](https://securitytrails.com/) - A domain intelligence platform providing DNS history, WHOIS information, subdomain discovery, and infrastructure research.
+- 📧 [**Hunter.io**](https://hunter.io/) - An email intelligence platform for discovering publicly available professional email addresses associated with domains and organizations.
+
+---
+
+
+## Dark Web
 
 - 🌐 [**Breach House**](https://breach.house) - A data breach intelligence platform providing resources for discovering and investigating data exposure incidents and compromised information.
 - 🧅 **[Ahmia](https://ahmia.fi/)** - Tor-recommended dark web search engine that filters illegal content and is accessible via both clearnet and Tor.
@@ -221,6 +240,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🎭 **[Spoof Me](https://spoof-me.com/)** - Chrome/Firefox extension that switches the browser identity of a research profile (user agent, language, timezone, screen size) and flags pages that read fingerprinting signals.
 
 ---
+
 
 ## Threat Intelligence
 
