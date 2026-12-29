@@ -198,7 +198,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 🔍 [**Maltego**](https://www.maltego.com/) - An OSINT and link analysis platform for discovering relationships between people, organizations, domains, email addresses, and digital infrastructure.
 - 🖥️ [**Shodan**](https://www.shodan.io/) - A search engine for discovering internet-connected devices, servers, IoT systems, exposed services, and network infrastructure.
 - 🌍 [**Censys**](https://search.censys.io/) - An internet intelligence platform for discovering and analyzing exposed hosts, services, SSL certificates, and network infrastructure.
-- 🖥️ [**Focsec**](https://focsec.com/) - An OSINT platform that provides tools and resources for gathering, analyzing, and investigating publicly available information to support digital intelligence and security research.
+- 🖥️ [**Focsec**](https://focsec.com/?utm_source=chatgpt.com) - An OSINT platform offering IP information lookup, VPN detection, and proxy detection to help security researchers analyze IP addresses, identify anonymized connections, and gather network intelligence.
 - 🕷️ [**SpiderFoot**](https://www.spiderfoot.net/) - An automated OSINT reconnaissance platform that collects and correlates information about domains, IP addresses, email addresses, and organizations.
 - 🗂️ [**Intelligence X**](https://intelx.io/) - An intelligence search engine for exploring public records, leaked data, domains, email addresses, and historical internet content.
 - 🛡️ [**Have I Been Pwned**](https://haveibeenpwned.com/) - A data breach lookup service that helps users check whether their email addresses or phone numbers have appeared in known data breaches.
