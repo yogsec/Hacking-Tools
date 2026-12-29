@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5f0">
+    <meta name="description" content="Discover considered everyday essentials from BG Clothing Co. Style with confidence.">
+    <title>BG Clothing Co. — Style With Confidence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">Complimentary delivery on orders over ₦150,000</div>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="BG Clothing Co. home">BG<span>®</span><small>CLOTHING CO.</small></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop</a>
+        <a href="#signature">BG Signature</a>
+        <a href="#about">Our story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-trigger" id="open-cart" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2200&q=85" alt="A confident woman in a timeless, neutral outfit">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow light">THE EVERYDAY, ELEVATED</p>
+          <h1>Elevate your<br>everyday style.</h1>
+          <p>Thoughtful essentials. Unmistakable confidence.<br>Made for the way you move.</p>
+          <a class="button button-light" href="#shop">Shop collection <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="hero-index">LAGOS · NIGERIA &nbsp; / &nbsp; 01—03</span>
+      </section>
+
+      <section class="intro section-wrap">
+        <p class="eyebrow">A BETTER KIND OF EVERYDAY</p>
+        <p class="intro-text">Style that feels like <em>you.</em><br>Only a little more <em>you.</em></p>
+        <p class="intro-note">BG Clothing Co. creates considered pieces for real life—easy to wear, made to last, and always entirely your own.</p>
+      </section>
+
+      <section class="shop-section section-wrap" id="shop">
+        <div class="section-heading">
+          <div><p class="eyebrow">THE BG EDIT</p><h2>Find your new favourite.</h2></div>
+          <a class="text-link" href="#products">Shop all <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-list" id="category-list" aria-label="Shop by category"></div>
+        <div class="product-grid" id="products" aria-live="polite"></div>
+      </section>
+
+      <section class="signature" id="signature">
+        <div class="signature-image-wrap">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=85" alt="Minimal cream T-shirt, a signature BG essential">
+          <span class="image-stamp">BG<br>ESSENTIALS</span>
+        </div>
+        <div class="signature-copy">
+          <p class="eyebrow">THE SIGNATURE COLLECTION</p>
+          <h2>Quietly<br>distinctive.</h2>
+          <p>Our signature pieces say more by doing less. Discover considered staples, finished with a subtle BG mark on the chest and made to be worn on repeat.</p>
+          <a class="button button-dark" href="#products" data-category-link="BG Logo T-shirts">Discover BG Signature <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="values section-wrap" id="about">
+        <p class="eyebrow">A NOTE FROM BG</p>
+        <h2>Less, but better.<br>Always with confidence.</h2>
+        <div class="values-bottom">
+          <span class="values-mark">BG.</span>
+          <p>We believe getting dressed should feel effortless. So we focus on the things that matter: quality you can feel, simplicity that goes with everything, and timeless style that never asks you to be anyone but yourself. Made with care in Nigeria, for everywhere.</p>
+          <span class="values-place">LAGOS, NIGERIA<br>EST. 2024</span>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow light">A LITTLE SOMETHING GOOD</p>
+        <h2>Good things, occasionally.</h2>
+        <p>New arrivals, thoughtful notes, and first access to the good stuff.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Your email address</label>
+          <input id="newsletter-email" type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe">Join us <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="newsletter-note" id="newsletter-message" aria-live="polite">A good inbox is a considered inbox. Unsubscribe whenever.</p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="footer-top">
+        <a class="wordmark footer-wordmark" href="#home">BG<span>®</span><small>CLOTHING CO.</small></a>
+        <p>Style With Confidence.</p>
+        <div class="footer-contact">
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+          <a href="https://instagram.com/bgclothingco" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="mailto:hello@bgclothingco.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> BG Clothing Co.</span><span>Made with intention in Lagos, Nigeria.</span><a href="#home">Back to top ↑</a></div>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="icon-button" id="close-cart" aria-label="Close shopping bag">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><p>Your bag is taking a little breather.</p><a class="text-link" href="#shop" id="continue-shopping">Discover the collection ↗</a></div>
+      <div class="cart-footer" id="cart-footer" hidden>
+        <div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal"></strong></div>
+        <p>Delivery is calculated when you place your order.</p>
+        <button class="button button-dark checkout-button" id="checkout-button">Continue to checkout <span aria-hidden="true">↗</span></button>
+      </div>
+    </aside>
+
+    <dialog class="product-dialog" id="product-dialog">
+      <button class="icon-button dialog-close" id="close-product" aria-label="Close product details">×</button>
+      <div id="product-detail"></div>
+    </dialog>
+
+    <dialog class="checkout-dialog" id="checkout-dialog">
+      <button class="icon-button dialog-close" id="close-checkout" aria-label="Close checkout">×</button>
+      <p class="eyebrow">ALMOST YOURS</p>
+      <h2>Where should we<br>send your order?</h2>
+      <p class="checkout-summary" id="checkout-summary"></p>
+      <form id="checkout-form">
+        <label for="customer-name">Your name</label><input id="customer-name" name="name" autocomplete="name" required>
+        <label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+        <label for="customer-address">Delivery address</label><textarea id="customer-address" name="address" rows="3" required></textarea>
+        <button class="button button-dark checkout-button" type="submit">Order via WhatsApp <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-note">Your order opens in WhatsApp so we can confirm delivery and payment with you directly.</p>
+    </dialog>
+  </body>
+</html>
