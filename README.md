@@ -196,6 +196,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 
 ## OSINT
 
+- 📧 [**Behind the Email**](https://behindtheemail.com/?utm_source=hacking-tools&utm_medium=sponsor&utm_campaign=hacking-tools-jan27) - An email intelligence platform that helps cybersecurity researchers and OSINT investigators gather insights and investigate email addresses.
 - 🔍 [**Maltego**](https://www.maltego.com/) - An OSINT and link analysis platform for discovering relationships between people, organizations, domains, email addresses, and digital infrastructure.
 - 🖥️ [**Shodan**](https://www.shodan.io/) - A search engine for discovering internet-connected devices, servers, IoT systems, exposed services, and network infrastructure.
 - 🌍 [**Censys**](https://search.censys.io/) - An internet intelligence platform for discovering and analyzing exposed hosts, services, SSL certificates, and network infrastructure.
