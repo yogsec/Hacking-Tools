@@ -250,6 +250,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 ## Threat Intelligence
 
 - 🧠 **[Criminal IP TI](https://www.criminalip.io/products/ti?mtm_campaign=github_listing&mtm_source=github&mtm_medium=referral&mtm_content=repository_readme)** - Cyber threat intelligence platform providing IP and domain reputation, malicious infrastructure detection, C2 server identification, vulnerability intelligence, phishing detection, and continuously updated threat feeds. Supports API integrations with SIEM, SOAR, and other security solutions.
+- 🛡️ [**DarknetSearch**](https://darknetsearch.com?utm_source=chatgpt.com) - Dark web intelligence tool that helps organizations discover domain-related exposures, identify affected accounts, and investigate compromised information found across dark web sources.
 - 🌐 [**Have I Been Ransomed?**](https://haveibeenransom.com) - A ransomware intelligence platform that helps organizations identify ransomware-related data exposure and gain insights into reported incidents.
 - 🕸️ **[OpenCTI](https://github.com/OpenCTI-Platform/opencti)** - Knowledge-graph-based cyber threat intelligence platform.
 - 🌐 [**WARNPOINT**](https://warnpoint.com) - Real-time OSINT and global threat intelligence platform for monitoring worldwide conflicts, military aircraft and maritime vessel movements, geopolitical instability, country risk scores, satellite imagery, breaking news, and AI-powered threat analysis.
