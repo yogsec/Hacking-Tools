@@ -1363,6 +1363,7 @@ The [Cybersecurity Bootcamp](https://www.academy.evolvesecurity.com/cybersecurit
 - 📄 [**SecReport**](https://github.com/Matir/secreport) - Report generation tool for pentesters.
 - 📋 [**PwnDoc**](https://github.com/pwndoc/pwndoc) - Pentest reporting tool with customizable templates.
 - 🧑‍💻 [**PenTest-Wiki**](https://github.com/nixawk/pentest-wiki) - Knowledge base for pentesting & reporting references.
+- 🧑‍💻 [**PentestOrbit**](https://pentestorbit.runlocaltools.com/) - Browser-local DRAFT penetration test report builder with CVSS 3.1/4.0 scoring, CWE/OWASP categories, evidence screenshots, and print-to-PDF/Markdown export; free core edition (MIT) on GitHub, with an optional $29 one-time Pro license.
 
 
 ---
